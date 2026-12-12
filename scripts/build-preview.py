@@ -1,4 +1,5 @@
 """Package a local single-file edition for review without a hosting step."""
+from argparse import ArgumentParser
 from base64 import b64encode
 from pathlib import Path
 from zipfile import ZipFile, ZIP_DEFLATED
@@ -29,7 +30,12 @@ html = html.replace('<script src="assets/site.js" defer></script>', f'<script>\n
 html = html.replace('<meta name="author"', '<meta name="robots" content="noindex,nofollow">\n<meta name="author"', 1)
 assert all(ref not in html for ref in ('href="assets/', 'src="assets/', 'url("fonts/'))
 
-output = root / 'review/Aldrich-FYI.html'
+parser = ArgumentParser(description=__doc__)
+parser.add_argument('--name', default='Aldrich-FYI', help='Preview filename without extension')
+name = parser.parse_args().name
+if not name or Path(name).name != name:
+    parser.error('Use a filename without directories')
+output = root / 'review' / f'{name}.html'
 output.parent.mkdir(exist_ok=True)
 output.write_text(html)
 print(f'Created {output} ({output.stat().st_size:,} bytes)')
@@ -40,9 +46,9 @@ with ZipFile(archive, 'w', ZIP_DEFLATED) as package:
     package.write(assets / 'crane-cover.png', 'Brand/Aldrich-FYI-share.png')
     package.writestr('READ-ME.txt',
         'Aldrich FYI · 昼与夜\n\n'
-        '解压后用浏览器打开 Aldrich-FYI.html。字体和动效已内置，预览无需联网。\n'
+        f'解压后用浏览器打开 {output.name}。字体和动效已内置，预览无需联网。\n'
         '点击纸鹤，或用封面底部的按钮切换昼夜。右上角可切换语言。\n'
-        '投资项目可以按网格或列表阅读。网页会在浏览器允许时记住你的选择。\n'
+        '投资项目可按网格或列表浏览。点带 ↗ 的项目可在新标签页打开官网，访问官网需要联网。\n'
         '如果系统开启了减少动态效果，动效会自动停用。\n')
 with ZipFile(archive) as package:
     assert package.testzip() is None

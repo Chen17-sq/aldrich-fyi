@@ -23,7 +23,7 @@ const T = {
   "nav.desk": {"en": "Projects", "zh-CN": "个人作品", "zh-TW": "個人作品", "fr": "Mes outils"},
   "nav.contact": {"en": "Say hello", "zh-CN": "打个招呼", "zh-TW": "打個招呼", "fr": "Me contacter"},
   "note.body": {"en": "the best decisions feel like noticing, not choosing.<br><span class=\"attr\">— from a notebook</span>", "zh-CN": "最好的决定，更像是注意到，而非选择。<br><span class=\"attr\">—— 笔记本上的一行</span>", "zh-TW": "最好的決定，更像是注意到，而非選擇。<br><span class=\"attr\">—— 筆記本上的一行</span>", "fr": "les meilleures décisions ressemblent à un constat, pas à un choix.<br><span class=\"attr\">— d'un carnet</span>"},
-  "tag.cities": {"en": "Beijing / Shenzhen", "zh-CN": "北京 / 深圳", "zh-TW": "北京 / 深圳", "fr": "Pékin / Shenzhen"},
+  "tag.cities": {"en": "Beijing · Shenzhen", "zh-CN": "北京 · 深圳", "zh-TW": "北京 · 深圳", "fr": "Pékin · Shenzhen"},
   "secC.title": {"en": "Selected investments", "zh-CN": "部分投资", "zh-TW": "部分投資", "fr": "Investissements"},
   "tier.led": {"en": "Led or invested", "zh-CN": "主导或参投", "zh-TW": "主導或參投", "fr": "Investissements dirigés ou réalisés"},
   "tier.exec": {"en": "Deal execution", "zh-CN": "参与执行", "zh-TW": "參與執行", "fr": "Participation à l’exécution"},
@@ -38,7 +38,7 @@ const T = {
   "op.desc": {"en": "A memory you can take from one AI assistant to another. It connects people, conversations and commitments from iMessage, WeChat and your calendar on your Mac. Private alpha.", "zh-CN": "从 iMessage、微信和日历里，理出你跟谁聊过、说好要做什么。记录留在自己的 Mac 上，换个 AI 助手也能接着用。小范围内测中。", "zh-TW": "從 iMessage、微信和行事曆裡，整理出你跟誰聊過、約好要做什麼。紀錄留在自己的 Mac 上，換個 AI 助手也能接著用。小規模測試中。", "fr": "Une mémoire qui vous suit d’un assistant IA à l’autre. Sur votre Mac, elle relie contacts, échanges et engagements tirés d’iMessage, de WeChat et de votre calendrier. Alpha privée."},
   "wechat": {"en": "WeChat", "zh-CN": "微信", "zh-TW": "微信", "fr": "WeChat"},
   "colophon": {"en": "Aldrich FYI", "zh-CN": "Aldrich FYI", "zh-TW": "Aldrich FYI", "fr": "Aldrich FYI"},
-  "cd.same": {"en": "From screenshot to working app", "zh-CN": "把截图变成能用的应用", "zh-TW": "把截圖變成能用的應用程式", "fr": "De la capture d’écran à l’application"},
+  "cd.same": {"en": "Build apps from screenshots and review code with AI", "zh-CN": "用截图生成应用，用 AI 审查代码", "zh-TW": "從截圖建立應用程式，用 AI 審查程式碼", "fr": "Création d’apps à partir de captures et revue de code par IA"},
   "cd.intent": {"en": "Messaging across languages", "zh-CN": "用自己的语言跨语种聊天", "zh-TW": "用自己的語言跨語言聊天", "fr": "Messagerie multilingue"},
   "cd.pikaia": {"en": "AI interviews for user research", "zh-CN": "用 AI 做用户访谈", "zh-TW": "用 AI 做使用者訪談", "fr": "Entretiens utilisateurs menés par une IA"},
   "cd.paperboy": {"en": "A desktop assistant that anticipates requests", "zh-CN": "主动提供帮助的桌面助手", "zh-TW": "主動提供協助的桌面助手", "fr": "Un assistant de bureau qui anticipe les demandes"},
@@ -54,15 +54,15 @@ const T = {
   "cd.dify": {"en": "Tools for building AI agents and workflows", "zh-CN": "搭建 AI 智能体和工作流", "zh-TW": "建立 AI 代理和工作流程", "fr": "Création d’agents et de flux de travail IA"},
   "cd.garment": {"en": "An all-in-one washer and dryer", "zh-CN": "洗烘一体机", "zh-TW": "洗脫烘一體機", "fr": "Lave-linge séchant"},
   "cd.rgb": {"en": "A creative community for anime fans", "zh-CN": "二次元内容创作社区", "zh-TW": "二次元內容創作社群", "fr": "Communauté de création autour de l’animation japonaise"},
-  "cd.caye.name": {"en": "CAYE", "zh-CN": "CAYE · 咖爷科技", "zh-TW": "CAYE · 咖爷科技", "fr": "CAYE"},
+  "cd.caye.name": {"en": "CAYE", "zh-CN": "CAYE 咖爷科技", "zh-TW": "CAYE 咖爺科技", "fr": "CAYE"},
   "cd.caye": {"en": "Commercial coffee machines", "zh-CN": "商用咖啡机", "zh-TW": "商用咖啡機", "fr": "Machines à café professionnelles"},
   "cd.mazu": {"en": "Interactive social posts", "zh-CN": "可以动手玩的互动内容", "zh-TW": "可以動手玩的互動內容", "fr": "Publications interactives"},
   "cd.aibrary": {"en": "A personal AI tutor", "zh-CN": "个性化 AI 学习伙伴", "zh-TW": "個人化 AI 學習夥伴", "fr": "Tuteur IA personnalisé"},
-  "cd.mathmagic.name": {"en": "Math Magic", "zh-CN": "Math Magic · 数美万物", "zh-TW": "Math Magic · 數美萬物", "fr": "Math Magic"},
-  "cd.mathmagic": {"en": "Photos into printable 3D models", "zh-CN": "从照片生成可打印的 3D 模型", "zh-TW": "從照片產生可列印的 3D 模型", "fr": "De la photo au modèle 3D imprimable"},
+  "cd.mathmagic.name": {"en": "Math Magic", "zh-CN": "Math Magic 数美万物", "zh-TW": "Math Magic 數美萬物", "fr": "Math Magic"},
+  "cd.mathmagic": {"en": "Photos into printable 3D models", "zh-CN": "把照片转成可打印的 3D 模型", "zh-TW": "把照片轉成可列印的 3D 模型", "fr": "De la photo au modèle 3D imprimable"},
   "cd.deeplink": {"en": "AI for professional networking", "zh-CN": "用 AI 发现职业人脉", "zh-TW": "用 AI 發現職場人脈", "fr": "Réseautage professionnel avec l’IA"},
   "cd.ringconn": {"en": "A smart ring for tracking health", "zh-CN": "监测健康的智能戒指", "zh-TW": "追蹤健康的智慧戒指", "fr": "Bague connectée de suivi de santé"},
-  "cd.luxshare.name": {"en": "Luxshare", "zh-CN": "Luxshare · 立讯精密", "zh-TW": "Luxshare · 立訊精密", "fr": "Luxshare"},
+  "cd.luxshare.name": {"en": "Luxshare", "zh-CN": "Luxshare 立讯精密", "zh-TW": "Luxshare 立訊精密", "fr": "Luxshare"},
   "cd.luxshare": {"en": "Precision electronics manufacturing", "zh-CN": "精密电子制造", "zh-TW": "精密電子製造", "fr": "Fabrication électronique de précision"},
   "cd.ignis": {"en": "AI for scientific research", "zh-CN": "用 AI 辅助科学研究", "zh-TW": "用 AI 輔助科學研究", "fr": "IA pour la recherche scientifique"},
   "cd.agilex": {"en": "Robotics and embodied AI", "zh-CN": "机器人与具身智能", "zh-TW": "機器人與具身智慧", "fr": "Robotique et IA incarnée"},
@@ -144,25 +144,35 @@ const VOL_LABEL = {
   "zh-TW": n => `卷一 · 第 ${n} 期`,
   "fr":    n => `VOL. I · N° ${n}`,
 };
-function editionNumber() {
-  return Math.max(1, Math.floor((Date.now() - FYI_EPOCH.getTime()) / 86400000) + 1);
-}
-function updateLiveStrip() {
-  const el = document.getElementById("stripRight");
-  if (!el) return;
-  const lang = document.documentElement.lang || "en";
-  const locale = LOCALE_MAP[lang] || "en-US";
-  const tz = "Asia/Shanghai";
-  const now = new Date();
-  const day = new Intl.DateTimeFormat(locale, {weekday:"short", timeZone:tz}).format(now);
-  const md  = new Intl.DateTimeFormat(locale, {month:"short", day:"numeric", timeZone:tz}).format(now);
-  const t   = new Intl.DateTimeFormat("en-US", {hour:"2-digit", minute:"2-digit", hourCycle:"h23", timeZone:tz}).format(now);
-  const [hh,mm] = t.split(':').map(Number);
-  document.getElementById('local-time').textContent = t;
-  document.getElementById('hour').setAttribute('transform', 'rotate('+(30*hh+mm/2)+' 12 12)');
-  document.getElementById('minute').setAttribute('transform', 'rotate('+(6*mm)+' 12 12)');
-  const vol = (VOL_LABEL[lang] || VOL_LABEL.en)(editionNumber());
-  el.textContent = `${vol} · ${day.toUpperCase()} · ${md.toUpperCase()} · ${t} PEK`;
+const timeZone = "Asia/Shanghai";
+const clockFormat = new Intl.DateTimeFormat("en-GB", {
+  timeZone, hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+});
+
+// Each half of the dial lasts twelve hours. The cover's theme is independent.
+function updateLiveStrip(now = new Date()) {
+  const time = clockFormat.format(now);
+  const [hour, minute] = time.split(":").map(Number);
+  const clock = document.getElementById("local-time");
+  clock.dateTime = time;
+  clock.textContent = time;
+
+  const progress = ((hour + 6) % 12 + minute / 60) / 12;
+  const angle = Math.PI * progress;
+  const x = 38 - 29 * Math.cos(angle);
+  const y = 36 - 29 * Math.sin(angle);
+  const mark = document.getElementById("orbit-mark");
+  mark.classList.toggle("after-dark", hour < 6 || hour >= 18);
+  mark.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)})`);
+  document.getElementById("elapsed").setAttribute("stroke-dashoffset", 1 - progress);
+
+  const lang = document.documentElement.lang;
+  const issue = Math.max(1, Math.floor((now - FYI_EPOCH) / 86400000) + 1);
+  const volume = (VOL_LABEL[lang] || VOL_LABEL.en)(issue);
+  const date = now.toLocaleDateString(LOCALE_MAP[lang] || "en-US", {
+    timeZone, weekday: "short", month: "short", day: "numeric"
+  });
+  document.getElementById("stripRight").textContent = `${volume} · ${date.toUpperCase()}`;
 }
 function tick() {
   updateLiveStrip();
@@ -361,7 +371,7 @@ function createNameMotion() {
     letters.forEach(letter => {
       const distance = sweep || pointer ? Math.hypot(letter.x - x,y) / radius : 1;
       const influence = distance < 1 ? (Math.exp(-2 * distance * distance) - Math.exp(-2)) / (1 - Math.exp(-2)) : 0;
-      const target = 400 + influence * (sweep ? 230 : 340);
+      const target = 400 + influence * (sweep ? 175 : 245);
       letter.weight += (target - letter.weight) * easing;
       if(Math.abs(target - letter.weight) < .15) letter.weight = target;
       else unsettled = true;
