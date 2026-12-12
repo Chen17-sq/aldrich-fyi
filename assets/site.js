@@ -24,6 +24,11 @@ const T = {
   "nav.contact": {"en": "Say hello", "zh-CN": "打个招呼", "zh-TW": "打個招呼", "fr": "Me contacter"},
   "note.body": {"en": "the best decisions feel like noticing, not choosing.<br><span class=\"attr\">— from a notebook</span>", "zh-CN": "最好的决定，更像是注意到，而非选择。<br><span class=\"attr\">—— 笔记本上的一行</span>", "zh-TW": "最好的決定，更像是注意到，而非選擇。<br><span class=\"attr\">—— 筆記本上的一行</span>", "fr": "les meilleures décisions ressemblent à un constat, pas à un choix.<br><span class=\"attr\">— d'un carnet</span>"},
   "tag.timezone": {"en": "Beijing time", "zh-CN": "北京时间", "zh-TW": "北京時間", "fr": "Heure de Pékin"},
+  "tag.sf": {"en": "San Francisco", "zh-CN": "旧金山时间", "zh-TW": "舊金山時間", "fr": "San Francisco"},
+  "tag.ny": {"en": "New York", "zh-CN": "纽约时间", "zh-TW": "紐約時間", "fr": "New York"},
+  "tag.london": {"en": "London", "zh-CN": "伦敦时间", "zh-TW": "倫敦時間", "fr": "Londres"},
+  "clock.next": {"en": "Show", "zh-CN": "切换至", "zh-TW": "切換至", "fr": "Afficher"},
+  "postmark": {"en": "Add today’s postmark", "zh-CN": "盖上今天的邮戳", "zh-TW": "蓋上今天的郵戳", "fr": "Apposer le cachet du jour"},
   "secC.title": {"en": "Selected investments", "zh-CN": "部分投资", "zh-TW": "部分投資", "fr": "Investissements"},
   "tier.led": {"en": "Led or invested", "zh-CN": "主导或参投", "zh-TW": "主導或參投", "fr": "Investissements dirigés ou réalisés"},
   "tier.exec": {"en": "Deal execution", "zh-CN": "参与执行", "zh-TW": "參與執行", "fr": "Participation à l’exécution"},
@@ -124,7 +129,7 @@ function setLang(lang) {
   const labels = {
     '.index-nav':'menu', '.menu-toggle':'menu', '.hero-nav':'explore',
     '.editions':'mode', '.languages':'language', '.view-switch':'nav.portfolio',
-    '[data-view="grid"]':'grid', '[data-view="list"]':'list'
+    '[data-view="grid"]':'grid', '[data-view="list"]':'list', '.postage':'postmark'
   };
   Object.entries(labels).forEach(([selector,key]) => {
     document.querySelector(selector).setAttribute('aria-label',T[key][lang]);
@@ -146,30 +151,46 @@ const VOL_LABEL = {
   "fr":    n => `VOL. I · N° ${n}`,
 };
 const timeZone = "Asia/Shanghai";
-const clockFormat = new Intl.DateTimeFormat("en-GB", {
-  timeZone, hour: "2-digit", minute: "2-digit", hourCycle: "h23"
-});
+const cityClock = document.querySelector('.mast-location');
+const postage = document.querySelector('.postage');
+const postalDate = new Intl.DateTimeFormat('sv-SE',{timeZone,year:'numeric',month:'2-digit',day:'2-digit'});
+const cities = [
+  ['tag.timezone', timeZone],
+  ['tag.sf', 'America/Los_Angeles'],
+  ['tag.ny', 'America/New_York'],
+  ['tag.london', 'Europe/London']
+].map(([key,zone])=>({key, formatter:new Intl.DateTimeFormat('en-GB',{
+  timeZone:zone, hour:'2-digit', minute:'2-digit', hourCycle:'h23'
+})}));
+let city = 0;
 
 // Each half of the dial lasts twelve hours. The cover's theme is independent.
 function updateLiveStrip(now = new Date()) {
-  const time = clockFormat.format(now);
+  const lang = document.documentElement.lang;
+  const time = cities[city].formatter.format(now);
   const [hour, minute] = time.split(":").map(Number);
   const clock = document.getElementById("local-time");
   clock.dateTime = time;
   clock.textContent = time;
+  const current = T[cities[city].key][lang];
+  const next = T[cities[(city+1)%cities.length].key][lang];
+  const label = cityClock.querySelector('.clock-location span');
+  label.dataset.i18n = cities[city].key;
+  label.textContent = current;
+  cityClock.title = T['clock.next'][lang] + (lang.startsWith('zh') ? '' : ' ') + next;
+  cityClock.setAttribute('aria-label',`${current} ${time} · ${cityClock.title}`);
 
   const progress = ((hour + 6) % 12 + minute / 60) / 12;
-  const angle = Math.PI * progress;
-  const x = 38 - 29 * Math.cos(angle);
-  const y = 36 - 29 * Math.sin(angle);
   const mark = document.getElementById("orbit-mark");
   mark.classList.toggle("after-dark", hour < 6 || hour >= 18);
-  mark.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)})`);
+  mark.style.setProperty('--hour-angle', (180*progress)+'deg');
   document.getElementById("elapsed").setAttribute("stroke-dashoffset", 1 - progress);
 
-  const lang = document.documentElement.lang;
+  // Both the edition and the postmark use the date in Beijing.
   const issue = Math.max(1, Math.floor((now - FYI_EPOCH) / 86400000) + 1);
   const volume = (VOL_LABEL[lang] || VOL_LABEL.en)(issue);
+  document.getElementById('postmark-day').textContent = postalDate.format(now).replaceAll('-','.');
+  document.getElementById('postmark-number').textContent = 'Nº '+issue;
   const date = now.toLocaleDateString(LOCALE_MAP[lang] || "en-US", {
     timeZone, weekday: "short", month: "short", day: "numeric"
   });
@@ -180,6 +201,16 @@ function tick() {
   setTimeout(tick,60000 - Date.now() % 60000);
 }
 tick();
+cityClock.addEventListener('click',()=>{
+  city = (city+1)%cities.length;
+  cityClock.classList.add('ready');
+  updateLiveStrip();
+  if(reducedMotion.matches) return;
+  for(const el of cityClock.querySelectorAll('time,.clock-location span')) {
+    el.animate?.([{opacity:0,transform:'translateY(5px)'},{opacity:1,transform:'translateY(0)'}],
+      {duration:360,easing:'cubic-bezier(.2,.75,.2,1)'});
+  }
+});
 document.addEventListener('visibilitychange',() => { if(!document.hidden) updateLiveStrip(); });
 
 // ─── Easter egg: click colophon → reveal editor's note ───
@@ -468,6 +499,7 @@ function enterContent(element) {
   const delay = Math.max(0,Math.min(2,peers.indexOf(element))) * 55;
   element.style.setProperty('--enter-delay',`${delay}ms`);
   element.setAttribute('data-enter','true');
+  if(element === postage.parentElement) stamp(480);
   // Allow the longest illustration sequence to finish before clearing its trigger.
   entryTimers.set(element,setTimeout(() => clearEntry(element),1700 + delay));
 }
@@ -599,14 +631,33 @@ pageRoot.classList.add('js');
 reducedMotion.addEventListener('change',() => {
   if(!reducedMotion.matches) return;
   turn?.skipTransition();
-  [sky, portfolio].forEach(element => element.getAnimations?.({subtree:true}).forEach(animation => animation.cancel()));
+  [sky, portfolio, postage, cityClock].forEach(element => element.getAnimations?.({subtree:true}).forEach(animation => animation.cancel()));
 });
 
 // Switch layouts in place, keeping the institution and role of every entry.
 const portfolio = document.getElementById('portfolio');
 const viewButtons = [...portfolio.querySelectorAll('[data-view]')];
 const plates = [...portfolio.querySelectorAll('.plate')];
+
+// Touch screens have no hover. A tap plays the same gesture, while a
+// vertical swipe is cancelled by the browser and never reaches pointerup.
+let tappedPlate, tapTimer;
+function clearTap() {
+  tappedPlate?.classList.remove('tapping');
+  tappedPlate = null;
+  clearTimeout(tapTimer);
+}
+portfolio.addEventListener('pointerup',event => {
+  if(event.pointerType !== 'touch' || !event.isPrimary) return;
+  clearTap();
+  tappedPlate = event.target.closest('.plate');
+  if(!tappedPlate) return;
+  tappedPlate.classList.add('tapping');
+  tapTimer = setTimeout(clearTap,1050);
+},{passive:true});
+
 function selectView(view,animate) {
+  clearTap();
   const moving = animate && !reducedMotion.matches && !!portfolio.animate;
   const previous = moving ? plates.map(plate => plate.getBoundingClientRect()) : [];
   portfolio.classList.toggle('list',view === 'list');
@@ -631,27 +682,48 @@ viewButtons.forEach(button => button.addEventListener('click',() => {
 try { if(localStorage.getItem('aldrich-portfolio') === 'list') selectView('list',false); } catch {}
 
 const statusLine = document.querySelector('.copy-status');
+// A tap or successful copy can interrupt the initial impression.
+let impression = 0;
+const postmark = postage.querySelector('.postmark');
+let imprint;
+function stamp(delay=0) {
+  if(!delay) {
+    const angles = [-5,-14,-8,-12];
+    postage.style.setProperty('--angle',angles[impression++ % angles.length]+'deg');
+  }
+  imprint?.cancel();
+  if(reducedMotion.matches) return;
+  imprint = postmark.animate?.([
+    {opacity:0, transform:'scale(1.46) rotate(9deg)'},
+    {offset:.38, opacity:1, transform:'scale(.94)'},
+    {offset:.58, transform:'scale(1.035)'},
+    {opacity:.9, transform:'scale(1)'}
+  ],{duration:510,delay,fill:'backwards',easing:'ease-out'});
+}
+postage.addEventListener('click',()=>stamp());
 let resetCopy;
 document.querySelectorAll('.copy').forEach(button => {
   button.addEventListener('click',async() => {
     const address = button.parentElement.querySelector('.contact-address');
-    const lang = pageRoot.lang;
     clearTimeout(resetCopy);
     document.querySelector('.copy.copied')?.classList.remove('copied');
     try {
       await navigator.clipboard.writeText(address.textContent);
       button.classList.add('copied');
-      statusLine.textContent = T.copied[lang];
+      statusLine.dataset.i18n = 'copied';
+      stamp();
     } catch {
       const range = document.createRange();
       range.selectNodeContents(address);
       const selection = window.getSelection();
       selection.removeAllRanges();
       selection.addRange(range);
-      statusLine.textContent = T.manual[lang];
+      statusLine.dataset.i18n = 'manual';
     }
+    statusLine.textContent = T[statusLine.dataset.i18n][pageRoot.lang];
     resetCopy = setTimeout(() => {
       button.classList.remove('copied');
+      delete statusLine.dataset.i18n;
       statusLine.textContent = '';
     },2400);
   });

@@ -171,20 +171,25 @@
       </button>
     </div>
     <div class="horizon">
-      <div class="mast-location">
+      <button type="button" class="mast-location js-only">
         <svg class="solar-dial js-only" viewBox="0 0 76 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round">
           <path d="M9 36a29 29 0 0 1 58 0" stroke-dasharray="1 3.55" opacity=".55"/>
           <path id="elapsed" d="M9 36a29 29 0 0 1 58 0" pathLength="1" stroke-dasharray="1"/>
           <path d="M3 36h70M38 33v6M38 12v3M17.2 24l2.6 1.5M26 15.2l1.5 2.6M50 15.2l-1.5 2.6M58.8 24l-2.6 1.5" stroke-width="1.2"/>
-          <g id="orbit-mark" transform="translate(38 7)" stroke="none">
-            <circle r="6.8" fill="var(--paper)"/>
-            <circle class="day-star" r="5" fill="var(--accent)"/>
-            <path class="crescent" fill="currentColor" d="M2 -5A5.5 5.5 0 1 0 5 2A4.8 4.8 0 0 1 2 -5Z"/>
+          <g id="orbit-mark" stroke="none">
+            <g transform="translate(9 36)">
+              <circle r="6.8" fill="var(--paper)"/>
+              <circle class="day-star" r="5" fill="var(--accent)"/>
+              <path class="crescent" fill="currentColor" d="M2 -5A5.5 5.5 0 1 0 5 2A4.8 4.8 0 0 1 2 -5Z"/>
+            </g>
           </g>
         </svg>
         <time class="js-only" id="local-time"></time>
-        <span class="js-only" data-i18n="tag.timezone">Beijing time</span>
-      </div>
+        <span class="clock-location">
+          <span data-i18n="tag.timezone">Beijing time</span>
+          <svg class="icon" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 6h13l-3-3M16 12H3l3 3"/></svg>
+        </span>
+      </button>
       <a class="down" href="#content" aria-label="Read on"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       <div class="editions js-only" role="group" aria-label="Theme">
         <button type="button" data-edition="day" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#sun"/></svg><span data-i18n="day">Day</span></button>
@@ -352,7 +357,18 @@
               </span>
             </p>
           </div>
-          <div class="plate t-coral"><span class="ico"><svg aria-hidden="true" focusable="false" viewBox="0 0 30 30"><rect class="stroke" x="6" y="4" width="18" height="22"/><circle class="stroke" cx="15" cy="16" r="6"/><circle class="stroke" cx="15" cy="16" r="2.5"/><circle class="fill" cx="9.5" cy="7.5" r=".8"/><circle class="fill" cx="12" cy="7.5" r=".8"/></svg></span><p class="nm">Garment</p><p class="desc" data-i18n="cd.garment">An all-in-one washer and dryer</p></div>
+          <div class="plate t-coral">
+            <span class="ico washer">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 30 30">
+                <rect class="stroke" x="6" y="4" width="18" height="22"/>
+                <circle class="stroke" cx="15" cy="16" r="6"/>
+                <path class="stroke" d="M11.5 16q1.75-2.3 3.5 0t3.5 0"/>
+                <circle class="fill" cx="9.5" cy="7.5" r=".8"/><circle class="fill" cx="12" cy="7.5" r=".8"/>
+              </svg>
+            </span>
+            <p class="nm">Garment</p>
+            <p class="desc" data-i18n="cd.garment">An all-in-one washer and dryer</p>
+          </div>
           <div class="plate t-red">
             <span class="ico star"><svg aria-hidden="true" focusable="false" viewBox="0 0 30 30"><path class="stroke" d="M15 4l3 8 8 1-6 6 2 8-7-4-7 4 2-8-6-6 8-1z"/></svg></span>
             <p class="nm"><a class="project-home" href="https://zakaland.com/#prd-company" target="_blank" rel="noopener noreferrer">TimeBreak<svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a></p>
@@ -390,7 +406,17 @@
         <div class="tier-label" data-i18n="tier.exec">Deal execution</div>
         <div class="pgrid exec">
           <div class="plate t-red">
-            <span class="ico fold"><svg aria-hidden="true" focusable="false" viewBox="0 0 30 30"><polyline class="stroke" points="8,7 22,7 14,15 22,23 8,23"/></svg></span>
+            <span class="ico fold">
+              <svg aria-hidden="true" focusable="false" viewBox="0 0 30 30">
+                <polyline class="stroke" points="7,7 23,7 15,15 23,23 7,23"/>
+                <g class="cube" opacity="0">
+                  <path class="fill" opacity=".16" d="m15 15 9.6-5.6v11.2L15 26.2Z"/>
+                  <path class="stroke" pathLength="1" d="M15 3.8 5.4 9.4v11.2"/>
+                  <path class="stroke" pathLength="1" d="M24.6 9.4v11.2L15 26.2"/>
+                  <path class="stroke" pathLength="1" d="M15 15 5.4 9.4"/>
+                </g>
+              </svg>
+            </span>
             <p class="nm"><span data-i18n="cd.mathmagic.name">Math Magic</span></p>
             <p class="desc">
               <span data-i18n="cd.mathmagic">AI 3D modeling and custom manufacturing</span>
@@ -546,6 +572,50 @@
       <div>
         <h2 id="hello" data-i18n="hello">What are you building?</h2>
         <p class="invitation" data-i18n="invitation">I’d love to see an early demo and hear what made you start. If you just want to swap stories, that works too.</p>
+        <button type="button" class="postage js-only" aria-label="Add today’s postmark">
+          <svg viewBox="0 0 246 144" aria-hidden="true" focusable="false">
+            <defs>
+              <mask id="perforations" maskUnits="userSpaceOnUse" x="-1" y="-1" width="98" height="122">
+                <rect width="96" height="120" fill="white" stroke="black" stroke-width="5" stroke-dasharray=".01 7.99" stroke-linecap="round"/>
+              </mask>
+              <pattern id="engraving" width="4" height="3" patternUnits="userSpaceOnUse">
+                <path d="M0 1h4" stroke="currentColor" stroke-width=".6"/>
+              </pattern>
+              <path id="cancel-arc" d="M146.5 77a31.5 31.5 0 0 1 63 0"/>
+              <path id="cancel-wave" d="M85 61q12-5 24 0t24 0"/>
+            </defs>
+            <g transform="translate(13 12)">
+              <g class="postage-paper" mask="url(#perforations)">
+                <rect width="96" height="120" fill="currentColor"/>
+                <rect x="2.8" y="2.8" width="90.4" height="114.4" fill="var(--paper)"/>
+                <rect x="6" y="6" width="84" height="108" fill="currentColor"/>
+                <rect x="8" y="8" width="80" height="86" fill="var(--paper)"/>
+                <rect x="8" y="8" width="80" height="86" fill="url(#engraving)" opacity=".18"/>
+                <circle cx="56" cy="40" r="23" fill="url(#solar)"/>
+                <use href="#crane-mark" x="14" y="22" width="68" height="57"/>
+                <path d="M9 70Q28 98 75 85" fill="none" stroke="currentColor" stroke-width=".85" stroke-dasharray="1.4 2.6"/>
+                <text x="48" y="108.5" fill="var(--paper)" text-anchor="middle" font-size="11" font-weight="590" letter-spacing="3">FYI</text>
+                <path d="M14 104.5h12m42 0h12" stroke="var(--paper)" stroke-width=".85"/>
+                <rect width="96" height="120" fill="url(#print-grain)" class="grain"/>
+              </g>
+            </g>
+            <g class="postmark">
+              <g fill="none" stroke="currentColor" stroke-width="1.45">
+                <circle cx="178" cy="77" r="45"/>
+                <circle cx="178" cy="77" r="41.5" stroke-width=".8"/>
+                <path d="M139 65h78m-78 24h78"/>
+                <use href="#cancel-wave"/><use href="#cancel-wave" y="10"/>
+                <use href="#cancel-wave" y="20"/><use href="#cancel-wave" y="30"/>
+              </g>
+              <g fill="currentColor" text-anchor="middle">
+                <text font-size="10" font-weight="620" letter-spacing="1.3"><textPath href="#cancel-arc" startOffset="50%">ALDRICH FYI</textPath></text>
+                <text id="postmark-day" x="178" y="81.5" font-size="12.2" font-weight="630" letter-spacing=".35"></text>
+                <text id="postmark-number" x="178" y="105" font-size="10.8" font-weight="560" letter-spacing="1.4"></text>
+                <circle cx="146" cy="57" r="1.8"/><circle cx="210" cy="57" r="1.8"/>
+              </g>
+            </g>
+          </svg>
+        </button>
       </div>
       <div class="contacts">
         <div class="contact-line">

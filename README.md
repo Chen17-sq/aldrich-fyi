@@ -12,6 +12,10 @@ The portfolio groups investments by firm and role. Use a verified company name a
 
 The crane, multi-stop flight path and landscape use inline SVG. A small generated grain tile is shared by the paper folds. Hold the cover crane or the space bar to separate six folded panels. Move the pointer to change perspective and release to reassemble them. A tap or Enter switches editions, starting at the sun when the View Transition API is available. The smaller crane follows the reader’s scroll or a finger along the route. The project covers animate once on hover, keyboard focus or touch-screen entry. Other browsers switch directly. Reduced motion disables movement, and English text, section links, contact details and all entries remain available without JavaScript. The site remembers language, edition and layout only when browser storage is available.
 
+Each portfolio illustration responds to the entire entry, including plain company names and entries without a website. Hover, tap or focus an existing link to see the gesture. Math Magic folds from a line into a cube. Only the destinations marked with arrows open a website.
+
+Click the cover clock to cycle between Beijing, San Francisco, New York and London. The cover theme stays independent. The stamp by the contact information shows the issue number and the date in Beijing. Press it to refresh the postmark. A successful copy also makes an impression.
+
 ## Previous revisions
 
 ### Personal introduction · November 5, 2026

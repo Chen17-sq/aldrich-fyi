@@ -43,7 +43,7 @@
 .pgrid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 0 clamp(20px,2.3vw,44px); border-top: 1px solid var(--line-strong); }
 .plate { display: block; position: relative; padding: 22px 0 26px; min-width: 0; border-bottom: 1px solid var(--line); color: var(--text); transition: color .35s var(--ease); }
 :is(a.plate, .plate:has(.project-home))::after { content: ""; pointer-events: none; position: absolute; inset: auto 0 -1px; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform .55s var(--ease); }
-.ico { display: inline-flex; color: var(--ink); margin: 0 0 17px -2px; align-items: center; transition: color .3s var(--ease), transform .5s var(--ease); }
+.ico { display: inline-flex; color: var(--ink); margin: 0 0 17px -2px; align-items: center; transition: color .23s var(--ease); }
 .ico svg { display: block; width: 32px; height: 32px; overflow: visible; }
 .ico .stroke { stroke-width: 1.4; fill: none; stroke: currentColor; stroke-linejoin: round; stroke-linecap: round; }
 .ico .fill { fill: currentColor; }
@@ -87,7 +87,7 @@
 }
 .exec .plate, .plate:only-child { display: grid; grid-template-columns: auto minmax(0,1fr); grid-template-rows: auto 1fr; align-items: start; column-gap: 13px; }
 .exec .ico, .plate:only-child .ico { grid-row: 1 / 3; margin: 0 0 0 -2px; }
-.exec .ico svg, .plate:only-child .ico svg { width: 25px; height: 25px; }
+.exec .ico svg, .plate:only-child .ico svg { width: clamp(25px,2vw,30px); height: auto; }
 .exec .nm { font-size: clamp(17px,1.32vw,21px); letter-spacing: -.025em; }
 .plate:only-child { grid-column: 1/-1; }
 .plate:only-child .ico { padding-top: 3px; }
@@ -96,7 +96,7 @@
 #portfolio.list .ico { margin: 0; padding: 0; grid-row: auto; }
 #portfolio.list .nm { font-size: clamp(16px,1.32vw,22px); }
 #portfolio.list .desc { margin: 0; }
-#portfolio.list .ico svg { width: 25px; height: 25px; }
+#portfolio.list .ico svg { width: clamp(25px,1.9vw,29px); height: auto; }
 .aside { font-size: 13px; color: var(--quiet); margin-top: 20px; }
 #portfolio .section-body > .aside { text-align: right; font-size: 15px; }
 @media (min-width: 961px) and (min-height: 540px) {
@@ -108,16 +108,22 @@
   :is(a.plate, .plate a):hover .project-arrow { color: var(--accent); transform: translate(2px,-2px); opacity: 1; }
 }
 
-/* Three project jackets, sized to the width of each book. */
-#desk .section-h { margin-bottom: 22px; }
-.desk-intro { font-size: clamp(16px,1.34vw,22px); color: var(--text); margin-bottom: 42px; letter-spacing: -.012em; }
-/* Animate just the relevant strokes once on link hover or keyboard focus. */
+/* The illustration responds to the whole entry. Links keep their own targets. */
+.plate:is(:focus-visible, :has(:focus-visible), .tapping) .ico { color: var(--accent); }
+@media (any-hover: hover) {
+  .plate:hover .ico { color: var(--accent); }
+}
 @media (prefers-reduced-motion: no-preference) {
-  .plate:is(a:focus-visible, :has(a:focus-visible)) .ico { color: var(--accent); }
-  .plate:is(a:focus-visible, :has(a:focus-visible)) .ico svg > * { animation-name: var(--gesture, none); }
-  @media (hover: hover) and (pointer: fine) {
-    .plate:is(a:hover, :has(a:hover)) .ico { color: var(--accent); }
-    .plate:is(a:hover, :has(a:hover)) .ico svg > * { animation-name: var(--gesture, none); }
+  .plate:is(:focus-visible, :has(:focus-visible), .tapping) .ico { --active-icon: 1; }
+  .plate:is(:focus-visible, :has(:focus-visible), .tapping) .ico svg > * { animation-name: var(--gesture, none); }
+  @media (any-hover: hover) {
+    .plate:hover .ico { --active-icon: 1; }
+    .plate:hover .ico svg > * { animation-name: var(--gesture, none); }
+  }
+  .ico svg {
+    pointer-events: none;
+    transform: scale(calc(1 + .14 * var(--active-icon, 0)));
+    transition: transform .36s cubic-bezier(.2,.9,.28,1.45);
   }
   .ico svg > * { animation-duration: .52s; animation-timing-function: ease-in-out; }
   .ico.mic rect, .ico.dots .fill, .ico.audio line { --gesture: icon-hop; }
@@ -125,22 +131,38 @@
   .ico.dots .fill:last-child { animation-delay: 160ms; }
   .ico.sleep path:last-child, .ico.coffee path:nth-last-child(-n+2) { --gesture: icon-rise; animation-duration: .74s; }
   .ico.sleep { --drift: 2px; }
-  .ico.brackets polyline, .ico.stride line:nth-last-child(-n+2), .ico.match .acc { --gesture: icon-shift; }
-  .ico.brackets polyline:first-child, .ico.stride line:nth-last-child(2) { --step: -2px; }
+  .ico.brackets polyline, .ico.match .acc { --gesture: icon-shift; }
+  .ico.brackets polyline:first-child { --step: -2px; }
+  .ico.stride line:nth-last-child(-n+2) { --gesture: icon-step; transform-origin: 15px 20px; }
+  .ico.stride line:last-child { --swing: -17deg; }
   .ico.spark path, .ico.hub .fill, .ico.speaker circle, .ico.nodes circle, .ico.chip rect:nth-child(2) {
     --gesture: icon-pulse; transform-box: fill-box; transform-origin: center;
   }
   .ico.nodes circle:last-of-type { animation-delay: 140ms; }
-  .ico.ring .fill, .ico.star path { --gesture: icon-turn; transform-origin: 15px 15px; animation-duration: .73s; }
-  .ico.star { --turn: 72deg; }
+  .ico.ring .fill, .ico.washer path { --gesture: icon-turn; transform-origin: 15px 15px; animation-duration: .8s; }
+  .ico.washer path { transform-origin: 15px 16px; }
+  .ico.star path { --gesture: icon-step; transform-origin: 15px 15px; --swing: 22deg; }
   .ico.waypoint .fill { --gesture: icon-trip; animation-duration: .88s; }
-  .ico.news line:not(:first-of-type), .ico.fold polyline, .ico.cursor line:last-child, .ico.robot circle:not(.acc) {
+  .ico.news line:not(:first-of-type), .ico.cursor line:last-child, .ico.robot circle:not(.acc) {
     --gesture: icon-blink; transform-box: fill-box; transform-origin: center;
   }
   .ico.news line:nth-of-type(3) { animation-delay: 70ms; }
   .ico.news line:nth-of-type(4) { animation-delay: 140ms; }
   .ico.robot { --squash: 1, .12; }
+  /* Project the five vertices of the sigma onto five corners of the cube. */
+  .fold polyline {
+    transform-origin: 15px 15px;
+    transform: matrix(calc(1 - .4 * var(--active-icon,0)), calc(.35 * var(--active-icon,0)),
+      calc(-.6 * var(--active-icon,0)), calc(1 + .05 * var(--active-icon,0)), 0, 0);
+    transition: transform .46s var(--ease);
+  }
+  .fold .cube { opacity: var(--active-icon,0); transition: opacity .22s; }
+  .fold .cube .stroke {
+    stroke-dasharray: 1; stroke-dashoffset: calc(1 - var(--active-icon,0));
+    transition: stroke-dashoffset .44s var(--ease) calc(.14s * var(--active-icon,0));
+  }
 }
+@keyframes icon-step { 43% { transform: rotate(var(--swing,17deg)); } 76% { transform: rotate(calc(-.32 * var(--swing,17deg))); } }
 @keyframes icon-hop { 39% { transform: translateY(-2.3px); } 70% { transform: translateY(.5px); } }
 @keyframes icon-rise { 58% { transform: translate(var(--drift, 0px), -3px); opacity: 0; } 59% { transform: translateY(1px); opacity: 0; } }
 @keyframes icon-shift { 42% { transform: translateX(var(--step, 2px)); } }
@@ -149,6 +171,9 @@
 @keyframes icon-trip { 25% { transform: translate(12px,0); } 50% { transform: translate(12px,12px); } 75% { transform: translate(0,12px); } }
 @keyframes icon-blink { 42% { transform: scale(var(--squash, .35, 1)); opacity: .3; } }
 
+/* Three project jackets, sized to the width of each book. */
+#desk .section-h { margin-bottom: 22px; }
+.desk-intro { font-size: clamp(16px,1.34vw,22px); color: var(--text); margin-bottom: 42px; letter-spacing: -.012em; }
 .books { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(22px,2.6vw,48px); }
 .tool { display: flex; flex-direction: column; min-width: 0; }
 .tool .name { margin-top: 28px; font-size: clamp(20px,1.77vw,30px); line-height: 1.25; font-weight: 550; letter-spacing: -.025em; color: var(--text); }
@@ -232,6 +257,19 @@
 .contact-main { padding-block: clamp(54px,6vw,108px); align-items: start; }
 .contact-main h2 { font-size: clamp(48px,5.7vw,94px); }
 .invitation { max-width: 43ch; font-size: clamp(16px,1.26vw,22px); line-height: 1.75; color: var(--text); margin-top: 26px; text-wrap: pretty; }
+/* A small print of the cover, cancelled with the date of this edition. */
+.postage { display: block; width: clamp(215px,17vw,264px); margin-top: 26px; }
+.postage svg { display: block; width: 100%; overflow: visible; }
+.postage-paper { transform-origin: 48px 60px; transform: rotate(-7deg); }
+.postmark { color: var(--accent); opacity: .9; transform-origin: 178px 77px; rotate: var(--angle,-10deg); font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) {
+  .postage-paper { transition: transform .42s var(--ease); }
+  .postage:focus-visible .postage-paper { transform: translateY(-4px) rotate(-3deg); }
+  @media (any-hover: hover) {
+    .postage:hover .postage-paper { transform: translateY(-4px) rotate(-3deg); }
+  }
+  .postage:active .postage-paper { transform: scale(.96) rotate(-6deg); transition-duration: .1s; }
+}
 .contact-line { display: grid; grid-template-columns: minmax(0,1fr) 36px; gap: 0 16px; align-items: center; border-bottom: 1px solid var(--line); padding: 16px 0; }
 .contact-line:first-child { padding-top: 0; }
 .contact-line > span:first-child { grid-column: 1/-1; color: var(--quiet); font-size: 13px; }
@@ -322,6 +360,7 @@
   .contact-main h2 { max-width: 13ch; }
   :lang(zh) .contact-main h2 { font-size: clamp(35px,8vw,53px); }
   .invitation { margin-top: 20px; max-width: 50ch; }
+  .postage { width: 184px; margin-top: 16px; }
   .contacts { width: 100%; }
   .contact-address { font-size: clamp(16px,4.5vw,23px); }
   .links { font-size: 14px; gap: 0 18px; }
@@ -361,8 +400,9 @@
     }
     .exec .ico { grid-row: auto; }
   }
-  #portfolio.list .plate { grid-template-columns: minmax(0,43fr) minmax(0,57fr); column-gap: 14px; }
-  #portfolio.list .ico { display: none; }
+  #portfolio.list .plate { grid-template-columns: 23px minmax(0,1fr); gap: 4px 11px; }
+  #portfolio.list .ico { grid-row: 1/3; align-self: start; margin-left: -2px; }
+  #portfolio.list .ico svg { width: 23px; }
   #portfolio.list .nm { font-size: 15px; }
   #portfolio:lang(zh) .section-h { display: flex; flex-wrap: nowrap; }
   #portfolio:lang(zh) .section-h .rule { margin-left: 0; }
