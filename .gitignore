@@ -11,3 +11,6 @@ node_modules/
 # Generated, self-contained review copy. Rebuild with scripts/build-preview.py.
 /review/*.html
 /review/*.zip
+
+# Local screen recording of the review build.
+/review/*.mp4

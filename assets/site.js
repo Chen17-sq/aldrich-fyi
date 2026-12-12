@@ -1,101 +1,98 @@
 
 // ─── i18n dictionary (en / zh-CN / zh-TW / fr) ─────────────────
 const T = {
-  "note.label":{"en": "About me", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
-  "nav.about":{"en": "About", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
-  "contact.personal":{"en": "Personal email", "zh-CN": "个人邮箱", "zh-TW": "個人信箱", "fr": "E-mail personnel"},
-  "contact.work":{"en": "Work email", "zh-CN": "工作邮箱", "zh-TW": "工作信箱", "fr": "E-mail professionnel"},
-  "bio.background": {
-      "zh-CN": "我是<strong>陈思蕲，Aldrich</strong>。现在在<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\"><strong>高瓴</strong></a>做早期投资，主要看 <strong>AI2C 软硬件</strong>和 <strong>AI Infra</strong>，之前在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\"><strong>红杉</strong></a>。我在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\"><strong>香港中文大学（深圳）</strong></a>学过量化、电子工程和物理，也和朋友一起创办过 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\"><strong>AccSeed+</strong></a>。",
-      "zh-TW": "我是<strong>陳思蘄，Aldrich</strong>。現在在<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\"><strong>高瓴</strong></a>做早期投資，主要看 <strong>AI2C 軟硬體</strong>和 <strong>AI Infra</strong>，之前在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\"><strong>紅杉</strong></a>。我在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\"><strong>香港中文大學（深圳）</strong></a>學過量化、電子工程和物理，也和朋友一起創辦過 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\"><strong>AccSeed+</strong></a>。",
-      "en": "I’m <strong>Aldrich Chen</strong> (陈思蕲). I invest in early-stage companies at <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\"><strong>Hillhouse</strong></a>, focusing on <strong>consumer AI software and hardware (AI2C)</strong> and <strong>AI infrastructure</strong>. Before that, I was at <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\"><strong>HongShan</strong></a>. I studied quantitative finance, electrical engineering and physics at <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\"><strong>The Chinese University of Hong Kong, Shenzhen</strong></a>, and co-founded <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\"><strong>AccSeed+</strong></a> with friends.",
-      "fr": "Je m’appelle <strong>Aldrich Chen</strong> (陈思蕲). Chez <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\"><strong>Hillhouse</strong></a>, j’investis dans des start-up en phase de démarrage, principalement dans <strong>l’IA grand public — logiciels et matériel (AI2C)</strong> — et <strong>les infrastructures d’IA</strong>. Avant cela, j’étais chez <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\"><strong>HongShan</strong></a>. J’ai étudié la finance quantitative, le génie électrique et la physique à <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\"><strong>l’Université chinoise de Hong Kong (Shenzhen)</strong></a>, et j’ai cofondé <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\"><strong>AccSeed+</strong></a> avec des amis."
-  },
-  "bio.interests": {
-      "zh-CN": "我对很多事情都容易起兴趣，感兴趣了，就想找做这件事的人聊聊。聊生意，也聊各自为什么会走到这里。自己偶尔也动手，写过<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\"><strong>追踪新产品</strong></a>、<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\"><strong>整理逐字稿</strong></a>和 <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\"><strong>AI 记忆</strong></a>的工具。有些东西是工作需要，有些纯粹是想知道能不能做出来。至于有没有用，倒不一定急着在开始之前就想清楚。<a href=\"#contact\"><strong>欢迎来认识</strong></a>，工作之外的话题也很欢迎。",
-      "zh-TW": "我對很多事情都容易起興趣，感興趣了，就想找做這件事的人聊聊。聊生意，也聊各自為什麼會走到這裡。自己偶爾也動手，寫過<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\"><strong>追蹤新產品</strong></a>、<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\"><strong>整理逐字稿</strong></a>和 <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\"><strong>AI 記憶</strong></a>的工具。有些東西是工作需要，有些純粹是想知道能不能做出來。至於有沒有用，倒不一定急著在開始之前就想清楚。<a href=\"#contact\"><strong>歡迎來認識</strong></a>，工作之外的話題也很歡迎。",
-      "en": "I’m curious about a lot of things, and that usually leads me to the people behind them. I like talking shop and swapping stories about how we got here. I tinker, too: I’ve built tools to <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\"><strong>track new products</strong></a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\"><strong>clean up transcripts</strong></a> and <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\"><strong>give AI a memory</strong></a>. Some are for work; others are just to see if I can build them. I don’t always need to know they’ll be useful before I start. <a href=\"#contact\"><strong>Say hello</strong></a>—there’s plenty to talk about outside work, too.",
-      "fr": "Je m’intéresse à beaucoup de choses. Quand un sujet m’accroche, j’aime rencontrer les gens qui s’y consacrent et discuter avec eux. On parle de business et de nos parcours. Je bricole aussi de temps en temps : j’ai développé des outils pour <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\"><strong>suivre de nouveaux produits</strong></a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\"><strong>corriger des transcriptions</strong></a> et <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\"><strong>donner une mémoire à l’IA</strong></a>. Certains me servent au travail ; pour d’autres, j’avais simplement envie de voir si j’arriverais à les faire. Je n’ai pas toujours besoin de savoir à quoi ça servira avant de me lancer. <a href=\"#contact\"><strong>N’hésitez pas à m’écrire</strong></a>, pour parler travail ou de tout autre chose."
-  },
-  "skip":{"en":"Skip to content","zh-CN":"跳至正文","zh-TW":"跳至正文","fr":"Aller au contenu"},
-  "read.on":{"en":"Read on","zh-CN":"继续阅读","zh-TW":"繼續閱讀","fr":"Lire la suite"},
-  "hero.tagline": {"en": "builder by night.<br>investor by day.", "zh-CN": "白天投资人，<br>晚上写代码。", "zh-TW": "白天投資人，<br>晚上寫代碼。", "fr": "je code la nuit.<br>j’investis le jour."},
-  "nav.cities":{"en":"Cities","zh-CN":"双城之间","zh-TW":"雙城之間","fr":"Villes"},
-  "nav.drawn": {"en": "Drawn to", "zh-CN": "心之所向", "zh-TW": "心之所向", "fr": "Intérêts"},
-  "nav.portfolio":{"en":"Portfolio","zh-CN":"部分投资","zh-TW":"部分投資","fr":"Portefeuille"},
-  "nav.desk": {"en": "The desk", "zh-CN": "桌面上", "zh-TW": "桌面上", "fr": "Mes outils"},
+  "hh.focus": {"en":"Early stage · AI & tech","zh-CN":"早期 · AI 与科技","zh-TW":"早期 · AI 與科技","fr":"Amorçage · IA et technologies"},
+  "hs.focus": {"en":"Multi-stage · AI & deep tech","zh-CN":"多阶段 · AI 与硬科技","zh-TW":"多階段 · AI 與硬科技","fr":"Tous stades · IA et deep tech"},
+  "name.cn": {"en": "陈思蕲", "zh-CN": "陈思蕲", "zh-TW": "陳思蘄", "fr": "陈思蕲"},
+  "day": {"en": "Day", "zh-CN": "白天", "zh-TW": "白天", "fr": "Jour"},
+  "night": {"en": "Night", "zh-CN": "夜晚", "zh-TW": "夜晚", "fr": "Nuit"},
+  "hero.portfolio": {"en": "Selected investments", "zh-CN": "看投资项目", "zh-TW": "看投資項目", "fr": "Investissements"},
+  "hero.desk": {"en": "Things I’ve built", "zh-CN": "看我的作品", "zh-TW": "看我的作品", "fr": "Mes outils"},
+  "hero.intro": {"en": "At Hillhouse, I invest early in consumer AI, from apps and devices to the infrastructure behind them.", "zh-CN": "我在高瓴做早期投资，主要看消费级 AI 软硬件和 AI 基础设施。", "zh-TW": "我在高瓴做早期投資，主要看消費級 AI 軟硬體和 AI 基礎設施。", "fr": "Chez Hillhouse, j’investis très tôt dans l’IA grand public, des applications aux appareils et aux infrastructures qui les font tourner."},
+  "hero.after": {"en": "I build tools for my own desk. One remembers the names I keep having to correct in interview transcripts.", "zh-CN": "我写了几个自己用的小工具。比如，整理访谈时，同一个人名只要改一遍，下次它就记住了。", "zh-TW": "我寫了幾個自己用的小工具。比如，整理訪談時，同一個人名只要改一遍，下次它就記住了。", "fr": "Je crée des outils pour mon travail. L’un d’eux retient les noms que je corrige sans cesse dans mes transcriptions."},
+  "note.label": {"en": "About me", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
+  "nav.about": {"en": "About", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
+  "contact.personal": {"en": "Personal email", "zh-CN": "个人邮箱", "zh-TW": "個人信箱", "fr": "E-mail personnel"},
+  "contact.work": {"en": "Work email", "zh-CN": "工作邮箱", "zh-TW": "工作信箱", "fr": "E-mail professionnel"},
+  "bio.background": {"en": "I’m <strong>Aldrich Chen</strong> (陈思蕲). I split my time between Beijing and Shenzhen. Before joining <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, I was at <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. I studied quantitative finance, electrical engineering and physics at <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">The Chinese University of Hong Kong, Shenzhen</a>, where a few friends and I started <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>.", "zh-CN": "我是<strong>陈思蕲</strong>（Aldrich），平时在北京和深圳两地跑。来<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">红杉</a>做投资。大学在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大学（深圳）</a>，学过量化金融、电子工程和物理，也和朋友一起创办了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "zh-TW": "我是<strong>陳思蘄</strong>（Aldrich），平常往返北京和深圳。來<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">紅杉</a>做投資。大學在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大學（深圳）</a>，學過量化金融、電子工程和物理，也和朋友一起創辦了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "fr": "Je m’appelle <strong>Aldrich Chen</strong> (陈思蕲). Je partage mon temps entre Pékin et Shenzhen. Avant de rejoindre <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, j’étais chez <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. J’ai étudié la finance quantitative, le génie électrique et la physique à <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">l’Université chinoise de Hong Kong (Shenzhen)</a>, où j’ai cofondé <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a> avec des amis."},
+  "bio.interests": {"en": "One question I like to ask founders is “Before you built this, how did you manage without it?” My own projects grew out of small frustrations at work. I wanted to <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">spot new hardware</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">clean up transcripts</a> and <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">give my AI a memory</a> I could take with me.", "zh-CN": "我喜欢问创始人，“做这个产品之前，你自己是怎么解决这个问题的？”我写的几个工具，都始于很具体的需要。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早点发现有意思的硬件</a>，想<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改几遍逐字稿</a>，还想换个模型也能<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">带走自己的 AI 记忆</a>。", "zh-TW": "我喜歡問創辦人一句話，「做這個產品之前，你自己是怎麼解決這個問題的？」我寫的幾個工具，都始於很具體的需要。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早點發現有意思的硬體</a>，想<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改幾遍逐字稿</a>，還想換個模型也能<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">帶走自己的 AI 記憶</a>。", "fr": "J’aime savoir comment tout a commencé. Avant de créer ce produit, comment faisiez-vous ? Mes propres outils sont nés de besoins très concrets. Je voulais <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">repérer de nouveaux appareils</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">corriger mes transcriptions</a> et <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">garder la mémoire de mon IA</a> en changeant de modèle."},
+  "skip": {"en": "Skip to content", "zh-CN": "跳至正文", "zh-TW": "跳至正文", "fr": "Aller au contenu"},
+  "read.on": {"en": "Read on", "zh-CN": "继续阅读", "zh-TW": "繼續閱讀", "fr": "Lire la suite"},
+  "hero.tagline": {"en": "Investor by day. <em>Builder by night.</em>", "zh-CN": "白天做投资，晚上写代码。", "zh-TW": "白天做投資，晚上寫程式。", "fr": "J’investis le jour. <em>Je code la nuit.</em>"},
+  "nav.portfolio": {"en": "Portfolio", "zh-CN": "部分投资", "zh-TW": "部分投資", "fr": "Portefeuille"},
+  "nav.desk": {"en": "Projects", "zh-CN": "个人作品", "zh-TW": "個人作品", "fr": "Mes outils"},
   "nav.contact": {"en": "Say hello", "zh-CN": "打个招呼", "zh-TW": "打個招呼", "fr": "Me contacter"},
-  "note.body":     {"en":"the best decisions feel like noticing, not choosing.<br><span class=\"attr\">— from a notebook</span>","zh-CN":"最好的决定，更像是注意到，而非选择。<br><span class=\"attr\">—— 笔记本上的一行</span>","zh-TW":"最好的決定，更像是注意到，而非選擇。<br><span class=\"attr\">—— 筆記本上的一行</span>","fr":"les meilleures décisions ressemblent à un constat, pas à un choix.<br><span class=\"attr\">— d'un carnet</span>"},
-  "byline":        {"en":"By <strong>Aldrich Chen</strong> · 陈思蕲","zh-CN":"<strong>陈思蕲</strong> · Aldrich Chen","zh-TW":"<strong>陳思蘄</strong> · Aldrich Chen","fr":"Par <strong>Aldrich Chen</strong> · 陈思蕲"},
-  "tag.cities":    {"en":"Beijing / Shenzhen","zh-CN":"北京 / 深圳","zh-TW":"北京 / 深圳","fr":"Pékin / Shenzhen"},
-  "tag.tagline": {"en": "builder by night. investor by day.", "zh-CN": "白天投资人，晚上写代码。", "zh-TW": "白天投資人，晚上寫代碼。", "fr": "je code la nuit. j’investis le jour."},
-
-
-  "secA.title": {"en": "Between Cities", "zh-CN": "两城之间", "zh-TW": "兩城之間", "fr": "Entre deux villes"},
-  "secA.body": {"en": "beijing and shenzhen, in rotation. occasionally in transit. have laptop, will show up.", "zh-CN": "北京和深圳轮转，偶尔在路上。带着电脑，随时出现。", "zh-TW": "北京和深圳輪轉，偶爾在路上。帶著電腦，隨時出現。", "fr": "Je partage mon temps entre Pékin et Shenzhen. Parfois en déplacement, mon ordinateur à portée de main."},
-
-  "secB.title": {"en": "Drawn To", "zh-CN": "我喜欢什么", "zh-TW": "我喜歡什麼", "fr": "Ce qui m’attire"},
-  "drawn.1":       {"en":"a product that makes me put down my coffee.","zh-CN":"一个让我放下咖啡的产品。","zh-TW":"一個讓我放下咖啡的產品。","fr":"un produit qui me fait poser ma tasse de café."},
-  "drawn.2":       {"en":"a person who changes the temperature of a room.","zh-CN":"一个能改变房间温度的人。","zh-TW":"一個能改變房間溫度的人。","fr":"une personne qui change la température d'une pièce."},
-  "drawn.3":       {"en":"an idea still turning over in my head on the walk home.","zh-CN":"一个走回家路上还在脑子里翻滚的想法。","zh-TW":"一個走回家路上還在腦子裡翻滾的想法。","fr":"une idée qui me trotte encore dans la tête sur le chemin du retour."},
-  "drawn.aside":   {"en":"if any of that sounds like something you're making — or something you are — say hi.","zh-CN":"如果上面任何一条像你正在做的事情，或者像你这个人，来打个招呼吧。","zh-TW":"如果上面任何一條像你正在做的事情，或者像你這個人，來打個招呼吧。","fr":"si l'un de ces points ressemble à ce que vous faites — ou à qui vous êtes — dites bonjour."},
-
-  "secC.title": {"en": "Selected Portfolio", "zh-CN": "部分投资", "zh-TW": "部分投資", "fr": "Quelques investissements"},
-  "tier.led":      {"en":"Led / Invested","zh-CN":"主导 / 参投","zh-TW":"主導 / 參投","fr":"Dirigé / Investi"},
-  "tier.exec":     {"en":"Executed","zh-CN":"协助参与","zh-TW":"協助參與","fr":"Exécuté"},
-  "hh.meta":       {"en":"Apr 2025 — Now · Early-Stage · AI / Tech","zh-CN":"2025年4月至今 · 早期 · AI / 科技","zh-TW":"2025年4月至今 · 早期 · AI / 科技","fr":"Avr 2025 — Présent · Amorçage · IA / Tech"},
-  "hs.meta":       {"en":"2024 — 2025 · Multi-Stage · AI / Deep Tech","zh-CN":"2024-2025 · 多阶段 · AI / 深科技","zh-TW":"2024-2025 · 多階段 · AI / 深科技","fr":"2024-2025 · Multi-stade · IA / Deep Tech"},
-  "hs.fka":        {"en":"f.k.a. Sequoia Capital China.","zh-CN":"原红杉资本中国。","zh-TW":"原紅杉資本中國。","fr":"anciennement Sequoia Capital China."},
-  "portfolio.aside":{"en":"a fuller list lives on <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>.","zh-CN":"完整列表在 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>。","zh-TW":"完整列表在 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>。","fr":"la liste complète est sur <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>."},
-
-  "secD.title": {"en": "From the Desk", "zh-CN": "桌面上", "zh-TW": "桌面上", "fr": "Mes outils"},
-  "desk.intro": {"en": "a few tools i built to make my own work a little less annoying. shared in case they do the same for you.", "zh-CN": "写了几个小工具，主要是为了不让自己烦自己。开放出来，万一也能让你少烦点。", "zh-TW": "寫了幾個小工具，主要是為了不讓自己煩自己。開放出來，萬一也能讓你少煩點。", "fr": "Quelques outils que j’ai codés pour me simplifier la vie. Je les partage au cas où ils pourraient aussi vous servir."},
-  "ks.desc":       {"en":"a daily newspaper tracking china-origin consumer hardware projects on Kickstarter — pre-launch, live, recently funded. cron at 08:00 Beijing. editorial design.","zh-CN":"一份每日报纸，追踪 Kickstarter 上中国背景的消费硬件项目 —— 未发布、在筹、已结束。每天北京时间 08:00 自动更新。编辑设计。","zh-TW":"一份每日報紙，追蹤 Kickstarter 上中國背景的消費硬體項目 —— 未發布、在籌、已結束。每天北京時間 08:00 自動更新。編輯設計。","fr":"un quotidien qui suit les projets de hardware grand-public d'origine chinoise sur Kickstarter — pré-lancement, en cours, récemment financés. cron à 08:00 Pékin. design éditorial."},
-  "cs.desc":       {"en":"local-first ASR transcript editor with a compounding terminology library. bring your own model. python + sveltekit + sqlite.","zh-CN":"本地优先的 ASR 转录编辑器，带累积式术语库。自带模型。Python + SvelteKit + SQLite。","zh-TW":"本地優先的 ASR 轉錄編輯器，帶累積式術語庫。自帶模型。Python + SvelteKit + SQLite。","fr":"éditeur de transcriptions ASR local-first avec une bibliothèque terminologique cumulative. apportez votre propre modèle. python + sveltekit + sqlite."},
-  "op.desc":       {"en":"your AI memory, owned by you. local-first persona graph extracted from real conversations — imessage, wechat, calendar — exposed via mcp for any agent. python + sqlite + sveltekit. private alpha.","zh-CN":"你的 AI 记忆，长在自己 Mac 上。从真实对话（iMessage、微信、日历）里提取人物、承诺、事件，通过 MCP 暴露给任何 agent。Python + SQLite + SvelteKit。私有 alpha。","zh-TW":"你的 AI 記憶，長在自己 Mac 上。從真實對話（iMessage、微信、日曆）裡提取人物、承諾、事件，通過 MCP 暴露給任何 agent。Python + SQLite + SvelteKit。私有 alpha。","fr":"votre mémoire IA, à vous. graphe persona local-first extrait de vraies conversations — imessage, wechat, calendrier — exposé via mcp pour tout agent. python + sqlite + sveltekit. alpha privée."},
-
-  "credo": {"en": "\"Non-Consensus Explorer & Dreamer, fueled by pure curiosity and genuine passion.\"", "zh-CN": "「非共识的探索者与做梦的人，全凭好奇与真诚。」", "zh-TW": "「非共識的探索者與做夢的人，全憑好奇與真誠。」", "fr": "« Explorateur à contre-courant et rêveur, porté par la curiosité et une passion sincère. »"},
-  "wechat":        {"en":"WeChat: 18574843907","zh-CN":"微信: 18574843907","zh-TW":"微信: 18574843907","fr":"WeChat: 18574843907"},
-  "colophon":      {"en":"The Aldrich · aldrich.fyi · Vol. I · Nothing here is fit to print","zh-CN":"The Aldrich · aldrich.fyi · Vol. I · 此处所载，皆不宜付印","zh-TW":"The Aldrich · aldrich.fyi · Vol. I · 此處所載，皆不宜付印","fr":"The Aldrich · aldrich.fyi · Vol. I · Rien ici n'est digne d'être imprimé"},
-
-  // ── Company descriptions ─────────────────────────────────────
-  "cd.same":       {"en":"AI coding · screenshot to working app","zh-CN":"AI 编码 · 截图直接变成可用 App","zh-TW":"AI 編碼 · 截圖直接變成可用 App","fr":"code IA · le screenshot devient l'app"},
-  "cd.intent":     {"en":"AI messaging · stay close across languages","zh-CN":"AI 通讯 · 让语言不再是距离","zh-TW":"AI 通訊 · 讓語言不再是距離","fr":"messagerie IA · rester proche, peu importe la langue"},
-  "cd.pikaia":     {"en":"user research · 12× faster, AI-led","zh-CN":"用户调研 · AI 主导，12 倍速","zh-TW":"用戶調研 · AI 主導，12 倍速","fr":"recherche utilisateur · 12× plus vite, dirigé par IA"},
-  "cd.paperboy":   {"en":"ambient desktop · before you ask","zh-CN":"环境式桌面 · 先你一步","zh-TW":"環境式桌面 · 先你一步","fr":"bureau ambiant · avant que vous demandiez"},
-  "cd.raizz":      {"en":"AI sleep · for people who can't","zh-CN":"AI 睡眠 · 给睡不着的人","zh-TW":"AI 睡眠 · 給睡不著的人","fr":"sommeil IA · pour ceux qui n'y arrivent pas"},
-  "cd.ateve.name": {"en":"Ateve","zh-CN":"Ateve","zh-TW":"Ateve","fr":"Ateve"},
-  "cd.ateve.desc": {"en":"AI search infra · query the world","zh-CN":"AI 搜索基础设施 · 对整个世界发起 query","zh-TW":"AI 搜尋基礎設施 · 對整個世界發起 query","fr":"infra de recherche IA · interroger le monde entier"},
-  "cd.nori":       {"en":"AI calendar device · first AI device for homemakers","zh-CN":"AI 日历机 · 家庭主妇的第一个 AI 设备","zh-TW":"AI 日曆機 · 家庭主婦的第一個 AI 設備","fr":"calendrier IA · premier appareil IA pour la maison"},
-  "cd.youware":    {"en":"AI vibe-coding community","zh-CN":"AI vibe coding 社区","zh-TW":"AI vibe coding 社群","fr":"communauté de vibe-coding IA"},
-  "cd.picaa":      {"en":"AI desk pet · changes outfits with the case","zh-CN":"AI 桌宠 · 换壳就是换衣服","zh-TW":"AI 桌寵 · 換殼就是換衣服","fr":"compagnon IA · change de tenue avec la coque"},
-  "cd.vastnaut":   {"en":"exoskeleton · stand up like you're thirty","zh-CN":"外骨骼 · 70 岁能像 30 岁那样站起来","zh-TW":"外骨骼 · 70 歲能像 30 歲那樣站起來","fr":"exosquelette · se lever comme à trente ans"},
-  "cd.scientific": {"en":"second brain · grown from your calendar","zh-CN":"第二大脑 · 从日历长出来的人际网","zh-TW":"第二大腦 · 從日曆長出來的人際網","fr":"second cerveau · né de votre calendrier"},
-  "cd.bubbleflow": {"en":"spatial speaker · sound you can almost see","zh-CN":"空间屏音响 · 看得见的声音","zh-TW":"空間屏音響 · 看得見的聲音","fr":"enceinte spatiale · le son qu'on voit presque"},
-  "cd.dify":       {"en":"agentic workflows · LEGO for agents","zh-CN":"Agent 工作流 · Agent 的乐高","zh-TW":"Agent 工作流 · Agent 的樂高","fr":"workflows agentiques · des LEGO pour agents"},
-  "cd.garment":    {"en":"washer-dryer · the one a designer would buy","zh-CN":"洗烘一体机 · 设计师会买的那台","zh-TW":"洗烘一體機 · 設計師會買的那台","fr":"lave-linge séchant · celui qu'un designer achèterait"},
-  "cd.rgb":        {"en":"anime-native content · fandoms build themselves","zh-CN":"二次元内容 · 粉丝自我生长","zh-TW":"二次元內容 · 粉絲自我生長","fr":"contenu anime-natif · les fandoms se construisent seuls"},
-  "cd.caye.name":  {"en":"CAYE","zh-CN":"CAYE · 咖爷科技","zh-TW":"CAYE · 咖爷科技","fr":"CAYE"},
-  "cd.caye":       {"en":"commercial coffee machines · the 1000th cup tastes like the first","zh-CN":"商用咖啡机 · 第 1000 杯和第一杯一样好","zh-TW":"商用咖啡機 · 第 1000 杯和第一杯一樣好","fr":"machines à café pro · la 1000ᵉ tasse a le goût de la première"},
-  "cd.mazu":       {"en":"interactive content · posts you can press","zh-CN":"互动内容 · 不止能看，还能按","zh-TW":"互動內容 · 不止能看，還能按","fr":"contenu interactif · des posts qu'on peut presser"},
-  "cd.aibrary":    {"en":"AI learning · a teacher who actually knows you","zh-CN":"AI 学习陪伴 · 一位真的懂你的老师","zh-TW":"AI 學習陪伴 · 一位真的懂你的老師","fr":"apprentissage IA · un professeur qui vous connaît vraiment"},
-  "cd.mathmagic.name": {"en":"Math Magic","zh-CN":"Math Magic · 数美万物","zh-TW":"Math Magic · 數美萬物","fr":"Math Magic"},
-  "cd.mathmagic":  {"en":"AI 3D modeling · photo in, printable out","zh-CN":"AI 3D 建模 · 一张照片，一个可打印的物件","zh-TW":"AI 3D 建模 · 一張照片，一個可打印的物件","fr":"modélisation 3D · une photo entre, un objet imprimable sort"},
-  "cd.deeplink":   {"en":"AI LinkedIn · the network you didn't know you had","zh-CN":"AI 版 LinkedIn · 你不知道你拥有的人脉","zh-TW":"AI 版 LinkedIn · 你不知道你擁有的人脈","fr":"LinkedIn par IA · le réseau que vous ne saviez pas avoir"},
-  "cd.ringconn":   {"en":"smart ring · health, slipped on a finger","zh-CN":"智能戒指 · 把身体戴在手指上","zh-TW":"智能戒指 · 把身體戴在手指上","fr":"bague connectée · la santé glissée à un doigt"},
-  "cd.luxshare.name": {"en":"Luxshare","zh-CN":"Luxshare · 立讯精密","zh-TW":"Luxshare · 立訊精密","fr":"Luxshare"},
-  "cd.luxshare":   {"en":"precision electronics · inside the things you hold","zh-CN":"精密电子 · 你手里产品的里面","zh-TW":"精密電子 · 你手裡產品的裡面","fr":"électronique de précision · ce qu'il y a dans vos mains"},
-  "cd.ignis":      {"en":"AI for Science · where AGI does its homework","zh-CN":"AI for Science · AGI 做练习题的地方","zh-TW":"AI for Science · AGI 做練習題的地方","fr":"IA pour la Science · là où l'AGI fait ses devoirs"},
-  "cd.agilex":     {"en":"embodied AI · a body for the model","zh-CN":"具身智能 · 给模型一副身体","zh-TW":"具身智能 · 給模型一副身體","fr":"IA incarnée · un corps pour le modèle"},
+  "note.body": {"en": "the best decisions feel like noticing, not choosing.<br><span class=\"attr\">— from a notebook</span>", "zh-CN": "最好的决定，更像是注意到，而非选择。<br><span class=\"attr\">—— 笔记本上的一行</span>", "zh-TW": "最好的決定，更像是注意到，而非選擇。<br><span class=\"attr\">—— 筆記本上的一行</span>", "fr": "les meilleures décisions ressemblent à un constat, pas à un choix.<br><span class=\"attr\">— d'un carnet</span>"},
+  "tag.cities": {"en": "Beijing / Shenzhen", "zh-CN": "北京 / 深圳", "zh-TW": "北京 / 深圳", "fr": "Pékin / Shenzhen"},
+  "secC.title": {"en": "Selected investments", "zh-CN": "部分投资", "zh-TW": "部分投資", "fr": "Investissements"},
+  "tier.led": {"en": "Led or invested", "zh-CN": "主导或参投", "zh-TW": "主導或參投", "fr": "Investissements dirigés ou réalisés"},
+  "tier.exec": {"en": "Deal execution", "zh-CN": "参与执行", "zh-TW": "參與執行", "fr": "Participation à l’exécution"},
+  "hh.meta": {"en": "Apr 2025 – Present", "zh-CN": "2025 年 4 月至今", "zh-TW": "2025 年 4 月至今", "fr": "Avril 2025 – présent"},
+  "hs.meta": {"en": "2024 – 2025", "zh-CN": "2024 – 2025", "zh-TW": "2024 – 2025", "fr": "2024 – 2025"},
+  "hs.fka": {"en": "Formerly Sequoia Capital China.", "zh-CN": "原红杉资本中国。", "zh-TW": "原紅杉資本中國。", "fr": "Anciennement Sequoia Capital China."},
+  "portfolio.aside": {"en": "More on <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "zh-CN": "更多项目见 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "zh-TW": "更多項目見 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "fr": "La suite sur <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>"},
+  "secD.title": {"en": "Things I’ve built", "zh-CN": "自己做的工具", "zh-TW": "自己做的工具", "fr": "Mes outils"},
+  "desk.intro": {"en": "I made these for my own desk. Maybe one belongs on yours.", "zh-CN": "这几个工具原本都是写给自己用的。你也可以试试。", "zh-TW": "這幾個工具原本都是寫給自己用的。你也可以試試。", "fr": "J’ai créé ces trois outils pour mon travail. À vous de les essayer."},
+  "ks.desc": {"en": "A morning paper for Chinese hardware on Kickstarter. It tracks upcoming launches, live campaigns and newly funded projects. Out at 8 a.m. Beijing time.", "zh-CN": "每天早上八点，把中国团队在 Kickstarter 上即将发布、正在众筹和刚筹完款的消费硬件，排成一份晨报。", "zh-TW": "每天早上八點，把中國團隊在 Kickstarter 上即將發布、正在募資和剛募完款的消費硬體，排成一份晨報。", "fr": "Tous les matins à 8 h, heure de Pékin, une revue des appareils conçus en Chine et présentés sur Kickstarter, avant, pendant et après la campagne."},
+  "cs.desc": {"en": "Correct a name or a technical term once and keep it for the next transcript. The editor runs locally and works with your choice of model.", "zh-CN": "人名和术语改过一遍，就存进词库，下次整理访谈接着用。编辑器在本地运行，模型自己选。", "zh-TW": "人名和術語改過一遍，就存進詞庫，下次整理訪談接著用。編輯器在本機執行，模型自己選。", "fr": "Une fois corrigés, les noms et le vocabulaire technique restent dans votre lexique pour les prochains entretiens. L’éditeur fonctionne en local avec le modèle de votre choix."},
+  "op.desc": {"en": "A memory you can take from one AI assistant to another. It connects people, conversations and commitments from iMessage, WeChat and your calendar on your Mac. Private alpha.", "zh-CN": "从 iMessage、微信和日历里，理出你跟谁聊过、说好要做什么。记录留在自己的 Mac 上，换个 AI 助手也能接着用。小范围内测中。", "zh-TW": "從 iMessage、微信和行事曆裡，整理出你跟誰聊過、約好要做什麼。紀錄留在自己的 Mac 上，換個 AI 助手也能接著用。小規模測試中。", "fr": "Une mémoire qui vous suit d’un assistant IA à l’autre. Sur votre Mac, elle relie contacts, échanges et engagements tirés d’iMessage, de WeChat et de votre calendrier. Alpha privée."},
+  "wechat": {"en": "WeChat", "zh-CN": "微信", "zh-TW": "微信", "fr": "WeChat"},
+  "colophon": {"en": "Aldrich FYI", "zh-CN": "Aldrich FYI", "zh-TW": "Aldrich FYI", "fr": "Aldrich FYI"},
+  "cd.same": {"en": "From screenshot to working app", "zh-CN": "把截图变成能用的应用", "zh-TW": "把截圖變成能用的應用程式", "fr": "De la capture d’écran à l’application"},
+  "cd.intent": {"en": "Messaging across languages", "zh-CN": "用自己的语言跨语种聊天", "zh-TW": "用自己的語言跨語言聊天", "fr": "Messagerie multilingue"},
+  "cd.pikaia": {"en": "AI interviews for user research", "zh-CN": "用 AI 做用户访谈", "zh-TW": "用 AI 做使用者訪談", "fr": "Entretiens utilisateurs menés par une IA"},
+  "cd.paperboy": {"en": "A desktop assistant that anticipates requests", "zh-CN": "主动提供帮助的桌面助手", "zh-TW": "主動提供協助的桌面助手", "fr": "Un assistant de bureau qui anticipe les demandes"},
+  "cd.raizz": {"en": "AI sleep support", "zh-CN": "帮助入睡的 AI 产品", "zh-TW": "幫助入睡的 AI 產品", "fr": "Aide au sommeil par IA"},
+  "cd.ateve.name": {"en": "Ateve", "zh-CN": "Ateve", "zh-TW": "Ateve", "fr": "Ateve"},
+  "cd.ateve.desc": {"en": "Search infrastructure for AI", "zh-CN": "为 AI 提供搜索基础设施", "zh-TW": "為 AI 提供搜尋基礎設施", "fr": "Infrastructure de recherche pour l’IA"},
+  "cd.nori": {"en": "A shared calendar device for families", "zh-CN": "全家共用的智能日历", "zh-TW": "全家共用的智慧日曆", "fr": "Calendrier connecté pour la famille"},
+  "cd.youware": {"en": "A community for building apps with AI", "zh-CN": "用 AI 写应用的创作者社区", "zh-TW": "用 AI 寫應用程式的創作者社群", "fr": "Communauté de création d’applications avec l’IA"},
+  "cd.picaa": {"en": "A desktop pet with interchangeable outfits", "zh-CN": "换个外壳就能换装的桌宠", "zh-TW": "換個外殼就能換裝的桌寵", "fr": "Compagnon de bureau à habiller"},
+  "cd.vastnaut": {"en": "Wearable exoskeletons for mobility", "zh-CN": "辅助行动的穿戴式外骨骼", "zh-TW": "輔助行動的穿戴式外骨骼", "fr": "Exosquelettes d’aide à la mobilité"},
+  "cd.scientific": {"en": "A personal knowledge base built from your calendar", "zh-CN": "从日历长出来的个人知识库", "zh-TW": "從行事曆長出來的個人知識庫", "fr": "Base de connaissances tirée de votre agenda"},
+  "cd.bubbleflow": {"en": "Spatial audio speakers", "zh-CN": "空间音频音箱", "zh-TW": "空間音訊喇叭", "fr": "Enceintes à son spatial"},
+  "cd.dify": {"en": "Tools for building AI agents and workflows", "zh-CN": "搭建 AI 智能体和工作流", "zh-TW": "建立 AI 代理和工作流程", "fr": "Création d’agents et de flux de travail IA"},
+  "cd.garment": {"en": "An all-in-one washer and dryer", "zh-CN": "洗烘一体机", "zh-TW": "洗脫烘一體機", "fr": "Lave-linge séchant"},
+  "cd.rgb": {"en": "A creative community for anime fans", "zh-CN": "二次元内容创作社区", "zh-TW": "二次元內容創作社群", "fr": "Communauté de création autour de l’animation japonaise"},
+  "cd.caye.name": {"en": "CAYE", "zh-CN": "CAYE · 咖爷科技", "zh-TW": "CAYE · 咖爷科技", "fr": "CAYE"},
+  "cd.caye": {"en": "Commercial coffee machines", "zh-CN": "商用咖啡机", "zh-TW": "商用咖啡機", "fr": "Machines à café professionnelles"},
+  "cd.mazu": {"en": "Interactive social posts", "zh-CN": "可以动手玩的互动内容", "zh-TW": "可以動手玩的互動內容", "fr": "Publications interactives"},
+  "cd.aibrary": {"en": "A personal AI tutor", "zh-CN": "个性化 AI 学习伙伴", "zh-TW": "個人化 AI 學習夥伴", "fr": "Tuteur IA personnalisé"},
+  "cd.mathmagic.name": {"en": "Math Magic", "zh-CN": "Math Magic · 数美万物", "zh-TW": "Math Magic · 數美萬物", "fr": "Math Magic"},
+  "cd.mathmagic": {"en": "Photos into printable 3D models", "zh-CN": "从照片生成可打印的 3D 模型", "zh-TW": "從照片產生可列印的 3D 模型", "fr": "De la photo au modèle 3D imprimable"},
+  "cd.deeplink": {"en": "AI for professional networking", "zh-CN": "用 AI 发现职业人脉", "zh-TW": "用 AI 發現職場人脈", "fr": "Réseautage professionnel avec l’IA"},
+  "cd.ringconn": {"en": "A smart ring for tracking health", "zh-CN": "监测健康的智能戒指", "zh-TW": "追蹤健康的智慧戒指", "fr": "Bague connectée de suivi de santé"},
+  "cd.luxshare.name": {"en": "Luxshare", "zh-CN": "Luxshare · 立讯精密", "zh-TW": "Luxshare · 立訊精密", "fr": "Luxshare"},
+  "cd.luxshare": {"en": "Precision electronics manufacturing", "zh-CN": "精密电子制造", "zh-TW": "精密電子製造", "fr": "Fabrication électronique de précision"},
+  "cd.ignis": {"en": "AI for scientific research", "zh-CN": "用 AI 辅助科学研究", "zh-TW": "用 AI 輔助科學研究", "fr": "IA pour la recherche scientifique"},
+  "cd.agilex": {"en": "Robotics and embodied AI", "zh-CN": "机器人与具身智能", "zh-TW": "機器人與具身智慧", "fr": "Robotique et IA incarnée"},
+  "hero.reverse": {"en": "Builder by night. <em>Investor by day.</em>", "zh-CN": "晚上写代码，白天做投资。", "zh-TW": "晚上寫程式，白天做投資。", "fr": "Je code la nuit. <em>J’investis le jour.</em>"},
+  "drawn": {"en": "When something catches my eye, I want to meet the person who made it.", "zh-CN": "遇到有意思的东西，我就想认识做它的人。", "zh-TW": "遇到有意思的東西，我就想認識做它的人。", "fr": "Quand une idée me plaît, j’ai envie de rencontrer la personne qui l’a eue."},
+  "beijing": {"en": "Beijing", "zh-CN": "北京", "zh-TW": "北京", "fr": "Pékin"},
+  "shenzhen": {"en": "Shenzhen", "zh-CN": "深圳", "zh-TW": "深圳", "fr": "Shenzhen"},
+  "visit": {"en": "Read the latest edition", "zh-CN": "看最新一期", "zh-TW": "看最新一期", "fr": "Lire la dernière édition"},
+  "repo": {"en": "View on GitHub", "zh-CN": "在 GitHub 查看", "zh-TW": "在 GitHub 查看", "fr": "Voir sur GitHub"},
+  "hello": {"en": "What are you building?", "zh-CN": "最近在做什么？", "zh-TW": "最近在做什麼？", "fr": "Sur quoi travaillez-vous ?"},
+  "invitation": {"en": "I’d love to see an early demo and hear what made you start. If you just want to swap stories, that works too.", "zh-CN": "第一版还很粗糙也没关系。我想看看它现在的样子，听听你为什么决定做它。工作以外的事，也欢迎聊聊。", "zh-TW": "第一版還很粗略也沒關係。我想看看它現在的樣子，聽聽你為什麼決定做它。工作以外的事，也歡迎聊聊。", "fr": "Même si vous n’avez qu’un premier prototype, j’aimerais le voir et savoir ce qui vous a donné envie de vous lancer. On peut aussi parler d’autre chose que de travail."},
+  "top": {"en": "Back to top", "zh-CN": "回到顶部", "zh-TW": "回到頂部", "fr": "Haut de page"},
+  "copy": {"en": "Copy", "zh-CN": "复制", "zh-TW": "複製", "fr": "Copier"},
+  "copied": {"en": "Copied", "zh-CN": "已复制", "zh-TW": "已複製", "fr": "Copié"},
+  "manual": {"en": "Select and copy", "zh-CN": "请手动复制", "zh-TW": "請手動複製", "fr": "Sélectionner et copier"},
+  "grid": {"en": "Grid view", "zh-CN": "网格视图", "zh-TW": "格狀檢視", "fr": "Grille"},
+  "list": {"en": "List view", "zh-CN": "列表视图", "zh-TW": "列表檢視", "fr": "Liste"},
+  "toDay": {"en": "Switch to day", "zh-CN": "切换到白天", "zh-TW": "切換到白天", "fr": "Passer au jour"},
+  "toNight": {"en": "Switch to night", "zh-CN": "切换到夜晚", "zh-TW": "切換到夜晚", "fr": "Passer à la nuit"},
+  "mode": {"en": "Day and night", "zh-CN": "昼夜切换", "zh-TW": "日夜切換", "fr": "Jour et nuit"},
+  "menu": {"en": "Menu", "zh-CN": "菜单", "zh-TW": "選單", "fr": "Menu"},
+  "language": {"en": "Language", "zh-CN": "语言", "zh-TW": "語言", "fr": "Langue"},
+  "explore": {"en": "Explore", "zh-CN": "快速访问", "zh-TW": "快速瀏覽", "fr": "Découvrir"},
 };
 
 const LANG_KEY = "aldrich-lang";
 const SUPPORTED = ["en","zh-CN","zh-TW","fr"];
-const HTML_LANG_MAP = {"en":"en","zh-CN":"zh-CN","zh-TW":"zh-TW","fr":"fr"};
 
 function detectInitialLang() {
-  // Always default to English on first visit. User toggles 简 / 繁 / FR if
-  // they want; the choice persists in localStorage from then on.
+  // Keep English on first visit and respect the reader’s choice thereafter.
   let stored;
   try { stored = localStorage.getItem(LANG_KEY); } catch {}
   if (stored && SUPPORTED.includes(stored)) return stored;
@@ -105,28 +102,13 @@ function detectInitialLang() {
 function setLang(lang) {
   if (!SUPPORTED.includes(lang)) lang = "en";
   try { localStorage.setItem(LANG_KEY, lang); } catch {}
-  document.documentElement.lang = HTML_LANG_MAP[lang];
+  document.documentElement.lang = lang;
 
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const key = el.dataset.i18n;
     const t = T[key] && T[key][lang];
     if (t === undefined) return;
-    if (key === "lede") {
-      const sentenceEnd = t.search(/[。.!?]/);
-      el.innerHTML = sentenceEnd < 0 ? t : `<span class="invitation-main">${t.slice(0,sentenceEnd + 1)}</span><span class="invitation-tail">${t.slice(sentenceEnd + 1)}</span>`;
-    }
-    else if (key === "credo") {
-      const separator = t.indexOf(lang.startsWith("zh") ? "，" : ",");
-      if(separator < 0) { el.textContent = t; return; }
-      const head = document.createElement("span");
-      const tail = document.createElement("span");
-      head.className = "credo-head";
-      tail.className = "credo-tail";
-      head.textContent = t.slice(0,separator + 1);
-      tail.textContent = t.slice(separator + 1);
-      el.replaceChildren(head,tail);
-    }
-    else if (el.hasAttribute("data-i18n-html")) el.innerHTML = t;
+    if (el.hasAttribute("data-i18n-html")) el.innerHTML = t;
     else el.textContent = t;
   });
 
@@ -136,7 +118,20 @@ function setLang(lang) {
     b.setAttribute("aria-pressed", String(active));
   });
 
-  // The live edition strip is locale-aware too
+  document.getElementById('langLabel').textContent = {en:'EN','zh-CN':'简','zh-TW':'繁',fr:'FR'}[lang];
+  document.querySelector('.down').setAttribute('aria-label',T['read.on'][lang]);
+  const labels = {
+    '.index-nav':'menu', '.menu-toggle':'menu', '.hero-nav':'explore',
+    '.editions':'mode', '.languages':'language', '.view-switch':'nav.portfolio',
+    '[data-view="grid"]':'grid', '[data-view="list"]':'list'
+  };
+  Object.entries(labels).forEach(([selector,key]) => {
+    document.querySelector(selector).setAttribute('aria-label',T[key][lang]);
+  });
+  document.querySelectorAll('.copy').forEach(button => {
+    button.setAttribute('aria-label',T.copy[lang]+' '+button.parentElement.querySelector('.contact-address').textContent);
+  });
+  labelSky();
   updateLiveStrip();
 }
 
@@ -161,11 +156,20 @@ function updateLiveStrip() {
   const now = new Date();
   const day = new Intl.DateTimeFormat(locale, {weekday:"short", timeZone:tz}).format(now);
   const md  = new Intl.DateTimeFormat(locale, {month:"short", day:"numeric", timeZone:tz}).format(now);
-  const t   = new Intl.DateTimeFormat("en-US", {hour:"2-digit", minute:"2-digit", hour12:false, timeZone:tz}).format(now);
+  const t   = new Intl.DateTimeFormat("en-US", {hour:"2-digit", minute:"2-digit", hourCycle:"h23", timeZone:tz}).format(now);
+  const [hh,mm] = t.split(':').map(Number);
+  document.getElementById('local-time').textContent = t;
+  document.getElementById('hour').setAttribute('transform', 'rotate('+(30*hh+mm/2)+' 12 12)');
+  document.getElementById('minute').setAttribute('transform', 'rotate('+(6*mm)+' 12 12)');
   const vol = (VOL_LABEL[lang] || VOL_LABEL.en)(editionNumber());
   el.textContent = `${vol} · ${day.toUpperCase()} · ${md.toUpperCase()} · ${t} PEK`;
 }
-setInterval(updateLiveStrip, 60_000);  // tick every minute
+function tick() {
+  updateLiveStrip();
+  setTimeout(tick,60000 - Date.now() % 60000);
+}
+tick();
+document.addEventListener('visibilitychange',() => { if(!document.hidden) updateLiveStrip(); });
 
 // ─── Easter egg: click colophon → reveal editor's note ───
 const colophon = document.getElementById("colophon");
@@ -186,7 +190,10 @@ if (colophon && note) {
 }
 
 document.querySelectorAll("#langToggle button").forEach(b =>
-  b.addEventListener("click", () => { setLang(b.dataset.lang); requestFrame(); }));
+  b.addEventListener("click", () => { setLang(b.dataset.lang);
+    languageMenu.open = false;
+    languageMenu.querySelector('summary').focus({preventScroll:true});
+    requestFit(); }));
 
 setLang(detectInitialLang());
 
@@ -215,17 +222,16 @@ function fitTitle() {
   const actual = titleText.getBoundingClientRect().width;
   if (available && actual) {
     const base = parseFloat(getComputedStyle(title).fontSize);
-    title.style.fontSize = `${Math.min(320,base * available / actual * .985)}px`;
+    title.style.fontSize = `${Math.min(320,base * available / actual * .988)}px`;
   }
   nameMotion?.measure();
-  document.documentElement.style.setProperty('--bar-height', `${bar.offsetHeight}px`);
   requestFrame();
 }
 function requestFit() { if(!fitScheduled) fitScheduled = requestAnimationFrame(fitTitle); }
 
 function updateFrame() {
   scheduled = 0;
-  const cutoff = bar.offsetHeight + 32;
+  const cutoff = bar.offsetHeight + 48;
   // Reading starts below the sticky rail, then runs to the bottom of the page.
   const readingStart = Math.max(0,readingContent.getBoundingClientRect().top + window.scrollY - bar.offsetHeight);
   const readingEnd = Math.max(0,document.documentElement.scrollHeight - window.innerHeight);
@@ -235,17 +241,11 @@ function updateFrame() {
     : Number(window.scrollY >= readingEnd);
   let current = -1;
   let currentTop = -Infinity;
-  const requestedAnchor = window.location?.hash;
   sections.forEach((section,index) => {
     const top = section.getBoundingClientRect().top;
-    if(top > cutoff) return;
-    if(top > currentTop + 2) {
+    if(top <= cutoff && top > currentTop) {
       current = index;
       currentTop = top;
-    } else if(Math.abs(top - currentTop) <= 2 && navLinks[index].getAttribute('href') === requestedAnchor) {
-      // Adjacent introduction columns share a baseline on desktop. Keep the
-      // explicitly requested column active instead of always selecting the last.
-      current = index;
     }
   });
   if(window.scrollY > 0 && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2) current = sections.length - 1;
@@ -258,11 +258,12 @@ function updateFrame() {
     const travel = Math.min(12,Math.max(0,window.scrollY / mast.offsetHeight * 12));
     paper.style.setProperty('--paper-x',`${pointerX}px`);
     paper.style.setProperty('--paper-y',`${pointerY + travel}px`);
+    paper.style.setProperty('--roll',`${pointerX * .36}deg`);
   }
 }
 function requestFrame() { if(!scheduled) scheduled = requestAnimationFrame(updateFrame); }
 mast.addEventListener('pointermove', event => {
-  if(reducedMotion.matches || !finePointer.matches) return;
+  if(reducedMotion.matches || !finePointer.matches || event.pointerType === 'touch') return;
   const rect = mast.getBoundingClientRect();
   pointerX = Math.max(-6,Math.min(6,(event.clientX - rect.left) / rect.width * 12 - 6));
   pointerY = Math.max(-4,Math.min(4,(event.clientY - rect.top) / rect.height * 8 - 4));
@@ -273,6 +274,7 @@ function resetMotion() {
   pointerX = pointerY = 0;
   paper.style.setProperty('--paper-x','0px');
   paper.style.setProperty('--paper-y','0px');
+  paper.style.setProperty('--roll','0deg');
   requestFrame();
 }
 reducedMotion.addEventListener('change',resetMotion);
@@ -286,10 +288,7 @@ window.addEventListener('hashchange',requestFrame);
 window.addEventListener('resize',requestFit,{passive:true});
 window.addEventListener('load',requestFit);
 document.fonts?.ready.then(requestFit);
-if('ResizeObserver' in window) new ResizeObserver(() => {
-  document.documentElement.style.setProperty('--bar-height', `${bar.offsetHeight}px`);
-  requestFrame();
-}).observe(bar);
+
 requestFit();
 
 // Variable-font proximity: the original text owns layout and accessibility.
@@ -379,7 +378,7 @@ function createNameMotion() {
   },{passive:true});
   mast.addEventListener('pointerleave',() => { pointer = null; schedule(); });
   // Scroll, blur and preference changes must not leave a heavy letter behind.
-  window.addEventListener('scroll',reset,{passive:true});
+  window.addEventListener('scroll',() => { if(frame || pointer || opening !== null) reset(); },{passive:true});
   window.addEventListener('blur',reset);
   window.addEventListener('resize',reset,{passive:true});
   document.addEventListener('visibilitychange',reset);
@@ -396,7 +395,7 @@ Promise.resolve(document.fonts?.ready).then(() => {
 // Enter once, as each part of the article comes into view. Content is readable
 // before JavaScript runs and when observers or animations are unavailable.
 const enterTargets = [...document.querySelectorAll(
-  '.lede > p, .section-h, .city-route, .tri li, .plate, .tool, .foot-wrap .credo'
+  '.lede > p, .section-h, .city-route, #drawn, .plate, .tool, .contact-main > div'
 )];
 const entered = new WeakSet();
 const entryTimers = new Map();
@@ -415,8 +414,8 @@ function enterContent(element) {
   const siblings = [...element.parentElement.children];
   // Use layout offsets, not animated client rects. Single-column lists enter
   // immediately; only items sharing an actual grid row receive a short stagger.
-  const peers = element.matches('.plate')
-    ? siblings.filter(sibling => sibling.matches('.plate') && Math.abs(sibling.offsetTop - element.offsetTop) < 2)
+  const peers = element.matches('.plate, .tool')
+    ? siblings.filter(sibling => sibling.matches('.plate, .tool') && Math.abs(sibling.offsetTop - element.offsetTop) < 2)
     : element.matches('.lede > p') ? siblings.filter(sibling => sibling.matches('.lede > p')) : [element];
   const delay = Math.max(0,Math.min(2,peers.indexOf(element))) * 55;
   element.style.setProperty('--enter-delay',`${delay}ms`);
@@ -445,3 +444,194 @@ function syncContentMotion() {
 }
 reducedMotion.addEventListener('change',syncContentMotion);
 syncContentMotion();
+
+const pageRoot = document.documentElement;
+const languageMenu = document.getElementById('langToggle');
+const mobileMenu = document.querySelector('.menu-toggle');
+const navigation = document.getElementById('index');
+const narrow = window.matchMedia('(max-width: 840px)');
+const modes = [...document.querySelectorAll('button[data-edition]')];
+
+function showMenu(open) {
+  mobileMenu.setAttribute('aria-expanded',String(open));
+  navigation.classList.toggle('open',open);
+  if(open) {
+    languageMenu.open = false;
+    navigation.querySelector('a').focus({preventScroll:true});
+  }
+}
+mobileMenu.addEventListener('click',() => showMenu(!navigation.classList.contains('open')));
+languageMenu.addEventListener('toggle',() => { if(languageMenu.open) showMenu(false); });
+narrow.addEventListener('change',() => showMenu(false));
+function dismiss(event) {
+  if(!languageMenu.contains(event.target)) languageMenu.open = false;
+  if(!mobileMenu.contains(event.target) && !navigation.contains(event.target)) showMenu(false);
+}
+document.addEventListener('focusin',dismiss);
+document.addEventListener('click',dismiss);
+navigation.addEventListener('click',event => {
+  if(event.target.closest('a')) showMenu(false);
+});
+document.addEventListener('keydown',event => {
+  if(event.key !== 'Escape') return;
+  if(languageMenu.open) {
+    languageMenu.open = false;
+    languageMenu.querySelector('summary').focus();
+  } else if(navigation.classList.contains('open')) {
+    showMenu(false);
+    mobileMenu.focus();
+  }
+});
+
+const sky = document.querySelector('.sky');
+const heroNav = document.querySelector('.hero-nav');
+const tagline = document.querySelector('.tagline');
+const intro = document.querySelector('.standfirst');
+const orb = document.querySelector('.orb');
+const wings = document.querySelectorAll('.wing');
+let turn = null;
+
+function labelSky() {
+  const target = document.documentElement.dataset.edition === 'night' ? 'toDay' : 'toNight';
+  document.querySelector('.sky').setAttribute('aria-label',T[target][document.documentElement.lang]);
+}
+
+function setEdition(edition) {
+  pageRoot.dataset.edition = edition;
+  const night = edition === 'night';
+  modes.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.edition === edition)));
+  intro.dataset.i18n = night ? 'hero.after' : 'hero.intro';
+  tagline.dataset.i18n = night ? 'hero.reverse' : 'hero.tagline';
+  heroNav.prepend(heroNav.querySelector(night ? '.night-link' : '.day-link'));
+  intro.textContent = T[intro.dataset.i18n][pageRoot.lang];
+  tagline.innerHTML = T[tagline.dataset.i18n][pageRoot.lang];
+  document.querySelector('meta[name="theme-color"]').content = getComputedStyle(pageRoot).getPropertyValue('--paper').trim();
+  labelSky();
+}
+function switchEdition(edition) {
+  if(turn) {
+    turn.skipTransition();
+    turn.finished.then(() => switchEdition(edition));
+    return;
+  }
+  if(pageRoot.dataset.edition === edition) return;
+  try { localStorage.setItem('aldrich-edition',edition); } catch {}
+  if(reducedMotion.matches || !document.startViewTransition) {
+    setEdition(edition);
+    if(!reducedMotion.matches) takeFlight();
+    return;
+  }
+  const box = orb.getBoundingClientRect();
+  pageRoot.style.setProperty('--orb-x',(box.left + box.width / 2)+'px');
+  pageRoot.style.setProperty('--orb-y',(box.top + box.height / 2)+'px');
+  pageRoot.classList.add('turning');
+  turn = document.startViewTransition(() => setEdition(edition));
+  turn.finished.finally(() => {
+    turn = null;
+    pageRoot.classList.remove('turning');
+    takeFlight();
+  });
+}
+
+// Fold about the diagonal where each wing meets the body, then glide to rest.
+function takeFlight() {
+  if(reducedMotion.matches || !mastVisible || !sky.animate) return;
+  const timing = {duration:1150, easing:'cubic-bezier(.34,.05,.17,1)'};
+  wings.forEach((wing,index) => {
+    const angles = index ? [0,53,0,21,0] : [0,41,0,15,0];
+    wing.animate(angles.map(angle => ({transform:'rotate3d(236,-32,0,'+angle+'deg)'})),timing);
+  });
+  sky.querySelector('.bird').animate([
+    {transform:'none'},
+    {transform:'translate(6px,-13px) rotate(1.5deg)',offset:.42},
+    {transform:'none'}
+  ],timing);
+}
+sky.disabled = false;
+sky.addEventListener('click',() => switchEdition(pageRoot.dataset.edition === 'day' ? 'night' : 'day'));
+sky.addEventListener('pointerenter',event => {
+  if(event.pointerType === 'mouse' && finePointer.matches && !turn) takeFlight();
+});
+modes.forEach(button => button.addEventListener('click',() => switchEdition(button.dataset.edition)));
+let savedEdition;
+try { savedEdition = localStorage.getItem('aldrich-edition'); } catch {}
+setEdition(savedEdition === 'night' ? 'night' : 'day');
+pageRoot.classList.add('js');
+reducedMotion.addEventListener('change',() => {
+  if(!reducedMotion.matches) return;
+  turn?.skipTransition();
+  [sky, portfolio].forEach(element => element.getAnimations?.({subtree:true}).forEach(animation => animation.cancel()));
+});
+
+// Switch layouts in place, keeping the institution and role of every entry.
+const portfolio = document.getElementById('portfolio');
+const viewButtons = [...portfolio.querySelectorAll('[data-view]')];
+const plates = [...portfolio.querySelectorAll('.plate')];
+function selectView(view,animate) {
+  const moving = animate && !reducedMotion.matches && !!portfolio.animate;
+  const previous = moving ? plates.map(plate => plate.getBoundingClientRect()) : [];
+  portfolio.classList.toggle('list',view === 'list');
+  viewButtons.forEach(button => button.setAttribute('aria-pressed',String(button.dataset.view === view)));
+  if(moving) {
+    const next = plates.map(plate => plate.getBoundingClientRect());
+    next.forEach((box,i) => {
+      if(box.top > innerHeight || box.bottom < 0) return;
+      const dx = (previous[i].left - box.left) * .12;
+      const dy = Math.max(-42,Math.min(42,previous[i].top - box.top));
+      plates[i].animate([{translate:dx+'px '+dy+'px',opacity:.18},{translate:'0 0',opacity:1}],
+        {duration:430,easing:'cubic-bezier(.2,.75,.2,1)'});
+    });
+  }
+  requestFrame();
+}
+viewButtons.forEach(button => button.addEventListener('click',() => {
+  if(button.getAttribute('aria-pressed') === 'true') return;
+  selectView(button.dataset.view,true);
+  try { localStorage.setItem('aldrich-portfolio',button.dataset.view); } catch {}
+}));
+try { if(localStorage.getItem('aldrich-portfolio') === 'list') selectView('list',false); } catch {}
+
+const statusLine = document.querySelector('.copy-status');
+let resetCopy;
+document.querySelectorAll('.copy').forEach(button => {
+  button.addEventListener('click',async() => {
+    const address = button.parentElement.querySelector('.contact-address');
+    const lang = pageRoot.lang;
+    clearTimeout(resetCopy);
+    document.querySelector('.copy.copied')?.classList.remove('copied');
+    try {
+      await navigator.clipboard.writeText(address.textContent);
+      button.classList.add('copied');
+      statusLine.textContent = T.copied[lang];
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(address);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      statusLine.textContent = T.manual[lang];
+    }
+    resetCopy = setTimeout(() => {
+      button.classList.remove('copied');
+      statusLine.textContent = '';
+    },2400);
+  });
+});
+
+// A single small dither tile gives all paper faces the same print grain.
+function makeGrain() {
+  const tile = document.createElement('canvas');
+  tile.width = tile.height = 180;
+  const context = tile.getContext('2d');
+  if(!context) return;
+  const pixels = context.createImageData(180,180);
+  let state = 47;
+  for(let i=0; i<pixels.data.length; i+=4) {
+    state = Math.imul(state,1664525) + 1013904223 | 0;
+    pixels.data[i] = pixels.data[i+1] = pixels.data[i+2] = state >>> 24;
+    pixels.data[i+3] = 255;
+  }
+  context.putImageData(pixels,0,0);
+  document.getElementById('paper-texture').setAttribute('href',tile.toDataURL());
+}
+makeGrain();
