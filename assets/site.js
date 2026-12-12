@@ -74,11 +74,12 @@ const T = {
   "cd.analemma": {"en": "AI research tools that review literature, run experiments and draft papers", "zh-CN": "能查文献、做实验、<wbr>写论文的 AI 科研助手", "zh-TW": "能查文獻、做實驗、<wbr>撰寫論文的 AI 研究助理", "fr": "IA pour la recherche bibliographique, l’expérimentation et la rédaction scientifique"},
   "cd.agilex": {"en": "Mobile robots, robotic arms and data collection tools", "zh-CN": "移动机器人、机械臂<wbr>与数据采集工具", "zh-TW": "移動機器人、機械手臂<wbr>與資料收集工具", "fr": "Robots mobiles, bras robotisés et outils de collecte de données"},
   "hero.reverse": {"en": "Builder by night. <em>Investor by day.</em>", "zh-CN": "晚上写代码，白天做投资。", "zh-TW": "晚上寫程式，白天做投資。", "fr": "Je code la nuit. <em>J’investis le jour.</em>"},
-  "drawn": {"en": "When something catches my eye, I want to meet the person who made it.", "zh-CN": "遇到有意思的东西，我就想认识做它的人。", "zh-TW": "遇到有意思的東西，我就想認識做它的人。", "fr": "Quand une idée me plaît, j’ai envie de rencontrer la personne qui l’a eue."},
+  "drawn": {"en": "I’m an entrepreneur who happens to invest.", "zh-CN": "我也是个创业者，\n只是恰好在做投资。", "zh-TW": "我也是個創業者，\n只是恰好在做投資。", "fr": "Je suis un entrepreneur. Il se trouve que mon métier, c’est d’investir."},
+  "bio.together": {"en": "Sometimes it’s the person who draws me in. Sometimes it’s what they’re working on. Either way, I want to build alongside them.", "zh-CN": "有时是人有意思，有时是事儿有意思。\n碰上了，我就想一起做下去。", "zh-TW": "有時是人有意思，有時是事情有意思。\n遇上了，我就想一起做下去。", "fr": "Parfois, c’est la personne qui m’intéresse. Parfois, c’est son projet. Dans les deux cas, j’ai envie de faire un bout de chemin avec elle."},
   "visit": {"en": "Read the latest edition", "zh-CN": "看最新一期", "zh-TW": "看最新一期", "fr": "Lire la dernière édition"},
   "repo": {"en": "View on GitHub", "zh-CN": "在 GitHub 查看", "zh-TW": "在 GitHub 查看", "fr": "Voir sur GitHub"},
   "hello": {"en": "What are you building?", "zh-CN": "最近在做什么？", "zh-TW": "最近在做什麼？", "fr": "Sur quoi travaillez-vous ?"},
-  "invitation": {"en": "I’d love to see an early demo and hear what made you start. If you just want to swap stories, that works too.", "zh-CN": "第一版还很粗糙也没关系。我想看看它现在的样子，听听你为什么决定做它。工作以外的事，也欢迎聊聊。", "zh-TW": "第一版還很粗略也沒關係。我想看看它現在的樣子，聽聽你為什麼決定做它。工作以外的事，也歡迎聊聊。", "fr": "Même si vous n’avez qu’un premier prototype, j’aimerais le voir et savoir ce qui vous a donné envie de vous lancer. On peut aussi parler d’autre chose que de travail."},
+  "invitation": {"en": "Tell me what’s been on your mind, or just say hello. If you have an early version to share, I’d love to see it, rough edges and all.", "zh-CN": "想认识一下，或者聊聊最近在琢磨的事，都欢迎。要是已经做出了第一版，再粗糙我也想看看。", "zh-TW": "想認識一下，或是聊聊最近在想的事，都歡迎。要是已經做出了第一版，再粗糙我也想看看。", "fr": "On peut simplement faire connaissance ou parler de ce qui vous trotte dans la tête. Et si vous avez une première version, même imparfaite, j’aimerais la voir."},
   "top": {"en": "Back to top", "zh-CN": "回到顶部", "zh-TW": "回到頂部", "fr": "Haut de page"},
   "copy": {"en": "Copy", "zh-CN": "复制", "zh-TW": "複製", "fr": "Copier"},
   "copied": {"en": "Copied", "zh-CN": "已复制", "zh-TW": "已複製", "fr": "Copié"},
@@ -474,7 +475,7 @@ Promise.resolve(document.fonts?.ready).then(() => {
 // Enter once, as each part of the article comes into view. Content is readable
 // before JavaScript runs and when observers or animations are unavailable.
 const enterTargets = [...document.querySelectorAll(
-  '.lede > p, .section-h, .city-route, #drawn, .plate, .tool, .contact-main > div'
+  '.lede > p, .section-h, .city-route, .perspective, .plate, .tool, .contact-main > div'
 )];
 const entered = new WeakSet();
 const entryTimers = new Map();
