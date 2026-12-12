@@ -49,28 +49,27 @@
 .ico .stroke { stroke-width: 1.4; fill: none; stroke: currentColor; stroke-linejoin: round; stroke-linecap: round; }
 .ico .fill { fill: currentColor; }
 .plate .nm { font-size: clamp(18px,1.59vw,27px); font-weight: 540; line-height: 1.35; letter-spacing: -.025em; overflow-wrap: break-word; }
-/* Keep the primary destination clickable behind the individual product links. */
-.plate .nm:not(.products, .with-status):has(.project-arrow) { padding-inline-end: .94em; }
+/* Without a separate company page, the main product opens from the card. */
+.plate .nm:not(.with-status):has(.project-arrow) { padding-inline-end: .94em; }
 .project-home::before { content: ""; position: absolute; inset: 0; }
 .project-arrow {
   width: .76em; margin-inline-start: .18em; vertical-align: .15em;
   stroke-width: 1.9; color: var(--ink); opacity: .78;
   transition: color .25s, transform .4s var(--ease), opacity .25s;
 }
-.plate .nm:not(.products, .with-status) .project-arrow { margin-inline-end: -.94em; }
-.products { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3em; }
-.products a { white-space: nowrap; transition: color .25s; }
-.and { font-weight: 390; color: var(--quiet); }
+.plate .nm:not(.with-status) .project-arrow { margin-inline-end: -.94em; }
 :is(a.plate, .plate a):focus-visible { color: var(--ink); }
 :is(a.plate, .plate a):is(:focus-visible, :active) .project-arrow { color: var(--accent); opacity: 1; }
 .plate .desc { color: var(--quiet); font-size: clamp(14px,1vw,16px); line-height: 1.55; margin-top: 7px; text-wrap: pretty; }
 .product-links {
-  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1em;
-  margin-top: .45em; color: var(--ink); font-size: max(12px,.9em);
-  line-height: 1.35; font-weight: 480; letter-spacing: 0;
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .9em;
+  margin-top: .45em; color: var(--ink); font-size: max(12px,.92em);
+  line-height: 1.35; font-weight: 500; letter-spacing: 0;
 }
-.product-links a {
-  position: relative; display: inline-flex; align-items: center; min-height: 26px;
+.product-links a:not(.project-home) { position: relative; }
+.product-links > span { position: relative; color: var(--quiet); }
+.product-links a, .product-links > span {
+  display: inline-flex; align-items: center; min-height: 26px;
   white-space: nowrap; text-decoration-thickness: 1px; text-underline-offset: .2em;
 }
 .product-links .project-arrow { width: .83em; }
@@ -294,11 +293,7 @@
   .with-status { column-gap: .4em; }
   .exit-note { padding-inline-start: .55em; letter-spacing: .04em; }
   .product-links { column-gap: .75em; }
-  .product-links a { min-height: 28px; }
-  .products { gap: .55em .45em; }
-  .products .project-arrow { width: .7em; margin-inline-start: .08em; }
-  .products .and { display: none; }
-  .products a { padding-block: 4px; margin-block: -4px; }
+  .product-links a, .product-links > span { min-height: 28px; }
   @supports (grid-template-rows: subgrid) {
     #portfolio:not(.list) .pgrid .plate:not(:only-child) {
       display: grid; grid-row: span 3; grid-template: subgrid / minmax(0,1fr); align-items: start;
