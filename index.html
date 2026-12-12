@@ -170,7 +170,7 @@
           </g>
         </svg>
         <time class="js-only" id="local-time"></time>
-        <span data-i18n="tag.cities">Beijing · Shenzhen</span>
+        <span class="js-only" data-i18n="tag.timezone">Beijing time</span>
       </div>
       <a class="down" href="#content" aria-label="Read on"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       <div class="editions js-only" role="group" aria-label="Theme">
@@ -190,29 +190,29 @@
       <div class="bio">
         <div class="personal">
           <p id="drawn" data-i18n="drawn">When something catches my eye, I want to meet the person who made it.</p>
-          <div class="city-route" id="cities">
-            <svg viewBox="0 0 480 128" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-              <circle cx="68" cy="74" r="40" fill="var(--accent)" stroke="none"/>
+          <div class="city-route" id="cities" aria-hidden="true">
+            <svg viewBox="0 0 480 132" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round">
+              <circle cx="69" cy="81" r="31" fill="var(--accent)" stroke="none"/>
               <g fill="var(--paper)">
-                <path d="M2 112h137M18 112v-5h8v-6h9v-6h66v6h9v6h8v5M35 101h66m-75 6h84"/>
-                <path d="M40 95V80h56v15M44 80V64h48v16M48 64V45h40v19"/>
-                <path d="M39 94h58m-50 0V81m8 13V81m9 13V81m8 13V81m9 13V81m8 13V81M51 77V63m8 14V63m9 14V63m9 14V63m8 14V63M54 61V46m9 15V46m10 15V46m9 15V46"/>
-                <path d="M34 45Q58 40 68 23Q78 40 102 45L91 50H45Z M28 61Q42 62 48 54H88Q94 62 108 61L97 66H39Z M20 77Q36 78 44 71H92Q100 78 116 77L102 82H34Z"/>
-                <path d="M38 46H98M32 62H104M25 78H111M68 16v8"/>
-                <circle cx="68" cy="20" r="2.5" fill="currentColor"/>
-                <path d="M344 112H478M353 111V84l5-11 5 11v27m0-28h10v28m0-25 11-11v36m0-46h7v46m0-54 7-6v60"/>
-                <path d="m398 112 2-42 5-21 6-39 6 39 5 21 2 42Zm13-102v101m-6-62v63m12-63v63m-17-42h22m-23 20h24M424 59l12-7v59m-12-35h12m0 19 9-12v28"/>
-                <path d="M445 112V82q1-35 15-45-2 28 7 45v30m-12 0q-4-45 5-75m-14 48h21m-21 13h21"/>
+                <path d="M4 111L48 75l17 13 31-23 38 34 17-11 30 23"/>
+                <path d="M4 111l22-10 13 2 40-21 20 15 13-6 38 20M65 88l-4 3M96 65l-4 18 7 14M144 94l17 17"/>
+                <path d="M2 111h191m-161 6h57m13 0h17m-62 6h43"/>
+                <path d="M187 101h146v4H187z M150 111V98h12v13M162 111V94l9-6 9 6v17M180 111V98h9v13"/>
+                <path d="M216 111V67h4v44m73 0V67h4v44M189 101q15-6 27-31m4 0q36 53 73 0m4 0q12 25 26 31" fill="none"/>
+                <path d="M202 92v9m7-19v19m22-17v17m12-8v8m13-5v5m13-8v8m12-17v17m23-19v19m7-9v9M209 111h18m59 0h18m-117 6h48m35 0h49m-80 6h43" stroke-width="1.1"/>
+                <path d="M320 111V91h13v20M333 111V79l11-5v37M344 90h11v21M355 111V82h8v29M363 111V63h14v48M370 63v-9m-3 17v32m6-32v32M377 79h9v32M386 111V61l15-12v62M386 71l15-11m-15 18 15-11M401 85h12v26M413 111V70h12v41M425 82l10-7v36M435 98h12v13M447 111V93h9v18"/>
+                <path d="M313 111h165m-134 6h92m-73 6h38m11 0h13"/>
               </g>
-              <path d="M122 81C172 3 275 0 358 52" stroke-dasharray="3 6" opacity=".65"/>
-              <circle cx="122" cy="81" r="2.8" fill="currentColor"/><circle cx="358" cy="52" r="2.8" fill="currentColor"/>
-              <g class="shuttle" stroke="none"><use href="#crane-mark" width="43" height="36" x="-21" y="-18" transform="scale(-1 1)"/></g>
+              <path d="M4 71Q54 4 127 55C177 11 263 1 340 51Q396 0 476 33" stroke-dasharray="2 6" opacity=".72"/>
+              <g fill="currentColor" stroke="none">
+                <circle cx="4" cy="71" r="2.6"/><circle cx="127" cy="55" r="3"/><circle cx="340" cy="51" r="3"/>
+              </g>
+              <g class="shuttle" stroke="none"><use href="#crane-mark" width="48" height="40" x="-24" y="-20" transform="scale(-1 1)"/></g>
             </svg>
-            <div class="route-labels"><span data-i18n="beijing">Beijing</span><span data-i18n="shenzhen">Shenzhen</span></div>
           </div>
         </div>
         <div class="lede">
-          <p data-i18n="bio.background" data-i18n-html>I’m <strong>Aldrich Chen</strong> (陈思蕲). I split my time between Beijing and Shenzhen. Before joining <a href="https://www.hillhouseinvestment.com/" target="_blank" rel="noopener">Hillhouse</a>, I was at <a href="https://www.hsgcap.com/" target="_blank" rel="noopener">HongShan</a>. I studied quantitative finance, electrical engineering and physics at <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noopener">The Chinese University of Hong Kong, Shenzhen</a>, where a few friends and I started <a href="https://www.linkedin.com/company/accseedcuhksz" target="_blank" rel="noopener">AccSeed+</a>.</p>
+          <p data-i18n="bio.background" data-i18n-html>I’m <strong>Aldrich Chen</strong> (陈思蕲). I meet founders all over China and occasionally travel abroad. Before joining <a href="https://www.hillhouseinvestment.com/" target="_blank" rel="noopener">Hillhouse</a>, I was at <a href="https://www.hsgcap.com/" target="_blank" rel="noopener">HongShan</a>. I studied quantitative finance, electrical engineering and physics at <a href="https://www.cuhk.edu.cn/en" target="_blank" rel="noopener">The Chinese University of Hong Kong, Shenzhen</a>, where a few friends and I started <a href="https://www.linkedin.com/company/accseedcuhksz" target="_blank" rel="noopener">AccSeed+</a>.</p>
           <p data-i18n="bio.interests" data-i18n-html>One question I like to ask founders is “Before you built this, how did you manage without it?” My own projects grew out of small frustrations at work. I wanted to <a href="https://ks.aldrich.fyi" target="_blank" rel="noopener">spot new hardware</a>, <a href="https://github.com/Chen17-sq/clearscript" target="_blank" rel="noopener">clean up transcripts</a> and <a href="https://github.com/Chen17-sq/OpenPersona" target="_blank" rel="noopener">give my AI a memory</a> I could take with me.</p>
         </div>
       </div>
@@ -397,7 +397,7 @@
             <p class="desc">
               <span data-i18n="cd.mathmagic">AI 3D modeling and custom manufacturing</span>
               <span class="product-links">
-                <a class="project-home" href="https://www.hi3d.ai/" target="_blank" rel="noopener noreferrer">Hi3D<svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+                <a href="https://www.hi3d.ai/" target="_blank" rel="noopener noreferrer">Hi3D<svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
                 <a href="https://www.zaohaowu.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="cd.zaohaowu.name">Zaohaowu</span><svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
                 <a href="https://cam.zaohaowu.com/" target="_blank" rel="noopener noreferrer"><span data-i18n="cd.zaowu.name">ZaoWu Camera</span><svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
               </span>
@@ -409,7 +409,7 @@
             <p class="desc">
               <span data-i18n="cd.deeplink" data-i18n-html>AI people search and influencer marketing</span>
               <span class="product-links">
-                <a class="project-home" href="https://lessie.ai/" target="_blank" rel="noopener noreferrer">Lessie AI<svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+                <a href="https://lessie.ai/" target="_blank" rel="noopener noreferrer">Lessie AI<svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
                 <a href="https://hicreator.ai/" target="_blank" rel="noopener noreferrer">hiCreator<svg class="icon ne project-arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
               </span>
             </p>

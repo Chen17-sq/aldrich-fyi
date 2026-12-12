@@ -15,8 +15,7 @@
 #drawn { font: 440 clamp(29px,2.85vw,47px)/1.32 var(--font-display); letter-spacing: -.023em; font-variation-settings: "opsz" 17; text-wrap: balance; }
 .city-route { max-width: 420px; width: 95%; }
 .city-route svg { display: block; overflow: visible; width: 100%; }
-.shuttle { transform: translate(241px,23px) rotate(-5deg); }
-.route-labels { display: flex; justify-content: space-between; padding-inline: 9% 7%; font: 470 13px/1.5 var(--font-body); }
+.shuttle { transform: translate(224px,20px) rotate(-5deg); }
 .lede { color: var(--text); font-size: clamp(17px,1.34vw,22px); line-height: 1.85; letter-spacing: -.012em; text-wrap: pretty; }
 .lede strong { font-weight: 600; }
 .lede p + p { margin-top: 1.15em; }
@@ -49,9 +48,9 @@
 .ico .stroke { stroke-width: 1.4; fill: none; stroke: currentColor; stroke-linejoin: round; stroke-linecap: round; }
 .ico .fill { fill: currentColor; }
 .plate .nm { font-size: clamp(18px,1.59vw,27px); font-weight: 540; line-height: 1.35; letter-spacing: -.025em; overflow-wrap: break-word; }
-/* Without a separate company page, the main product opens from the card. */
+/* Only a company link or a sole product may cover the card. */
 .plate .nm:not(.with-status):has(.project-arrow) { padding-inline-end: .94em; }
-.project-home::before { content: ""; position: absolute; inset: 0; }
+.nm .project-home::before, .product-links .project-home:only-child::before { content: ""; position: absolute; inset: 0; }
 .project-arrow {
   width: .76em; margin-inline-start: .18em; vertical-align: .15em;
   stroke-width: 1.9; color: var(--ink); opacity: .78;
@@ -66,7 +65,10 @@
   margin-top: .45em; color: var(--ink); font-size: max(12px,.92em);
   line-height: 1.35; font-weight: 500; letter-spacing: 0;
 }
-.product-links a:not(.project-home) { position: relative; }
+/* Balance larger product families without splitting individual names. */
+.product-links:has(> :nth-child(5)) { display: block; text-wrap: balance; }
+.product-links:has(> :nth-child(5)) > :not(:last-child) { margin-inline-end: .6em; }
+.product-links a:not(.project-home:only-child) { position: relative; }
 .product-links > span { position: relative; color: var(--quiet); }
 .product-links a, .product-links > span {
   display: inline-flex; align-items: center; min-height: 26px;
@@ -190,7 +192,7 @@
 :lang(zh) .plate .desc { line-height: 1.65; text-wrap: balance; }
 :lang(zh) .plate [data-i18n-html] { word-break: keep-all; overflow-wrap: anywhere; }
 :lang(zh) .nm [data-i18n] { word-break: keep-all; }
-:lang(zh) :is(.tier-label, .firm-focus, .route-labels) { letter-spacing: .035em; }
+:lang(zh) :is(.tier-label, .firm-focus) { letter-spacing: .035em; }
 :lang(zh) .contact-main h2 { text-wrap: nowrap; font-size: clamp(32px,4.5vw,78px); }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -199,16 +201,16 @@
   .city-route[data-enter] .shuttle { animation: fly 1.5s var(--ease) backwards; }
   @media (hover: hover) and (pointer: fine) {
     .shuttle { transition: transform .85s var(--ease); }
-    .city-route:hover .shuttle { transform: translate(306px,37px) rotate(21deg) scale(.91); }
+    .city-route:hover .shuttle { transform: translate(295px,29px) rotate(16deg) scale(.91); }
   }
   .tool[data-enter] :is(.signal-trace,.memory-edges) { stroke-dasharray: 1; animation: ink-trace 1.15s var(--ease) .15s backwards; }
   .editors-note:not([hidden]) { animation: lift .5s var(--ease); }
   @media (pointer:coarse) { .article, .foot-wrap { --motion-enter: 440ms; --motion-distance: 8px; --motion-opacity: .65; } }
 }
 @keyframes fly {
-  0% { transform: translate(126px,79px) rotate(-52deg) scale(.55); opacity: 0; }
-  40% { transform: translate(178px,36px) rotate(-26deg) scale(.82); opacity: 1; }
-  100% { transform: translate(241px,23px) rotate(-5deg); }
+  0% { transform: translate(127px,55px) rotate(-41deg) scale(.55); opacity: 0; }
+  40% { transform: translate(170px,29px) rotate(-21deg) scale(.82); opacity: 1; }
+  100% { transform: translate(224px,20px) rotate(-5deg); }
 }
 @keyframes ink-trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 @keyframes rule-arrive { from { transform: scaleX(0); } }
@@ -248,7 +250,6 @@
   #drawn { font-size: 28px; max-width: 28ch; }
   .lede { line-height: 1.75; }
   .city-route { order: 3; margin: 12px auto 0; }
-  .route-labels { font-size: 12px; }
   .firm-block + .firm-block { padding-top: 32px; margin-top: 38px; }
   .pgrid + .tier-label { margin-top: 30px; }
   .books { display: flex; flex-direction: column; gap: 40px; }
