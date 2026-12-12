@@ -8,8 +8,8 @@ const T = {
   "night": {"en": "Night", "zh-CN": "夜晚", "zh-TW": "夜晚", "fr": "Nuit"},
   "hero.portfolio": {"en": "Selected investments", "zh-CN": "看投资项目", "zh-TW": "看投資項目", "fr": "Investissements"},
   "hero.desk": {"en": "Things I’ve built", "zh-CN": "看我的作品", "zh-TW": "看我的作品", "fr": "Mes outils"},
-  "hero.intro": {"en": "At Hillhouse, I invest early in consumer AI, from apps and devices to the infrastructure behind them.", "zh-CN": "我在高瓴做早期投资，主要看消费级 AI 软硬件和 AI 基础设施。", "zh-TW": "我在高瓴做早期投資，主要看消費級 AI 軟硬體和 AI 基礎設施。", "fr": "Chez Hillhouse, j’investis très tôt dans l’IA grand public, des applications aux appareils et aux infrastructures qui les font tourner."},
-  "hero.after": {"en": "I build tools for my own desk. One remembers the names I keep having to correct in interview transcripts.", "zh-CN": "我写了几个自己用的小工具。比如，整理访谈时，同一个人名只要改一遍，下次它就记住了。", "zh-TW": "我寫了幾個自己用的小工具。比如，整理訪談時，同一個人名只要改一遍，下次它就記住了。", "fr": "Je crée des outils pour mon travail. L’un d’eux retient les noms que je corrige sans cesse dans mes transcriptions."},
+  "hero.intro": {"en": "At Hillhouse, I invest early in consumer AI, from apps and devices to the infrastructure behind them.", "zh-CN": "我在高瓴做早期投资，主要看<span>消费级 AI 软硬件</span>和 <span>AI 基础设施</span>。", "zh-TW": "我在高瓴做早期投資，主要看<span>消費級 AI 軟硬體</span>和 <span>AI 基礎設施</span>。", "fr": "Chez Hillhouse, j’investis très tôt dans l’IA grand public, des applications aux appareils et aux infrastructures qui les font tourner."},
+  "hero.after": {"en": "I build tools for my own desk. One remembers the names I keep having to correct in interview transcripts.", "zh-CN": "我写了几个自己用的小工具。比如，<span>整理访谈时</span>，同一个人名只要改一遍，下次它就记住了。", "zh-TW": "我寫了幾個自己用的小工具。比如，<span>整理訪談時</span>，同一個人名只要改一遍，下次它就記住了。", "fr": "Je crée des outils pour mon travail. L’un d’eux retient les noms que je corrige sans cesse dans mes transcriptions."},
   "note.label": {"en": "About me", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
   "nav.about": {"en": "About", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
   "contact.personal": {"en": "Personal email", "zh-CN": "个人邮箱", "zh-TW": "個人信箱", "fr": "E-mail personnel"},
@@ -53,7 +53,7 @@ const T = {
   "cd.bubbleflow": {"en": "Spatial audio speakers", "zh-CN": "空间音频音箱", "zh-TW": "空間音訊喇叭", "fr": "Enceintes à son spatial"},
   "cd.dify": {"en": "Tools for building AI agents and workflows", "zh-CN": "搭建 AI 智能体和工作流", "zh-TW": "建立 AI 代理和工作流程", "fr": "Création d’agents et de flux de travail IA"},
   "cd.garment": {"en": "An all-in-one washer and dryer", "zh-CN": "洗烘一体机", "zh-TW": "洗脫烘一體機", "fr": "Lave-linge séchant"},
-  "cd.rgb": {"en": "A creative community for anime fans", "zh-CN": "二次元内容创作社区", "zh-TW": "二次元內容創作社群", "fr": "Communauté de création autour de l’animation japonaise"},
+  "cd.zaka": {"en": "An app for creating AI companions", "zh-CN": "AI 陪伴角色 App", "zh-TW": "AI 陪伴角色 App", "fr": "Une appli pour créer son compagnon IA"},
   "cd.caye.name": {"en": "CAYE", "zh-CN": "CAYE 咖爷科技", "zh-TW": "CAYE 咖爺科技", "fr": "CAYE"},
   "cd.caye": {"en": "Commercial coffee machines", "zh-CN": "商用咖啡机", "zh-TW": "商用咖啡機", "fr": "Machines à café professionnelles"},
   "cd.mazu": {"en": "Interactive social posts", "zh-CN": "可以动手玩的互动内容", "zh-TW": "可以動手玩的互動內容", "fr": "Publications interactives"},
@@ -513,7 +513,7 @@ function setEdition(edition) {
   intro.dataset.i18n = night ? 'hero.after' : 'hero.intro';
   tagline.dataset.i18n = night ? 'hero.reverse' : 'hero.tagline';
   heroNav.prepend(heroNav.querySelector(night ? '.night-link' : '.day-link'));
-  intro.textContent = T[intro.dataset.i18n][pageRoot.lang];
+  intro.innerHTML = T[intro.dataset.i18n][pageRoot.lang];
   tagline.innerHTML = T[tagline.dataset.i18n][pageRoot.lang];
   document.querySelector('meta[name="theme-color"]').content = getComputedStyle(pageRoot).getPropertyValue('--paper').trim();
   labelSky();

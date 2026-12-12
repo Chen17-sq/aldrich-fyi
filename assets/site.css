@@ -123,6 +123,7 @@ a:is(:hover,:focus-visible) .se { translate: 3px 3px; }
 .hero-nav a::after { bottom: 5px; }
 .hero-nav .icon { width: 1.35em; }
 :lang(zh) .tagline { letter-spacing: .03em; font-weight: 500; }
+.standfirst span { white-space: nowrap; }
 :lang(zh) .standfirst { max-width: min(87%,23em); line-height: 1.85; letter-spacing: .02em; }
 :lang(zh) :is(.index-nav, .hero-nav a, .editions button) { letter-spacing: .025em; }
 .sky { display: block; width: 100%; margin-left: 3%; user-select: none; }
