@@ -1,0 +1,85 @@
+/* The origin in the cover SVG is the same pivot as the articulated model. */
+.paper-motion { transform-origin: 328px 287px; }
+.voyager { position: fixed; inset: 0 auto auto 0; width: 48px; height: 40px; z-index: 12; pointer-events: none; opacity: 0; }
+@media screen and (prefers-reduced-motion: no-preference) {
+  .on-route .shuttle, .postage.awaiting .postal-bird, .postage.awaiting .postmark { visibility: hidden; }
+  .on-route .flight { opacity: calc((1 - var(--spread,0) * .85) * (1 - var(--depart,0))); }
+  .near-stars, .far-stars { transition: transform .72s cubic-bezier(.17,.7,.3,1); }
+  .near-stars { transform: translate(calc(27px * var(--sx,0)),calc(18px * var(--sy,0))); }
+  .far-stars { transform: translate(calc(-10px * var(--sx,0)),calc(-8px * var(--sy,0))); }
+  [data-edition="night"] .near-stars use { transform-box: fill-box; transform-origin: center; animation: starlight 1.35s .38s var(--ease) backwards; }
+  [data-edition="night"] .near-stars use:nth-child(2) { animation-delay: .56s; }
+  [data-edition="night"] .near-stars use:nth-child(3) { animation-delay: .8s; }
+}
+@keyframes starlight { 0% { opacity: 0; scale: .35; } 55% { scale: 1.4; } }
+@media print, (prefers-reduced-motion: reduce) {
+  .voyager { display:none; }
+  .paper-motion { transform: none !important; opacity: 1 !important; }
+}
+
+.sky.leaving .fold-hint { visibility:hidden; }
+.desk-intro { text-wrap: balance; }
+
+/* The entire cover is one keyboard-accessible page turn. */
+.journal { text-align:left; perspective: 620px; touch-action: pan-y pinch-zoom; user-select: none; }
+.journal > .issue-page, .journal > .issue-leaf {
+  position: absolute; inset: 0; display: block; max-width: none; text-transform: none;
+  letter-spacing: normal; font: inherit; color: var(--ink); background: var(--paper); pointer-events: none;
+}
+.journal:focus-visible { outline-offset: 3px; }
+.journal .issue-page { z-index: 1; padding: 4cqw 7cqw; }
+.journal .issue-leaf {
+  z-index: 2; overflow: hidden; transform-origin: 0% 50%; backface-visibility: hidden;
+  transition: transform .78s cubic-bezier(.21,.7,.25,1);
+}
+.issue-leaf::after {
+  content:''; position:absolute; inset:0; z-index:3; pointer-events:none;
+  background:linear-gradient(90deg,var(--line-strong),transparent 21%,transparent 65%,var(--line)); opacity:0;
+  transition: opacity .65s;
+}
+.journal[aria-expanded="true"] .issue-leaf { transform: rotateY(-110deg); }
+.journal[aria-expanded="true"] .issue-leaf::after { opacity:1; }
+.journal.leaf-drag .issue-leaf { transition:none; }
+.issue-leaf > b { position:absolute; top:10%; left:7%; font:430 25cqw/.95 var(--font-display); font-variation-settings:"opsz" 45; letter-spacing:-.045em; }
+.issue-leaf > span:not(.wb-hint) {
+  position:absolute; left:8%; bottom:8%; font:550 clamp(9px,2.8cqw,12px)/1.45 var(--font-body);
+  letter-spacing:.045em; text-transform:uppercase;
+}
+.journal .wb-hint::before { clip-path:polygon(0 0,100% 0,100% 55%,55% 100%,0 100%,0 0,10% 10%,10% 90%,48% 90%,48% 48%,90% 48%,90% 10%,10% 10%); }
+.journal .wb-hint { bottom:7.75%; color: var(--ink); }
+.journal .newspaper { height: 69%; right: 5%; top:6%; }
+.issue-line { display:flex; justify-content:space-between; padding-bottom:1.4cqw; border-bottom:1px solid currentColor; font-size:clamp(9px,3.2cqw,15px); font-variant-numeric:tabular-nums; }
+.issue-number { color:var(--quiet); }
+.issue-title { display:block; padding: 1.3cqw 0; font:550 9cqw/1 var(--font-display); border-bottom:3px double currentColor; }
+.issue-title i { font-weight:430; }
+.issue-projects { counter-reset:story; }
+.issue-projects span {
+  display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+  font-size:clamp(10px,4.15cqw,21px); font-weight:550; line-height:1.68; border-bottom:1px solid var(--line);
+}
+.issue-projects span::before { content:counter(story,decimal-leading-zero); counter-increment:story; color:var(--accent); font-size:.78em; margin-right:3cqw; }
+.issue-projects .issue-detail { font-size:clamp(9px,3.1cqw,16px); line-height:1.3; padding:0 0 1.6cqw 7.3cqw; color:var(--quiet); font-weight:420; }
+.issue-projects .issue-detail::before { display:none; }
+.issue-projects span:has(+.issue-detail) { border-bottom:0; }
+.issue-note { position:absolute; left:7%; bottom:7.75%; color:var(--quiet); font:450 clamp(9px,3.05cqw,15px)/1.35 var(--font-body); }
+@media (max-width:1000px) {
+  .issue-projects span { line-height:1.65; }
+  .issue-title { font-size: 8cqw; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .journal[aria-expanded="true"] .issue-leaf { visibility:hidden; }
+}
+
+@media (min-width:561px) and (max-width:979px) {
+  .books { display:flex; flex-direction:column; gap:40px; }
+  .tool { display:grid; grid-template-columns:48% 1fr; grid-template-rows:auto 1fr auto; column-gap:4%; }
+  .tool .project-cover { grid-row:1/4; align-self:start; }
+  .tool .name { margin-top:0; font-size:clamp(18px,2.5vw,22px); }
+  .tool .desc { margin-block:10px 6px; }
+  .tool .url { grid-column:2; }
+}
+@container (width < 285px) {
+  .issue-detail { display:none !important; }
+  .issue-projects span:first-child { border-bottom:1px solid var(--line) !important; }
+  .issue-note,.journal .wb-hint { bottom:6%; }
+}

@@ -130,30 +130,65 @@
     transform: scale(calc(1 + .14 * var(--active-icon, 0)));
     transition: transform .36s cubic-bezier(.2,.9,.28,1.45);
   }
-  .ico svg > * { animation-duration: .52s; animation-timing-function: ease-in-out; }
-  .ico.mic rect, .ico.dots .fill, .ico.audio line { --gesture: icon-hop; }
-  .ico.dots .fill:nth-last-child(2), .ico.audio line:last-child, .ico.coffee path:last-child { animation-delay: 80ms; }
+  .ico svg > * { animation-duration: .62s; animation-timing-function: ease-in-out; }
+  /* Recording level, rising Z, a search result and the typing indicator. */
+  .ico .voice { --gesture: icon-wave; transform-origin: 15px 11px; }
+  .ico.mic .voice:last-child { animation-delay: .12s; }
+  .ico.mic .fill, .ico.chip .fill { --gesture: icon-light; animation-duration: .8s; }
+  .ico.sleep path:first-child { --gesture: icon-step; transform-origin: 14px 14px; --swing: -12deg; }
+  .ico.sleep path:last-child, .ico.coffee path:nth-last-child(-n+2) { --gesture: icon-rise; animation-duration: .76s; }
+  .ico.sleep { --drift: 3px; }
+  .ico.coffee path:last-child { animation-delay: .13s; --drift: 1.4px; }
+  .ico .trace { --gesture: icon-ink; stroke-dasharray: 1; animation-duration: .76s; }
+  .ico.search .sweep { --gesture: icon-scan; animation-duration: .32s; }
+  .ico.search .trace { animation-delay: .2s; }
+  .ico.search .fill, .ico.brackets line, .ico.cursor :is(polyline,line:last-of-type) { --gesture: icon-clear; animation-duration: .97s; }
+  .ico.dots .fill { --gesture: icon-hop; }
+  .ico.dots .fill:nth-last-child(2) { animation-delay: 80ms; }
   .ico.dots .fill:last-child { animation-delay: 160ms; }
-  .ico.sleep path:last-child, .ico.coffee path:nth-last-child(-n+2) { --gesture: icon-rise; animation-duration: .74s; }
-  .ico.sleep { --drift: 2px; }
+
+  /* Code expands into a spark. Columns rise in place of the command prompt. */
   .ico.brackets polyline, .ico.match .acc { --gesture: icon-shift; }
   .ico.brackets polyline:first-child { --step: -2px; }
+  .ico.brackets .glint { --gesture: icon-glint; transform-origin: 15px 15px; animation-duration: .92s; }
+  .ico.news line:not(:first-of-type) { --gesture: icon-print; transform-origin: 7px 17px; }
+  .ico.news line:nth-of-type(3), .ico.cursor path:nth-last-child(2) { animation-delay: 70ms; }
+  .ico.news line:nth-of-type(4), .ico.cursor path:last-child { animation-delay: 140ms; }
+  .ico.calendar path { --gesture: icon-date; animation-duration: .86s; }
+  .ico.cursor path { --gesture: icon-chart; stroke-width: 2.4; transform-origin: 15px 21px; animation-duration: .8s; }
+  .ico.toy path { --gesture: icon-toy; transform-origin: 20px 11px; animation-duration: .84s; }
   .ico.stride line:nth-last-child(-n+2) { --gesture: icon-step; transform-origin: 15px 20px; }
   .ico.stride line:last-child { --swing: -17deg; }
-  .ico.spark path, .ico.hub .fill, .ico.speaker circle, .ico.nodes circle, .ico.chip rect:nth-child(2) {
+  .ico.stride line:nth-last-child(4) { --gesture: icon-step; transform-origin: 9px 11px; --swing: -24deg; }
+  .ico.stride line:nth-last-child(3) { --gesture: icon-step; transform-origin: 21px 11px; --swing: 24deg; }
+
+  /* Contacts gather around the hub. Two workflow inputs meet at one output. */
+  .ico.hub g { --gesture: icon-gather; transform-origin: 15px 15px; }
+  .ico.hub .fill, .ico.speaker circle, .ico.nodes circle:nth-child(3), .ico.chip rect:nth-child(2) {
     --gesture: icon-pulse; transform-box: fill-box; transform-origin: center;
   }
-  .ico.nodes circle:last-of-type { animation-delay: 140ms; }
-  .ico.ring .fill, .ico.washer path { --gesture: icon-turn; transform-origin: 15px 15px; animation-duration: .8s; }
+  .ico.hub .fill, .ico.chip rect:nth-child(2) { animation-delay: .15s; }
+  .ico.speaker .voice { transform-origin: 15px 13px; }
+  .ico.speaker circle { animation-duration: .38s; animation-iteration-count: 2; }
+  .ico.nodes .fill { --gesture: icon-merge; --dy: 6px; }
+  .ico.nodes .fill:last-child { --dy: -6px; }
+  .ico.nodes circle:nth-child(3) { animation-delay: .35s; }
+  .ico.ring .fill, .ico.washer path, .ico.atom g { --gesture: icon-turn; transform-origin: 15px 15px; animation-duration: .8s; }
   .ico.washer path { transform-origin: 15px 16px; }
-  .ico.star path { --gesture: icon-step; transform-origin: 15px 15px; --swing: 22deg; }
+  .ico.atom { --turn: 120deg; }
+  .ico.star .stroke { --gesture: icon-step; transform-origin: 15px 15px; --swing: 16deg; }
+  .ico.star .fill { --gesture: icon-heart; transform-origin: 15px 17px; animation-duration: .94s; }
   .ico.waypoint .fill { --gesture: icon-trip; animation-duration: .88s; }
-  .ico.news line:not(:first-of-type), .ico.cursor line:last-child, .ico.robot circle:not(.acc) {
-    --gesture: icon-blink; transform-box: fill-box; transform-origin: center;
-  }
-  .ico.news line:nth-of-type(3) { animation-delay: 70ms; }
-  .ico.news line:nth-of-type(4) { animation-delay: 140ms; }
-  .ico.robot { --squash: 1, .12; }
+  .ico.audio path:not(:first-child) { --gesture: icon-level; transform-origin: 15px 19.5px; animation-duration: .82s; }
+  .ico.audio path:nth-last-child(2) { animation-delay: .1s; }
+  .ico.audio path:last-child { animation-delay: .16s; }
+  /* Signals run along the pins. The two sides are drawn in opposite directions. */
+  .ico.chip line { --gesture: icon-pin; stroke-dasharray: 4; }
+  .ico.chip line:is(:nth-of-type(n+4):nth-of-type(-n+6), :nth-of-type(n+10)) { --direction: -4; }
+  .ico.chip line:nth-of-type(3n+2) { animation-delay: .07s; }
+  .ico.chip line:nth-of-type(3n) { animation-delay: .14s; }
+  .ico.robot g { --gesture: icon-step; transform-origin: 15px 9px; --swing: 32deg; }
+  .ico.robot svg > circle { --gesture: icon-glance; transform-box: fill-box; transform-origin: center; animation-duration: .84s; }
   /* Project the five vertices of the sigma onto five corners of the cube. */
   .fold polyline {
     transform-origin: 15px 15px;
@@ -168,13 +203,28 @@
   }
 }
 @keyframes icon-step { 43% { transform: rotate(var(--swing,17deg)); } 76% { transform: rotate(calc(-.32 * var(--swing,17deg))); } }
-@keyframes icon-hop { 39% { transform: translateY(-2.3px); } 70% { transform: translateY(.5px); } }
-@keyframes icon-rise { 58% { transform: translate(var(--drift, 0px), -3px); opacity: 0; } 59% { transform: translateY(1px); opacity: 0; } }
+@keyframes icon-hop { 39% { transform: translateY(-2.8px); } 70% { transform: translateY(.5px); } }
+@keyframes icon-rise { 58% { transform: translate(var(--drift, -1px), -4px); opacity: 0; } 59% { transform: translateY(1px); opacity: 0; } }
 @keyframes icon-shift { 42% { transform: translateX(var(--step, 2px)); } }
-@keyframes icon-pulse { 40% { transform: scale(1.4); } 70% { transform: scale(.91); } }
+@keyframes icon-pulse { 40% { transform: scale(1.45); } 70% { transform: scale(.91); } }
 @keyframes icon-turn { to { transform: rotate(var(--turn, 360deg)); } }
 @keyframes icon-trip { 25% { transform: translate(12px,0); } 50% { transform: translate(12px,12px); } 75% { transform: translate(0,12px); } }
-@keyframes icon-blink { 42% { transform: scale(var(--squash, .35, 1)); opacity: .3; } }
+@keyframes icon-wave { 0% { transform: scale(.8); } 42% { opacity: 1; } 100% { transform: scale(1.16); } }
+@keyframes icon-light { 24%, 63% { opacity: 1; } }
+@keyframes icon-scan { 20%,70% { opacity: 1; } 100% { transform: translateX(7px); } }
+@keyframes icon-clear { 18%,80% { opacity: 0; } }
+@keyframes icon-ink { 0% { stroke-dashoffset: 1; } 10%,74% { opacity: 1; } 53% { stroke-dashoffset: 0; } }
+@keyframes icon-glint { 0%,100% { transform: scale(.35) rotate(-35deg); } 40%,60% { transform: scale(1); opacity: 1; } }
+@keyframes icon-print { 30% { transform: scaleX(.1); opacity: .18; } }
+@keyframes icon-date { 24%,76% { transform: translate(-3px,-2px); } 45%,55% { transform: translateX(-6px); } }
+@keyframes icon-chart { 0%,100% { transform: scaleY(.08); } 38%,74% { opacity: 1; transform: scaleY(1); } }
+@keyframes icon-toy { 45%,58% { transform: translate(-5px,4px) scale(1.5) rotate(90deg); } }
+@keyframes icon-gather { 42% { transform: scale(.62); } 75% { transform: scale(1.06); } }
+@keyframes icon-merge { 10%,72% { opacity: 1; } 88%,100% { transform: translate(18px,var(--dy)); opacity: 0; } }
+@keyframes icon-heart { 0%,100% { transform: scale(.35); } 30%,67% { transform: scale(1.07); opacity: 1; } 48% { transform: scale(.8); } }
+@keyframes icon-level { 0%,100% { transform: scaleY(.1); } 26%,69% { opacity: 1; transform: scaleY(1.2); } 45% { transform: scaleY(.42); } }
+@keyframes icon-pin { 34% { stroke-dashoffset: var(--direction,4); opacity: .24; } 75%,100% { stroke-dashoffset: calc(-2 * var(--direction,4)); } }
+@keyframes icon-glance { 26%,57% { transform: translateX(1.7px); } 68% { transform: translateX(1px) scaleY(.1); } }
 
 /* Three project jackets, sized to the width of each book. */
 #desk .section-h { margin-bottom: 22px; }

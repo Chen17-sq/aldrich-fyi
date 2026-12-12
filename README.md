@@ -10,7 +10,9 @@ The two covers tell different parts of the same story. Day opens with early-stag
 
 The portfolio groups investments by firm and role. Use a verified company name as the heading, with individual product links beneath the description. If there is no distinct company name, use the product name and link directly to it. Reserve the full card link for the company or its only product. Multiple products without a company site each have their own link. Leave unverified destinations as plain text.
 
-The crane, multi-stop flight path and landscape use inline SVG. A small generated grain tile is shared by the paper folds. Hold the cover crane or the space bar to separate six folded panels. Move the pointer to change perspective and release to reassemble them. A tap or Enter switches editions, starting at the sun when the View Transition API is available. The smaller crane follows the reader’s scroll or a finger along the route. The project covers animate once on hover, keyboard focus or touch-screen entry. Other browsers switch directly. Reduced motion disables movement, and English text, section links, contact details and all entries remain available without JavaScript. The site remembers language, edition and layout only when browser storage is available.
+The crane, multi-stop flight path and landscape use inline SVG. A small generated grain tile is shared by the paper folds. Hold the cover crane or the space bar to separate six folded panels. Move the pointer to change perspective and release to reassemble them. A tap or Enter switches editions, starting at the sun when the View Transition API is available. Scroll to follow the crane along the route and into the postmark. Return to the cover to see the folds come together. At night, two layers of stars move with the pointer. Reduced motion disables movement. English text, section links, contact details and all entries remain available without JavaScript. The site remembers language, edition and layout only when browser storage is available.
+
+The three project covers are working demos. Select one misspelling in clearscript to fix all three, drag an OpenPersona node or use the arrow keys to move it, and click or swipe the Kickstarter cover to turn the page. Project names and the links below them still open their destinations. The paper fetches a public excerpt from https://ks.aldrich.fyi/editions/latest.html as it approaches the viewport. It keeps a dated archive on screen if the feed is unavailable. Only text from the issue is displayed.
 
 Each portfolio illustration responds to the entire entry, including plain company names and entries without a website. Hover, tap or focus an existing link to see the gesture. Math Magic folds from a line into a cube. Only the destinations marked with arrows open a website.
 
@@ -77,7 +79,7 @@ Open `review/Aldrich-FYI.html` in a browser, or send the accompanying `review/Al
 
 ## Validation
 
-Run `node --check assets/site.js`, then `python3 scripts/build-preview.py`. The packager checks offline references and ZIP integrity. Open the generated HTML without network access and verify the cover, four languages, navigation, portfolio layouts, tools and email links.
+Run `for file in assets/*.js; do node --check "$file" || exit 1; done`, then `python3 scripts/build-preview.py`. The packager checks offline references and ZIP integrity. Open the generated HTML without network access and verify the cover, four languages, navigation, portfolio layouts, tools and email links.
 
 For the December revision, Chromium checks covered 20 viewport sizes from 320 to 1920 pixels, both covers and all four languages. Additional checks covered reduced motion, motion settling after hover and theme changes, keyboard dismissal, language and theme persistence, the no-JavaScript fallback, and offline use. Copy actions were tested with a mock clipboard. The public social image can be checked after deployment.
 

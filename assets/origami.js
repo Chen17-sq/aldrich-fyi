@@ -229,5 +229,11 @@ function createOrigami(button, reduced, fine) {
     draw(open,0,0);
     move(0,1520);
   }
-  return {reveal,settle};
+  // A return trip folds the panels back together without changing the light.
+  function assemble() {
+    if(still() || busy || press) return;
+    aimX=aimY=0;
+    move(.76,345,()=>move(0,960));
+  }
+  return {reveal,settle,assemble};
 }

@@ -37,7 +37,7 @@ const T = {
   "hs.fka": {"en": "Formerly Sequoia Capital China.", "zh-CN": "原红杉资本中国。", "zh-TW": "原紅杉資本中國。", "fr": "Anciennement Sequoia Capital China."},
   "portfolio.aside": {"en": "More on <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "zh-CN": "更多项目见 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "zh-TW": "更多項目見 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "fr": "La suite sur <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>"},
   "secD.title": {"en": "Things I’ve built", "zh-CN": "自己做的工具", "zh-TW": "自己做的工具", "fr": "Mes outils"},
-  "desk.intro": {"en": "I made these for my own desk. Maybe one belongs on yours.", "zh-CN": "这几个工具原本都是写给自己用的。你也可以试试。", "zh-TW": "這幾個工具原本都是寫給自己用的。你也可以試試。", "fr": "J’ai créé ces trois outils pour mon travail. À vous de les essayer."},
+  "desk.intro": {"en": "I built these for myself. Try them right here.", "zh-CN": "我给自己做的工具，你也可以试试。", "zh-TW": "我給自己做的工具，你也可以試試。", "fr": "J’ai créé ces outils pour mon travail. Essayez-les ici."},
   "ks.desc": {"en": "A morning paper for Chinese hardware on Kickstarter. It tracks upcoming launches, live campaigns and newly funded projects. Out at 8 a.m. Beijing time.", "zh-CN": "每天早上八点，把中国团队在 Kickstarter 上即将发布、正在众筹和刚筹完款的消费硬件，排成一份晨报。", "zh-TW": "每天早上八點，把中國團隊在 Kickstarter 上即將發布、正在募資和剛募完款的消費硬體，排成一份晨報。", "fr": "Tous les matins à 8 h, heure de Pékin, une revue des appareils conçus en Chine et présentés sur Kickstarter, avant, pendant et après la campagne."},
   "cs.desc": {"en": "Correct a name or a technical term once and keep it for the next transcript. The editor runs locally and works with your choice of model.", "zh-CN": "人名和术语改过一遍，就存进词库，下次整理访谈接着用。编辑器在本地运行，模型自己选。", "zh-TW": "人名和術語改過一遍，就存進詞庫，下次整理訪談接著用。編輯器在本機執行，模型自己選。", "fr": "Une fois corrigés, les noms et le vocabulaire technique restent dans votre lexique pour les prochains entretiens. L’éditeur fonctionne en local avec le modèle de votre choix."},
   "op.desc": {"en": "A memory you can take from one AI assistant to another. It connects people, conversations and commitments from iMessage, WeChat and your calendar on your Mac. Private alpha.", "zh-CN": "从 iMessage、微信和日历里，理出你跟谁聊过、说好要做什么。记录留在自己的 Mac 上，换个 AI 助手也能接着用。小范围内测中。", "zh-TW": "從 iMessage、微信和行事曆裡，整理出你跟誰聊過、約好要做什麼。紀錄留在自己的 Mac 上，換個 AI 助手也能接著用。小規模測試中。", "fr": "Une mémoire qui vous suit d’un assistant IA à l’autre. Sur votre Mac, elle relie contacts, échanges et engagements tirés d’iMessage, de WeChat et de votre calendrier. Alpha privée."},
@@ -233,10 +233,7 @@ if (colophon && note) {
 }
 
 document.querySelectorAll("#langToggle button").forEach(b =>
-  b.addEventListener("click", () => { setLang(b.dataset.lang);
-    languageMenu.open = false;
-    languageMenu.querySelector('summary').focus({preventScroll:true});
-    requestFit(); }));
+  b.addEventListener("click", () => changeLanguage(b.dataset.lang)));
 
 setLang(detectInitialLang());
 
@@ -269,71 +266,11 @@ function fitTitle() {
 }
 function requestFit() { if(!fitScheduled) fitScheduled = requestAnimationFrame(fitTitle); }
 
-// The small crane follows the printed route. Its screen position tracks the
-// reader's hand on the illustration and the scroll position everywhere else.
-function createFlightPath() {
-  const route = document.querySelector('.city-route');
-  const arc = route.querySelector('.itinerary');
-  const mark = route.querySelector('.shuttle');
-  const length = arc.getTotalLength();
-  const samples = Array.from({length:161},(_,i)=>arc.getPointAtLength(length*i/160));
-  const bound = n=>Math.max(0,Math.min(160,n));
-  let cursor = null, target = 80, current = 80, frame = 0, last = 0;
-  function move(now) {
-    frame = 0;
-    const elapsed = Math.min(50,now-(last || now-16));
-    current += (target-current)*(1-Math.exp(-elapsed/(cursor===null?145:80)));
-    const i = Math.floor(current), f = current-i;
-    const a = samples[i], b = samples[bound(i+1)];
-    const x = a.x+(b.x-a.x)*f, y = a.y+(b.y-a.y)*f;
-    const back = samples[bound(i-6)], ahead = samples[bound(i+6)];
-    const angle = Math.atan2(ahead.y-back.y,ahead.x-back.x)*37;
-    mark.style.transform = 'translate('+x+'px,'+y+'px) rotate('+angle+'deg)';
-    if(Math.abs(current-target)>.04) {
-      last = now;
-      frame = requestAnimationFrame(move);
-    } else last=0;
-  }
-  function follow() {
-    const r = route.getBoundingClientRect();
-    if(reducedMotion.matches || document.hidden || r.bottom<0 || r.top>innerHeight) {
-      cancelAnimationFrame(frame);
-      frame = last = 0;
-      cursor = null;
-      mark.style.removeProperty('transform');
-      return;
-    }
-    if(cursor===null) {
-      const fraction = (innerHeight-r.top)/(innerHeight+r.height);
-      target = 6+148*fraction;
-    } else {
-      const pos = (cursor-r.left)*480/r.width;
-      const index = samples.findIndex(point=>point.x>=pos);
-      target = Math.max(5,Math.min(155,index===-1?160:index));
-    }
-    if(!frame) frame=requestAnimationFrame(move);
-  }
-  function steer(e) {
-    if(!e.isPrimary || reducedMotion.matches) return;
-    cursor=e.clientX;
-    follow();
-  }
-  function release() { cursor=null; follow(); }
-  route.addEventListener('pointerdown',steer,{passive:true});
-  route.addEventListener('pointermove',steer,{passive:true});
-  route.addEventListener('pointerup',e=>{ if(e.pointerType!=='mouse') release(); });
-  route.addEventListener('pointerleave',release);
-  route.addEventListener('pointercancel',release);
-  reducedMotion.addEventListener('change',release);
-  document.addEventListener('visibilitychange',release);
-  return follow;
-}
 const followRoute = createFlightPath();
 
 
 function updateFrame() {
   scheduled = 0;
-  followRoute();
   const cutoff = bar.offsetHeight + 48;
   // Reading starts below the sticky rail, then runs to the bottom of the page.
   const readingStart = Math.max(0,readingContent.getBoundingClientRect().top + window.scrollY - bar.offsetHeight);
@@ -357,6 +294,7 @@ function updateFrame() {
     else link.removeAttribute('aria-current');
   });
   bar.style.setProperty('--reading-progress',String(readingProgress));
+  followRoute(readingProgress,bar.offsetHeight);
 }
 function requestFrame() { if(!scheduled) scheduled = requestAnimationFrame(updateFrame); }
 if('IntersectionObserver' in window) new IntersectionObserver(entries => {
@@ -500,7 +438,6 @@ function enterContent(element) {
   const delay = Math.max(0,Math.min(2,peers.indexOf(element))) * 55;
   element.style.setProperty('--enter-delay',`${delay}ms`);
   element.setAttribute('data-enter','true');
-  if(element === postage.parentElement) stamp(480);
   // Allow the longest illustration sequence to finish before clearing its trigger.
   entryTimers.set(element,setTimeout(() => clearEntry(element),1700 + delay));
 }
@@ -689,6 +626,7 @@ const postmark = postage.querySelector('.postmark');
 let imprint;
 function stamp(delay=0) {
   if(!delay) {
+    postage.dispatchEvent(new Event('postage:imprint'));
     const angles = [-5,-14,-8,-12];
     postage.style.setProperty('--angle',angles[impression++ % angles.length]+'deg');
   }
@@ -747,3 +685,6 @@ function makeGrain() {
   document.getElementById('paper-texture').setAttribute('href',tile.toDataURL());
 }
 makeGrain();
+createWorkbench(reducedMotion);
+createMorningPaper(reducedMotion);
+createNightSky(mast,reducedMotion,finePointer);
