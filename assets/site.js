@@ -14,7 +14,7 @@ const T = {
   "nav.about": {"en": "About", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
   "contact.personal": {"en": "Personal email", "zh-CN": "个人邮箱", "zh-TW": "個人信箱", "fr": "E-mail personnel"},
   "contact.work": {"en": "Work email", "zh-CN": "工作邮箱", "zh-TW": "工作信箱", "fr": "E-mail professionnel"},
-  "bio.background": {"en": "I’m <strong>Aldrich Chen</strong> (陈思蕲). I meet founders all over China and occasionally travel abroad. Before joining <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, I was at <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. I studied quantitative finance, electrical engineering and physics at <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">The Chinese University of Hong Kong, Shenzhen</a>, where a few friends and I started <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>.", "zh-CN": "我是<strong>陈思蕲</strong>（Aldrich）。我常去国内各地见创业者，偶尔也去海外。来<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">红杉</a>做投资。大学在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大学（深圳）</a>，学过量化金融、电子工程和物理，也和朋友一起创办了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "zh-TW": "我是<strong>陳思蘄</strong>（Aldrich）。我常到中國各地見創業者，偶爾也去海外。來<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">紅杉</a>做投資。大學在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大學（深圳）</a>，學過量化金融、電子工程和物理，也和朋友一起創辦了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "fr": "Je m’appelle <strong>Aldrich Chen</strong> (陈思蕲). Je parcours la Chine pour rencontrer des entrepreneurs et je vais parfois à l’étranger. Avant de rejoindre <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, j’étais chez <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. J’ai étudié la finance quantitative, le génie électrique et la physique à <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">l’Université chinoise de Hong Kong (Shenzhen)</a>, où j’ai cofondé <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a> avec des amis."},
+  "bio.background": {"en": "I’m <strong>Aldrich Chen</strong> (陈思蕲). I meet founders all over China and occasionally travel abroad. Before joining <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, I was at <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. I studied quantitative finance, electrical engineering and physics at <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">The Chinese University of Hong Kong, Shenzhen</a>, where a few friends and I started <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>.", "zh-CN": "我是<strong>陈思蕲</strong>（Aldrich）。我常去国内各地见创业者，偶尔也去海外。来<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">红杉</a>工作。大学在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大学（深圳）</a>，学过量化金融、电子工程和物理，也和朋友一起创办了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "zh-TW": "我是<strong>陳思蘄</strong>（Aldrich）。我常到中國各地見創業者，偶爾也去海外。來<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">紅杉</a>工作。大學在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大學（深圳）</a>，學過量化金融、電子工程和物理，也和朋友一起創辦了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "fr": "Je m’appelle <strong>Aldrich Chen</strong> (陈思蕲). Je parcours la Chine pour rencontrer des entrepreneurs et je vais parfois à l’étranger. Avant de rejoindre <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, j’étais chez <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. J’ai étudié la finance quantitative, le génie électrique et la physique à <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">l’Université chinoise de Hong Kong (Shenzhen)</a>, où j’ai cofondé <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a> avec des amis."},
   "bio.interests": {"en": "One question I like to ask founders is “Before you built this, how did you manage without it?” My own projects grew out of small frustrations at work. I wanted to <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">spot new hardware</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">clean up transcripts</a> and <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">give my AI a memory</a> I could take with me.", "zh-CN": "我喜欢问创始人，“做这个产品之前，你自己是怎么解决这个问题的？”我写的几个工具，都始于很具体的需要。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早点发现有意思的硬件</a>，想<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改几遍逐字稿</a>，还想换个模型也能<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">带走自己的 AI 记忆</a>。", "zh-TW": "我喜歡問創辦人一句話，「做這個產品之前，你自己是怎麼解決這個問題的？」我寫的幾個工具，都始於很具體的需要。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早點發現有意思的硬體</a>，想<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改幾遍逐字稿</a>，還想換個模型也能<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">帶走自己的 AI 記憶</a>。", "fr": "J’aime savoir comment tout a commencé. Avant de créer ce produit, comment faisiez-vous ? Mes propres outils sont nés de besoins très concrets. Je voulais <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">repérer de nouveaux appareils</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">corriger mes transcriptions</a> et <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">garder la mémoire de mon IA</a> en changeant de modèle."},
   "skip": {"en": "Skip to content", "zh-CN": "跳至正文", "zh-TW": "跳至正文", "fr": "Aller au contenu"},
   "read.on": {"en": "Read on", "zh-CN": "继续阅读", "zh-TW": "繼續閱讀", "fr": "Lire la suite"},
@@ -80,6 +80,7 @@ const T = {
   "manual": {"en": "Select and copy", "zh-CN": "请手动复制", "zh-TW": "請手動複製", "fr": "Sélectionner et copier"},
   "grid": {"en": "Grid view", "zh-CN": "网格视图", "zh-TW": "格狀檢視", "fr": "Grille"},
   "list": {"en": "List view", "zh-CN": "列表视图", "zh-TW": "列表檢視", "fr": "Liste"},
+  "unfold": {"en": "Hold to unfold", "zh-CN": "按住拆开", "zh-TW": "按住拆開", "fr": "Maintenir pour déplier"},
   "toDay": {"en": "Switch to day", "zh-CN": "切换到白天", "zh-TW": "切換到白天", "fr": "Passer au jour"},
   "toNight": {"en": "Switch to night", "zh-CN": "切换到夜晚", "zh-TW": "切換到夜晚", "fr": "Passer à la nuit"},
   "mode": {"en": "Day and night", "zh-CN": "昼夜切换", "zh-TW": "日夜切換", "fr": "Jour et nuit"},
@@ -215,13 +216,10 @@ const bar = document.querySelector('.reading-bar');
 const readingContent = document.getElementById('content');
 const navLinks = [...document.querySelectorAll('.index-nav a')];
 const sections = navLinks.map(link => document.querySelector(link.getAttribute('href')));
-const paper = document.querySelector('.paper-motion');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
 let scheduled = 0;
 let fitScheduled = 0;
-let pointerX = 0;
-let pointerY = 0;
 let mastVisible = true;
 let nameMotion;
 
@@ -239,8 +237,71 @@ function fitTitle() {
 }
 function requestFit() { if(!fitScheduled) fitScheduled = requestAnimationFrame(fitTitle); }
 
+// The small crane follows the printed route. Its screen position tracks the
+// reader's hand on the illustration and the scroll position everywhere else.
+function createFlightPath() {
+  const route = document.querySelector('.city-route');
+  const arc = route.querySelector('.itinerary');
+  const mark = route.querySelector('.shuttle');
+  const length = arc.getTotalLength();
+  const samples = Array.from({length:161},(_,i)=>arc.getPointAtLength(length*i/160));
+  const bound = n=>Math.max(0,Math.min(160,n));
+  let cursor = null, target = 80, current = 80, frame = 0, last = 0;
+  function move(now) {
+    frame = 0;
+    const elapsed = Math.min(50,now-(last || now-16));
+    current += (target-current)*(1-Math.exp(-elapsed/(cursor===null?145:80)));
+    const i = Math.floor(current), f = current-i;
+    const a = samples[i], b = samples[bound(i+1)];
+    const x = a.x+(b.x-a.x)*f, y = a.y+(b.y-a.y)*f;
+    const back = samples[bound(i-6)], ahead = samples[bound(i+6)];
+    const angle = Math.atan2(ahead.y-back.y,ahead.x-back.x)*37;
+    mark.style.transform = 'translate('+x+'px,'+y+'px) rotate('+angle+'deg)';
+    if(Math.abs(current-target)>.04) {
+      last = now;
+      frame = requestAnimationFrame(move);
+    } else last=0;
+  }
+  function follow() {
+    const r = route.getBoundingClientRect();
+    if(reducedMotion.matches || document.hidden || r.bottom<0 || r.top>innerHeight) {
+      cancelAnimationFrame(frame);
+      frame = last = 0;
+      cursor = null;
+      mark.style.removeProperty('transform');
+      return;
+    }
+    if(cursor===null) {
+      const fraction = (innerHeight-r.top)/(innerHeight+r.height);
+      target = 6+148*fraction;
+    } else {
+      const pos = (cursor-r.left)*480/r.width;
+      const index = samples.findIndex(point=>point.x>=pos);
+      target = Math.max(5,Math.min(155,index===-1?160:index));
+    }
+    if(!frame) frame=requestAnimationFrame(move);
+  }
+  function steer(e) {
+    if(!e.isPrimary || reducedMotion.matches) return;
+    cursor=e.clientX;
+    follow();
+  }
+  function release() { cursor=null; follow(); }
+  route.addEventListener('pointerdown',steer,{passive:true});
+  route.addEventListener('pointermove',steer,{passive:true});
+  route.addEventListener('pointerup',e=>{ if(e.pointerType!=='mouse') release(); });
+  route.addEventListener('pointerleave',release);
+  route.addEventListener('pointercancel',release);
+  reducedMotion.addEventListener('change',release);
+  document.addEventListener('visibilitychange',release);
+  return follow;
+}
+const followRoute = createFlightPath();
+
+
 function updateFrame() {
   scheduled = 0;
+  followRoute();
   const cutoff = bar.offsetHeight + 48;
   // Reading starts below the sticky rail, then runs to the bottom of the page.
   const readingStart = Math.max(0,readingContent.getBoundingClientRect().top + window.scrollY - bar.offsetHeight);
@@ -264,31 +325,8 @@ function updateFrame() {
     else link.removeAttribute('aria-current');
   });
   bar.style.setProperty('--reading-progress',String(readingProgress));
-  if(!reducedMotion.matches && mastVisible) {
-    const travel = Math.min(12,Math.max(0,window.scrollY / mast.offsetHeight * 12));
-    paper.style.setProperty('--paper-x',`${pointerX}px`);
-    paper.style.setProperty('--paper-y',`${pointerY + travel}px`);
-    paper.style.setProperty('--roll',`${pointerX * .36}deg`);
-  }
 }
 function requestFrame() { if(!scheduled) scheduled = requestAnimationFrame(updateFrame); }
-mast.addEventListener('pointermove', event => {
-  if(reducedMotion.matches || !finePointer.matches || event.pointerType === 'touch') return;
-  const rect = mast.getBoundingClientRect();
-  pointerX = Math.max(-6,Math.min(6,(event.clientX - rect.left) / rect.width * 12 - 6));
-  pointerY = Math.max(-4,Math.min(4,(event.clientY - rect.top) / rect.height * 8 - 4));
-  requestFrame();
-},{passive:true});
-mast.addEventListener('pointerleave', () => { pointerX = 0; pointerY = 0; requestFrame(); });
-function resetMotion() {
-  pointerX = pointerY = 0;
-  paper.style.setProperty('--paper-x','0px');
-  paper.style.setProperty('--paper-y','0px');
-  paper.style.setProperty('--roll','0deg');
-  requestFrame();
-}
-reducedMotion.addEventListener('change',resetMotion);
-finePointer.addEventListener('change',resetMotion);
 if('IntersectionObserver' in window) new IntersectionObserver(entries => {
   mastVisible = entries[0].isIntersecting;
   if(mastVisible) requestFrame();
@@ -430,8 +468,7 @@ function enterContent(element) {
   const delay = Math.max(0,Math.min(2,peers.indexOf(element))) * 55;
   element.style.setProperty('--enter-delay',`${delay}ms`);
   element.setAttribute('data-enter','true');
-  // Keep the route gesture alive for its full duration, then release transforms
-  // so hover, keyboard focus and changed motion settings respond immediately.
+  // Allow the longest illustration sequence to finish before clearing its trigger.
   entryTimers.set(element,setTimeout(() => clearEntry(element),1700 + delay));
 }
 function syncContentMotion() {
@@ -498,7 +535,8 @@ const heroNav = document.querySelector('.hero-nav');
 const tagline = document.querySelector('.tagline');
 const intro = document.querySelector('.standfirst');
 const orb = document.querySelector('.orb');
-const wings = document.querySelectorAll('.wing');
+const crane = typeof createOrigami === 'function' ? createOrigami(sky,reducedMotion,finePointer) : null;
+let requestedEdition = null;
 let turn = null;
 
 function labelSky() {
@@ -518,50 +556,41 @@ function setEdition(edition) {
   document.querySelector('meta[name="theme-color"]').content = getComputedStyle(pageRoot).getPropertyValue('--paper').trim();
   labelSky();
 }
-function switchEdition(edition) {
-  if(turn) {
-    turn.skipTransition();
-    turn.finished.then(() => switchEdition(edition));
-    return;
-  }
-  if(pageRoot.dataset.edition === edition) return;
+// Keep the model open through the reveal so the new light lands on the
+// same facets. A second tap changes the destination, never queues a replay.
+function switchEdition(edition,fromCrane=false) {
+  if(!requestedEdition && pageRoot.dataset.edition===edition) return;
+  requestedEdition=edition;
+  sky.classList.add('touched','switching');
   try { localStorage.setItem('aldrich-edition',edition); } catch {}
-  if(reducedMotion.matches || !document.startViewTransition) {
-    setEdition(edition);
-    if(!reducedMotion.matches) takeFlight();
+  if(turn) { turn.skipTransition(); return; }
+  if(fromCrane && crane && !reducedMotion.matches && mastVisible) crane.reveal(changeLight);
+  else changeLight();
+}
+function finishTurn() {
+  turn=null;
+  pageRoot.classList.remove('turning');
+  sky.classList.remove('switching');
+  if(requestedEdition && pageRoot.dataset.edition!==requestedEdition) setEdition(requestedEdition);
+  requestedEdition=null;
+  crane?.settle();
+}
+function changeLight() {
+  if(!requestedEdition || turn) return;
+  if(reducedMotion.matches || document.hidden || !mastVisible || !document.startViewTransition ||
+      pageRoot.dataset.edition===requestedEdition) {
+    finishTurn();
     return;
   }
   const box = orb.getBoundingClientRect();
   pageRoot.style.setProperty('--orb-x',(box.left + box.width / 2)+'px');
   pageRoot.style.setProperty('--orb-y',(box.top + box.height / 2)+'px');
   pageRoot.classList.add('turning');
-  turn = document.startViewTransition(() => setEdition(edition));
-  turn.finished.finally(() => {
-    turn = null;
-    pageRoot.classList.remove('turning');
-    takeFlight();
-  });
+  turn = document.startViewTransition(() => setEdition(requestedEdition));
+  turn.finished.then(finishTurn,finishTurn);
 }
-
-// Fold about the diagonal where each wing meets the body, then glide to rest.
-function takeFlight() {
-  if(reducedMotion.matches || !mastVisible || !sky.animate) return;
-  const timing = {duration:1150, easing:'cubic-bezier(.34,.05,.17,1)'};
-  wings.forEach((wing,index) => {
-    const angles = index ? [0,53,0,21,0] : [0,41,0,15,0];
-    wing.animate(angles.map(angle => ({transform:'rotate3d(236,-32,0,'+angle+'deg)'})),timing);
-  });
-  sky.querySelector('.bird').animate([
-    {transform:'none'},
-    {transform:'translate(6px,-13px) rotate(1.5deg)',offset:.42},
-    {transform:'none'}
-  ],timing);
-}
-sky.disabled = false;
-sky.addEventListener('click',() => switchEdition(pageRoot.dataset.edition === 'day' ? 'night' : 'day'));
-sky.addEventListener('pointerenter',event => {
-  if(event.pointerType === 'mouse' && finePointer.matches && !turn) takeFlight();
-});
+sky.disabled=false;
+sky.addEventListener('click',() => switchEdition((requestedEdition || pageRoot.dataset.edition)==='day' ? 'night' : 'day',true));
 modes.forEach(button => button.addEventListener('click',() => switchEdition(button.dataset.edition)));
 let savedEdition;
 try { savedEdition = localStorage.getItem('aldrich-edition'); } catch {}

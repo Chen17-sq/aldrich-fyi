@@ -126,7 +126,12 @@ a:is(:hover,:focus-visible) .se { translate: 3px 3px; }
 .standfirst span { white-space: nowrap; }
 :lang(zh) .standfirst { max-width: min(87%,23em); line-height: 1.85; letter-spacing: .02em; }
 :lang(zh) :is(.index-nav, .hero-nav a, .editions button) { letter-spacing: .025em; }
-.sky { display: block; width: 100%; margin-left: 3%; user-select: none; }
+.sky { display: block; position: relative; width: 100%; margin-left: 3%; user-select: none; -webkit-touch-callout: none; touch-action: pan-y pinch-zoom; }
+.sky .landscape { pointer-events: none; }
+.fold-hint { display: none; }
+.join-lines { fill: none; stroke: var(--ink); stroke-width: 1.25; stroke-dasharray: 3 5; opacity: calc(var(--spread,0) * .68); }
+.flight { opacity: calc(1 - var(--spread,0) * .85); }
+.orb { transform-origin: 425px 227px; scale: calc(1 - var(--spread,0) * .24); }
 .sky:disabled { cursor: default; }
 .sky:focus-visible { outline-offset: 0; }
 .landscape { display: block; width: 100%; height: auto; overflow: visible; }
@@ -255,12 +260,20 @@ a:is(:hover,:focus-visible) .se { translate: 3px 3px; }
   .nameplate { animation: title-arrive .5s var(--ease); }
   .orb { transform-origin: 425px 227px; animation: rise 1.2s var(--ease) backwards; }
   .trace { animation: trace-trail 1.8s var(--ease) .3s backwards; }
-  .paper-motion { transition: transform .78s var(--ease); transform: translate(var(--paper-x,0px), var(--paper-y,0px)); }
-  .bird { transform-origin: 317px 299px; animation: land 1.7s var(--ease) backwards; }
-  .wing { transform-origin: 166px 284px; }
-  .glide { transform-origin: 310px 310px; transition: transform .88s var(--ease); transform: rotate(var(--roll,0deg)); }
-  .wing.near { animation: unfold-near 1.8s var(--ease) backwards; }
-  .wing.far { animation: unfold-far 1.7s var(--ease) backwards; }
+  .sky.holding { cursor: grabbing; }
+  .sky .fold-hint {
+    position: absolute; left: 3%; bottom: 3%; color: var(--quiet); font-size: clamp(11px,.9vw,13px);
+    display: inline-flex; align-items: center; gap: .52em; white-space: nowrap; letter-spacing: .02em;
+    pointer-events: none; transition: opacity .28s, translate .45s var(--ease);
+    opacity: 0; translate: 0 5px;
+  }
+  .fold-hint svg { width: 1.4em; height: 1.4em; color: var(--ink); }
+  .js .sky:focus-visible .fold-hint { opacity: 1; translate: 0; }
+  @media (hover:hover) and (pointer:fine) {
+    .js .sky:hover .fold-hint { opacity: 1; translate: 0; }
+  }
+  .js .sky:not(.touched) .fold-hint { animation: invite 5s 1.45s; }
+  .js .sky:is(.holding,.switching) .fold-hint { opacity: 0; translate: 0 5px; }
   .editions button:hover .icon { rotate: -18deg; }
   .editions .icon { transition: rotate .5s var(--ease); }
   .stars { transition: opacity .7s; }
@@ -269,9 +282,10 @@ a:is(:hover,:focus-visible) .se { translate: 3px 3px; }
 @keyframes title-arrive { from { opacity: 0; } }
 @keyframes lift { from { opacity: .1; translate: 0 10px; } }
 @keyframes rise { from { transform: translateY(44px) scale(.94); opacity: .08; } }
-@keyframes land { 0% { transform: translate(42px,24px) rotate(7deg); opacity: 0; } 38% { opacity: 1; } 65% { transform: translate(-3px,-5px) rotate(-1.5deg); } 100% { transform: none; } }
-@keyframes unfold-near { 0% { transform: rotate3d(236,-32,0,72deg); } 50% { transform: rotate3d(236,-32,0,0deg); } 78% { transform: rotate3d(236,-32,0,24deg); } 100% { transform: rotate3d(236,-32,0,0deg); } }
-@keyframes unfold-far { 0% { transform: rotate3d(236,-32,0,57deg); } 48% { transform: rotate3d(236,-32,0,0deg); } 80% { transform: rotate3d(236,-32,0,19deg); } 100% { transform: rotate3d(236,-32,0,0deg); } }
+@keyframes invite {
+  0%,100% { opacity: 0; translate: 0 5px; }
+  14%,85% { opacity: 1; translate: 0; }
+}
 @media (prefers-reduced-motion: reduce), print {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .nameplate.is-variable .nameplate-text { color: inherit; }
@@ -294,7 +308,7 @@ a:is(:hover,:focus-visible) .se { translate: 3px 3px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html.turning::view-transition-old(root), html.turning::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
-  html.turning::view-transition-new(root) { animation: spread .8s cubic-bezier(.55,0,.16,1) both; }
+  html.turning::view-transition-new(root) { animation: spread .6s cubic-bezier(.55,0,.16,1) both; }
 }
 @keyframes spread {
   from { clip-path: circle(0 at var(--orb-x) var(--orb-y)); }

@@ -6,11 +6,11 @@ Production: https://aldrich.fyi
 
 ## Day and night · December 12, 2026
 
-The two covers tell different parts of the same story. Day opens with early-stage investing. Night starts with an example from the transcript editor. Select either edition below the fold illustration or activate the crane. The front-page links change order with the story. The article retains all 24 investments and their original firm and role groupings. A compact list provides a second way to read the portfolio.
+The two covers tell different parts of the same story. Day opens with early-stage investing. Night starts with an example from the transcript editor. Select either edition below the fold illustration or activate the crane. The front-page links change order with the story. The portfolio includes all 24 companies. Hillhouse has two groups, while all seven HongShan entries appear under Deal execution. A compact list provides a second way to read the portfolio.
 
 The portfolio groups investments by firm and role. Use a verified company name as the heading, with individual product links beneath the description. If there is no distinct company name, use the product name and link directly to it. Reserve the full card link for the company or its only product. Multiple products without a company site each have their own link. Leave unverified destinations as plain text.
 
-The crane, multi-stop flight path and landscape use inline SVG. A small generated grain tile is shared by the paper folds. The cover responds to pointer movement and keyboard activation, and the change of theme starts at the sun when the View Transition API is available. Other browsers switch directly. Reduced motion disables movement, and English text, section links, contact details and all entries remain available without JavaScript. The site remembers language, edition and layout only when browser storage is available.
+The crane, multi-stop flight path and landscape use inline SVG. A small generated grain tile is shared by the paper folds. Hold the cover crane or the space bar to separate six folded panels. Move the pointer to change perspective and release to reassemble them. A tap or Enter switches editions, starting at the sun when the View Transition API is available. The smaller crane follows the reader’s scroll or a finger along the route. The project covers animate once on hover, keyboard focus or touch-screen entry. Other browsers switch directly. Reduced motion disables movement, and English text, section links, contact details and all entries remain available without JavaScript. The site remembers language, edition and layout only when browser storage is available.
 
 ## Previous revisions
 
