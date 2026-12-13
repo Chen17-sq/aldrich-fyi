@@ -8,14 +8,14 @@ const T = {
   "night": {"en": "Night", "zh-CN": "夜晚", "zh-TW": "夜晚", "fr": "Nuit"},
   "hero.portfolio": {"en": "Selected investments", "zh-CN": "看投资项目", "zh-TW": "看投資項目", "fr": "Investissements"},
   "hero.desk": {"en": "Things I’ve built", "zh-CN": "看我的作品", "zh-TW": "看我的作品", "fr": "Mes outils"},
-  "hero.intro": {"en": "At Hillhouse, I invest early in consumer AI, from apps and devices to the infrastructure behind them.", "zh-CN": "我在高瓴做早期投资，主要看<span>消费级 AI 软硬件</span>和 <span>AI 基础设施</span>。", "zh-TW": "我在高瓴做早期投資，主要看<span>消費級 AI 軟硬體</span>和 <span>AI 基礎設施</span>。", "fr": "Chez Hillhouse, j’investis très tôt dans l’IA grand public, des applications aux appareils et aux infrastructures qui les font tourner."},
-  "hero.after": {"en": "I build tools for my own desk. One remembers the names I keep having to correct in interview transcripts.", "zh-CN": "我写了几个自己用的小工具。比如，<span>整理访谈时</span>，同一个人名只要改一遍，下次它就记住了。", "zh-TW": "我寫了幾個自己用的小工具。比如，<span>整理訪談時</span>，同一個人名只要改一遍，下次它就記住了。", "fr": "Je crée des outils pour mon travail. L’un d’eux retient les noms que je corrige sans cesse dans mes transcriptions."},
+  "hero.intro": {"en": "At Hillhouse, I invest in early-stage teams building consumer AI apps, devices and AI infrastructure.", "zh-CN": "我在高瓴做早期投资，主要看<span>消费级 AI 应用、硬件</span>和 <span>AI 基础设施</span>。", "zh-TW": "我在高瓴做早期投資，主要看<span>消費級 AI 應用、硬體</span>和 <span>AI 基礎設施</span>。", "fr": "Chez Hillhouse, j’investis dans de jeunes entreprises qui développent des applications et des appareils d’IA grand public, ainsi que des infrastructures d’IA."},
+  "hero.after": {"en": "I got tired of correcting the same names in interview transcripts. So I built a tool that remembers them after the first edit.", "zh-CN": "整理访谈稿时，我不想一遍遍改同一个人名。于是写了个小工具，<span>改一次，它就记住了。</span>", "zh-TW": "整理訪談稿時，我不想一遍遍改同一個人名。於是寫了個小工具，<span>改一次，它就記住了。</span>", "fr": "J’en avais assez de corriger les mêmes noms dans mes entretiens. J’ai donc créé un outil qui les retient dès la première correction."},
   "note.label": {"en": "About me", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
   "nav.about": {"en": "About", "zh-CN": "关于我", "zh-TW": "關於我", "fr": "À propos"},
   "contact.personal": {"en": "Personal email", "zh-CN": "个人邮箱", "zh-TW": "個人信箱", "fr": "E-mail personnel"},
   "contact.work": {"en": "Work email", "zh-CN": "工作邮箱", "zh-TW": "工作信箱", "fr": "E-mail professionnel"},
-  "bio.background": {"en": "I’m <strong>Aldrich Chen</strong> (陈思蕲). I meet founders all over China and occasionally travel abroad. Before joining <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, I was at <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. I studied quantitative finance, electrical engineering and physics at <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">The Chinese University of Hong Kong, Shenzhen</a>, where a few friends and I started <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>.", "zh-CN": "我是<strong>陈思蕲</strong>（Aldrich）。我常去国内各地见创业者，偶尔也去海外。来<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">红杉</a>工作。大学在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大学（深圳）</a>，学过量化金融、电子工程和物理，也和朋友一起创办了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "zh-TW": "我是<strong>陳思蘄</strong>（Aldrich）。我常到中國各地見創業者，偶爾也去海外。來<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">紅杉</a>工作。大學在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大學（深圳）</a>，學過量化金融、電子工程和物理，也和朋友一起創辦了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "fr": "Je m’appelle <strong>Aldrich Chen</strong> (陈思蕲). Je parcours la Chine pour rencontrer des entrepreneurs et je vais parfois à l’étranger. Avant de rejoindre <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, j’étais chez <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. J’ai étudié la finance quantitative, le génie électrique et la physique à <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">l’Université chinoise de Hong Kong (Shenzhen)</a>, où j’ai cofondé <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a> avec des amis."},
-  "bio.interests": {"en": "One question I like to ask founders is “Before you built this, how did you manage without it?” My own projects grew out of small frustrations at work. I wanted to <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">spot new hardware</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">clean up transcripts</a> and <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">give my AI a memory</a> I could take with me.", "zh-CN": "我喜欢问创始人，“做这个产品之前，你自己是怎么解决这个问题的？”我写的几个工具，都始于很具体的需要。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早点发现有意思的硬件</a>，想<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改几遍逐字稿</a>，还想换个模型也能<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">带走自己的 AI 记忆</a>。", "zh-TW": "我喜歡問創辦人一句話，「做這個產品之前，你自己是怎麼解決這個問題的？」我寫的幾個工具，都始於很具體的需要。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早點發現有意思的硬體</a>，想<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改幾遍逐字稿</a>，還想換個模型也能<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">帶走自己的 AI 記憶</a>。", "fr": "J’aime savoir comment tout a commencé. Avant de créer ce produit, comment faisiez-vous ? Mes propres outils sont nés de besoins très concrets. Je voulais <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">repérer de nouveaux appareils</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">corriger mes transcriptions</a> et <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">garder la mémoire de mon IA</a> en changeant de modèle."},
+  "bio.background": {"en": "I’m <strong>Aldrich Chen</strong> (陈思蕲). I travel across China and sometimes abroad to meet founders. Before joining <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, I worked at <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. I studied quantitative finance, electrical engineering and physics at <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">The Chinese University of Hong Kong, Shenzhen</a>, where a few friends and I started <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>.", "zh-CN": "我是<strong>陈思蕲</strong>（Aldrich）。我在全国各地见创业者，偶尔也出国。来<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">红杉</a>工作。读大学时，我在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大学（深圳）</a>学过量化金融、电子工程和物理，也和朋友一起创办了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "zh-TW": "我是<strong>陳思蘄</strong>（Aldrich）。我在全國各地見創業者，偶爾也出國。來<a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">高瓴</a>之前，我在<a href=\"https://www.hongshan.com/\" target=\"_blank\" rel=\"noopener\">紅杉</a>工作。讀大學時，我在<a href=\"https://www.cuhk.edu.cn/\" target=\"_blank\" rel=\"noopener\">香港中文大學（深圳）</a>學過量化金融、電子工程和物理，也和朋友一起創辦了 <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a>。", "fr": "Je m’appelle <strong>Aldrich Chen</strong> (陈思蕲). Je parcours la Chine pour rencontrer des entrepreneurs et je vais parfois à l’étranger. Avant de rejoindre <a href=\"https://www.hillhouseinvestment.com/\" target=\"_blank\" rel=\"noopener\">Hillhouse</a>, j’étais chez <a href=\"https://www.hsgcap.com/\" target=\"_blank\" rel=\"noopener\">HongShan</a>. J’ai étudié la finance quantitative, le génie électrique et la physique à <a href=\"https://www.cuhk.edu.cn/en\" target=\"_blank\" rel=\"noopener\">l’Université chinoise de Hong Kong (Shenzhen)</a>, où j’ai cofondé <a href=\"https://www.linkedin.com/company/accseedcuhksz\" target=\"_blank\" rel=\"noopener\">AccSeed+</a> avec des amis."},
+  "bio.interests": {"en": "I often ask founders, “How did you solve this problem before you built the product?” My own tools started with things I kept doing by hand. I wanted to <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">spot interesting hardware earlier</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">spend less time editing transcripts</a> and <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">skip the introductions</a> every time I switched AI assistants.", "zh-CN": "我常问创业者，“没有这个产品的时候，你是怎么解决问题的？”我自己写代码，往往也是因为嫌麻烦。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早点发现有意思的硬件</a>，<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改几遍访谈稿</a>，换个 AI 助手时，也<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">不用从头介绍自己</a>。", "zh-TW": "我常問創業者，「沒有這個產品的時候，你是怎麼解決問題的？」我自己寫程式，往往也是因為嫌麻煩。我想<a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">早點發現有意思的硬體</a>，<a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">少改幾遍訪談稿</a>，換個 AI 助理時，也<a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">不用從頭介紹自己</a>。", "fr": "Je demande souvent aux fondateurs « Comment faisiez-vous avant de créer ce produit ? » J’ai créé mes propres outils pour <a href=\"https://ks.aldrich.fyi\" target=\"_blank\" rel=\"noopener\">repérer plus tôt de nouveaux appareils</a>, <a href=\"https://github.com/Chen17-sq/clearscript\" target=\"_blank\" rel=\"noopener\">passer moins de temps à corriger mes entretiens</a> et <a href=\"https://github.com/Chen17-sq/OpenPersona\" target=\"_blank\" rel=\"noopener\">éviter de me présenter à nouveau</a> chaque fois que je change d’assistant IA."},
   "skip": {"en": "Skip to content", "zh-CN": "跳至正文", "zh-TW": "跳至正文", "fr": "Aller au contenu"},
   "read.on": {"en": "Read on", "zh-CN": "继续阅读", "zh-TW": "繼續閱讀", "fr": "Lire la suite"},
   "hero.tagline": {"en": "Investor by day. <em>Builder by night.</em>", "zh-CN": "白天做投资，晚上写代码。", "zh-TW": "白天做投資，晚上寫程式。", "fr": "J’investis le jour. <em>Je code la nuit.</em>"},
@@ -37,37 +37,39 @@ const T = {
   "hs.fka": {"en": "Formerly Sequoia Capital China.", "zh-CN": "原红杉资本中国。", "zh-TW": "原紅杉資本中國。", "fr": "Anciennement Sequoia Capital China."},
   "portfolio.aside": {"en": "More on <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "zh-CN": "更多项目见 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "zh-TW": "更多項目見 <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>", "fr": "La suite sur <a href=\"https://www.linkedin.com/in/aldrich17siqi/\" target=\"_blank\" rel=\"noopener\">LinkedIn ↗</a>"},
   "secD.title": {"en": "Things I’ve built", "zh-CN": "自己做的工具", "zh-TW": "自己做的工具", "fr": "Mes outils"},
-  "desk.intro": {"en": "Open the paper, fix a typo or drag a memory.", "zh-CN": "翻开晨报，改个错字，或者拖一拖记忆节点。", "zh-TW": "翻開晨報，改個錯字，或是拖動記憶節點。", "fr": "Feuilletez le journal, corrigez une faute ou déplacez un souvenir."},
-  "ks.desc": {"en": "A morning paper for Chinese hardware on Kickstarter. It tracks upcoming launches, live campaigns and newly funded projects. Out at 8 a.m. Beijing time.", "zh-CN": "每天早上八点，把中国团队在 Kickstarter 上即将发布、正在众筹和刚筹完款的消费硬件，排成一份晨报。", "zh-TW": "每天早上八點，把中國團隊在 Kickstarter 上即將發布、正在募資和剛募完款的消費硬體，排成一份晨報。", "fr": "Tous les matins à 8 h, heure de Pékin, une revue des appareils conçus en Chine et présentés sur Kickstarter, avant, pendant et après la campagne."},
-  "cs.desc": {"en": "Correct a name or a technical term once and keep it for the next transcript. The editor runs locally and works with your choice of model.", "zh-CN": "人名和术语改过一遍，就存进词库，下次整理访谈接着用。编辑器在本地运行，模型自己选。", "zh-TW": "人名和術語改過一遍，就存進詞庫，下次整理訪談接著用。編輯器在本機執行，模型自己選。", "fr": "Une fois corrigés, les noms et le vocabulaire technique restent dans votre lexique pour les prochains entretiens. L’éditeur fonctionne en local avec le modèle de votre choix."},
-  "op.desc": {"en": "A memory you can take from one AI assistant to another. It connects people, conversations and commitments from iMessage, WeChat and your calendar on your Mac. Private alpha.", "zh-CN": "从 iMessage、微信和日历里，理出你跟谁聊过、说好要做什么。记录留在自己的 Mac 上，换个 AI 助手也能接着用。小范围内测中。", "zh-TW": "從 iMessage、微信和行事曆裡，整理出你跟誰聊過、約好要做什麼。紀錄留在自己的 Mac 上，換個 AI 助手也能接著用。小規模測試中。", "fr": "Une mémoire qui vous suit d’un assistant IA à l’autre. Sur votre Mac, elle relie contacts, échanges et engagements tirés d’iMessage, de WeChat et de votre calendrier. Alpha privée."},
+  "desk.intro": {"en": "Browse the morning paper, correct a name or drag a dot on the map.", "zh-CN": "翻翻晨报，改个人名，或者拖动图里的圆点。", "zh-TW": "翻翻晨報，改個人名，或是拖動圖裡的圓點。", "fr": "Feuilletez le journal, corrigez un nom ou déplacez un point du graphe."},
+  "ks.desc": {"en": "A daily look at consumer hardware from Chinese teams on Kickstarter. It covers upcoming launches, live campaigns and campaigns that just ended. Updated at 8 a.m. Beijing time.", "zh-CN": "这份晨报每天早上八点更新，收录中国团队在 Kickstarter 上做的消费硬件。即将上线、正在众筹和刚结束众筹的项目，都在这里。", "zh-TW": "這份晨報每天早上八點更新，收錄中國團隊在 Kickstarter 上做的消費硬體。即將上線、正在募資和剛結束募資的專案，都在這裡。", "fr": "Chaque matin à 8 h, heure de Pékin, retrouvez les projets de matériel grand public des équipes chinoises sur Kickstarter, avant, pendant et juste après leur campagne."},
+  "cs.desc": {"en": "Fix a name or a technical term once and the editor remembers it for the next interview. It runs locally with the model of your choice.", "zh-CN": "访谈稿里的人名和术语，改过一次就记进词库。下次再碰到，直接用上次的改法。编辑器在本地运行，模型自己选。", "zh-TW": "訪談稿裡的人名和術語，改過一次就記進詞庫。下次再碰到，直接用上次的改法。編輯器在本機執行，模型自己選。", "fr": "Une fois corrigés, les noms et le vocabulaire technique restent dans votre lexique pour les prochains entretiens. L’éditeur fonctionne en local avec le modèle de votre choix."},
+  "op.desc": {"en": "What did you talk about last time? What did you promise to do? OpenPersona brings it back from WeChat, iMessage and your calendar. Your records stay on your Mac and work across AI assistants. Private alpha.", "zh-CN": "上次跟谁聊了什么，答应了什么？它帮你从微信、iMessage 和日历里找回来。记录留在 Mac 上，换个 AI 助手也能接着用。小范围内测中。", "zh-TW": "上次跟誰聊了什麼，答應了什麼？它幫你從微信、iMessage 和行事曆裡找回來。紀錄留在 Mac 上，換個 AI 助理也能接著用。小範圍內測中。", "fr": "Une mémoire qui vous suit d’un assistant IA à l’autre. Sur votre Mac, elle relie contacts, échanges et engagements tirés d’iMessage, de WeChat et de votre calendrier. Alpha privée."},
   "wechat": {"en": "WeChat", "zh-CN": "微信", "zh-TW": "微信", "fr": "WeChat"},
   "colophon": {"en": "Aldrich FYI", "zh-CN": "Aldrich FYI", "zh-TW": "Aldrich FYI", "fr": "Aldrich FYI"},
+  "portfolio.browse": {"en": "Browse companies", "zh-CN": "翻看项目", "zh-TW": "翻看項目", "fr": "Parcourir les entreprises"},
+  "portfolio.find": {"en": "Locate", "zh-CN": "定位到", "zh-TW": "定位到", "fr": "Repérer"},
   "portfolio.exit": {"en": "Exited", "zh-CN": "已退出", "zh-TW": "已退出", "fr": "Sortie"},
   "cd.zaohaowu.name": {"en": "Zaohaowu", "zh-CN": "造好物", "zh-TW": "造好物", "fr": "Zaohaowu"},
   "cd.zaowu.name": {"en": "ZaoWu Camera", "zh-CN": "造物相机", "zh-TW": "造物相機", "fr": "ZaoWu Camera"},
-  "cd.million": {"en": "A research lab that evaluates creativity in AI models", "zh-CN": "评测\u00a0AI\u00a0模型<wbr>创造力的实验室", "zh-TW": "評測\u00a0AI\u00a0模型<wbr>創造力的實驗室", "fr": "Laboratoire qui évalue la créativité des modèles d’IA"},
-  "cd.intent": {"en": "Real-time translation for conversations and conferences", "zh-CN": "用于聊天和会议的<wbr>实时翻译工具", "zh-TW": "用於聊天和會議的<wbr>即時翻譯工具", "fr": "Traduction en direct des conversations et des conférences"},
-  "cd.pikaia": {"en": "AI voice interviews that adapt to each user’s answers", "zh-CN": "支持语音追问的<wbr> AI 用户研究平台", "zh-TW": "支援語音追問的<wbr> AI 使用者研究平台", "fr": "Entretiens vocaux où l’IA adapte ses questions aux réponses des utilisateurs"},
+  "cd.million": {"en": "A lab studying how to measure AI creativity", "zh-CN": "研究如何衡量<wbr> AI 模型的创造力", "zh-TW": "研究如何衡量<wbr> AI 模型的創造力", "fr": "Un laboratoire qui évalue la créativité des modèles d’IA"},
+  "cd.intent": {"en": "Live translation for conversations and meetings", "zh-CN": "聊天和开会时的<wbr>实时翻译", "zh-TW": "聊天和開會時的<wbr>即時翻譯", "fr": "Traduction en direct des conversations et des conférences"},
+  "cd.pikaia": {"en": "AI interviews that follow up on what people say", "zh-CN": "能顺着回答追问的<wbr> AI 访谈工具", "zh-TW": "能順著回答追問的<wbr> AI 訪談工具", "fr": "Entretiens vocaux où l’IA adapte ses questions aux réponses des utilisateurs"},
   "cd.paperboy": {"en": "A Mac assistant that anticipates your next task", "zh-CN": "能预判下一步操作的<wbr> Mac 助手", "zh-TW": "能預判下一步操作的<wbr> Mac 助理", "fr": "Assistant Mac qui anticipe votre prochaine tâche"},
-  "cd.raizz": {"en": "A sleep wristband that uses gentle vibrations", "zh-CN": "通过轻微振动<wbr>助眠的腕带", "zh-TW": "透過輕微震動<wbr>幫助入睡的手環", "fr": "Bracelet d’aide au sommeil par vibrations douces"},
-  "cd.ateve.desc": {"en": "Search and decision APIs for AI agents", "zh-CN": "AI 智能体的<wbr>搜索与决策接口", "zh-TW": "AI 代理的<wbr>搜尋與決策介面", "fr": "API de recherche et de décision pour agents IA"},
+  "cd.raizz": {"en": "A wristband that uses gentle vibrations to help you sleep", "zh-CN": "用轻微振动<wbr>帮助入睡的手环", "zh-TW": "用輕微震動<wbr>幫助入睡的手環", "fr": "Bracelet d’aide au sommeil par vibrations douces"},
+  "cd.ateve.desc": {"en": "APIs that help AI agents search the web and make decisions", "zh-CN": "给 AI 智能体用的<wbr>搜索和决策接口", "zh-TW": "供 AI 代理使用的<wbr>搜尋與決策介面", "fr": "API de recherche et de décision pour agents IA"},
   "cd.nori": {"en": "A shared calendar, smart display and AI assistant for families", "zh-CN": "家庭共享日历、<wbr>智能屏与 AI 助手", "zh-TW": "家庭共享行事曆、<wbr>智慧螢幕與 AI 助理", "fr": "Calendrier partagé, écran connecté et assistant IA pour la famille"},
-  "cd.youware": {"en": "An AI assistant for research, data analysis and presentations", "zh-CN": "帮你调研、分析数据<wbr>和制作幻灯片的 AI 助手", "zh-TW": "協助研究、分析資料<wbr>和製作簡報的 AI 助理", "fr": "Assistant IA pour la recherche, l’analyse de données et les présentations"},
+  "cd.youware": {"en": "AI tools for research, team chat, images and video", "zh-CN": "AI 调研、团队协作<wbr>与影像创作", "zh-TW": "AI 研究、團隊協作<wbr>與影像創作", "fr": "Des outils d’IA pour la recherche, le travail en groupe et la création d’images et de vidéos"},
   "cd.picaa": {"en": "Collectible characters that come to life in your photos", "zh-CN": "能走进你照片里的<wbr>潮玩角色", "zh-TW": "能走進你照片裡的<wbr>潮玩角色", "fr": "Personnages à collectionner qui prennent vie dans vos photos"},
-  "cd.vastnaut": {"en": "Powered exoskeletons for walking and hiking", "zh-CN": "为日常行走和徒步<wbr>助力的外骨骼", "zh-TW": "為日常行走和健行<wbr>提供助力的外骨骼", "fr": "Exosquelettes motorisés pour la marche et la randonnée"},
-  "cd.ailoha": {"en": "An AI assistant that recalls past conversations and suggests follow-ups", "zh-CN": "整理沟通记录、<wbr>提供跟进建议的 AI 助手", "zh-TW": "整理往來紀錄、<wbr>提供後續建議的 AI 助理", "fr": "Assistant IA qui résume vos échanges et propose des pistes de suivi"},
+  "cd.vastnaut": {"en": "Powered exoskeletons for walking and hiking", "zh-CN": "让走路和爬山<wbr>更省力的外骨骼", "zh-TW": "讓走路和爬山<wbr>更省力的外骨骼", "fr": "Exosquelettes motorisés pour la marche et la randonnée"},
+  "cd.ailoha": {"en": "An AI assistant that recalls past conversations and suggests next steps", "zh-CN": "回顾上次聊了什么，<wbr>建议下一步怎么跟进", "zh-TW": "回顧上次聊了什麼，<wbr>建議下一步怎麼跟進", "fr": "Assistant IA qui résume vos échanges et propose des pistes de suivi"},
   "cd.bubbleflow": {"en": "Speakers that adapt their sound to where you place them", "zh-CN": "根据摆放位置<wbr>自动校准声场的音箱", "zh-TW": "依擺放位置<wbr>自動校正音場的喇叭", "fr": "Enceintes qui ajustent le son selon leur emplacement"},
   "cd.dify": {"en": "A platform for building, deploying and managing AI agents", "zh-CN": "开发、部署和管理<wbr> AI 智能体的平台", "zh-TW": "開發、部署和管理<wbr> AI 代理的平台", "fr": "Plateforme de création, de déploiement et de gestion d’agents IA"},
   "cd.garment": {"en": "An all-in-one washer and dryer", "zh-CN": "洗烘一体机", "zh-TW": "洗脫烘一體機", "fr": "Lave-linge séchant"},
-  "cd.zaka": {"en": "An AI companion you create and grow with", "zh-CN": "由你创造、<wbr>与你一起成长的<wbr> AI 角色", "zh-TW": "由你創造、<wbr>與你一起成長的<wbr> AI 角色", "fr": "Un compagnon IA que vous créez et qui grandit avec vous"},
+  "cd.zaka": {"en": "An AI companion you create that grows with you", "zh-CN": "由你创造、<wbr>陪你一起成长的<wbr> AI 角色", "zh-TW": "由你創造、<wbr>陪你一起成長的<wbr> AI 角色", "fr": "Un compagnon IA que vous créez et qui grandit avec vous"},
   "cd.caye.name": {"en": "CAYE", "zh-CN": "CAYE 咖爷科技", "zh-TW": "CAYE 咖爺科技", "fr": "CAYE"},
   "cd.caye": {"en": "Fully automatic commercial coffee machines with remote management", "zh-CN": "商用全自动咖啡机<wbr>与远程管理系统", "zh-TW": "商用全自動咖啡機<wbr>與遠端管理系統", "fr": "Machines à café automatiques pour professionnels avec gestion à distance"},
-  "cd.mazeai": {"en": "A travel planner that turns saved tips and bookings into itineraries", "zh-CN": "根据攻略和订单<wbr>安排行程的旅行助手", "zh-TW": "根據攻略和訂單<wbr>安排行程的旅行助理", "fr": "Assistant de voyage qui crée un itinéraire à partir de conseils et de réservations"},
-  "cd.aibrary": {"en": "Interactive podcasts for readers and courses for AI agents", "zh-CN": "互动式读书播客与<wbr>面向 AI 智能体的课程", "zh-TW": "互動式說書節目與<wbr>為 AI 代理設計的課程", "fr": "Livres en podcasts interactifs et cours pour agents IA"},
+  "cd.mazeai": {"en": "A trip planner that turns saved tips and bookings into daily itineraries", "zh-CN": "把收藏的攻略和订单<wbr>排成每天的行程", "zh-TW": "把收藏的攻略和訂單<wbr>排成每天的行程", "fr": "Assistant de voyage qui crée un itinéraire à partir de conseils et de réservations"},
+  "cd.aibrary": {"en": "Interactive book podcasts for readers and courses for AI agents", "zh-CN": "把书做成互动播客，<wbr>给 AI 智能体开课", "zh-TW": "把書做成互動播客，<wbr>為 AI 代理開課", "fr": "Livres en podcasts interactifs et cours pour agents IA"},
   "cd.mathmagic.name": {"en": "Math Magic", "zh-CN": "Math Magic 数美万物", "zh-TW": "Math Magic 數美萬物", "fr": "Math Magic"},
-  "cd.mathmagic": {"en": "AI 3D modeling and custom manufacturing", "zh-CN": "AI 3D 建模与实物定制", "zh-TW": "AI 3D 建模與實物訂製", "fr": "Modélisation 3D par IA et fabrication sur mesure"},
-  "cd.deeplink": {"en": "AI people search and influencer marketing", "zh-CN": "AI 人物搜索<wbr>与海外达人营销", "zh-TW": "AI 人物搜尋<wbr>與海外創作者行銷", "fr": "Recherche de personnes par IA et marketing d’influence"},
+  "cd.mathmagic": {"en": "AI tools for turning ideas into 3D models and physical objects", "zh-CN": "用 AI 生成 3D 模型，<wbr>再做成实物", "zh-TW": "用 AI 生成 3D 模型，<wbr>再製成實物", "fr": "Modélisation 3D par IA et fabrication sur mesure"},
+  "cd.deeplink": {"en": "AI tools for finding people and working with creators worldwide", "zh-CN": "用 AI 找人，<wbr>和海外创作者合作", "zh-TW": "用 AI 找人，<wbr>和海外創作者合作", "fr": "Recherche de personnes par IA et marketing d’influence"},
   "cd.ringconn": {"en": "Smart rings that track sleep and daily activity", "zh-CN": "追踪睡眠和日常活动的<wbr>智能戒指", "zh-TW": "追蹤睡眠與日常活動的<wbr>智慧戒指", "fr": "Bagues connectées qui suivent le sommeil et l’activité quotidienne"},
   "cd.luxshare.name": {"en": "Luxshare", "zh-CN": "Luxshare 立讯精密", "zh-TW": "Luxshare 立訊精密", "fr": "Luxshare"},
   "cd.luxshare": {"en": "Precision manufacturing for consumer electronics, vehicles and data centers", "zh-CN": "面向消费电子、汽车<wbr>和数据中心的精密制造", "zh-TW": "面向消費電子、汽車<wbr>和資料中心的精密製造", "fr": "Fabrication de précision pour l’électronique, l’automobile et les centres de données"},
@@ -75,11 +77,11 @@ const T = {
   "cd.agilex": {"en": "Mobile robots, robotic arms and data collection tools", "zh-CN": "移动机器人、机械臂<wbr>与数据采集工具", "zh-TW": "移動機器人、機械手臂<wbr>與資料收集工具", "fr": "Robots mobiles, bras robotisés et outils de collecte de données"},
   "hero.reverse": {"en": "Builder by night. <em>Investor by day.</em>", "zh-CN": "晚上写代码，白天做投资。", "zh-TW": "晚上寫程式，白天做投資。", "fr": "Je code la nuit. <em>J’investis le jour.</em>"},
   "drawn": {"en": "I’m an entrepreneur who happens to invest.", "zh-CN": "我也是个创业者，\n只是恰好在做投资。", "zh-TW": "我也是個創業者，\n只是恰好在做投資。", "fr": "Je suis un entrepreneur. Il se trouve que mon métier, c’est d’investir."},
-  "bio.together": {"en": "Sometimes it’s the person who draws me in. Sometimes it’s what they’re working on. Either way, I want to build alongside them.", "zh-CN": "有时是人有意思，有时是事儿有意思。\n碰上了，我就想一起做下去。", "zh-TW": "有時是人有意思，有時是事情有意思。\n遇上了，我就想一起做下去。", "fr": "Parfois, c’est la personne qui m’intéresse. Parfois, c’est son projet. Dans les deux cas, j’ai envie de faire un bout de chemin avec elle."},
+  "bio.together": {"en": "Sometimes it’s the person I find interesting. Sometimes it’s the idea. Either way, I’d like to see where we can take it together.", "zh-CN": "有时是人有意思，有时是事儿有意思。\n碰上了，我就想一起做下去。", "zh-TW": "有時是人有意思，有時是事情有意思。\n遇上了，我就想一起做下去。", "fr": "Parfois, c’est la personne qui m’intéresse. Parfois, c’est son projet. Dans les deux cas, j’ai envie de faire un bout de chemin avec elle."},
   "visit": {"en": "Read the latest edition", "zh-CN": "看最新一期", "zh-TW": "看最新一期", "fr": "Lire la dernière édition"},
   "repo": {"en": "View on GitHub", "zh-CN": "在 GitHub 查看", "zh-TW": "在 GitHub 查看", "fr": "Voir sur GitHub"},
   "hello": {"en": "What are you building?", "zh-CN": "最近在做什么？", "zh-TW": "最近在做什麼？", "fr": "Sur quoi travaillez-vous ?"},
-  "invitation": {"en": "Tell me what’s been on your mind, or just say hello. If you have an early version to share, I’d love to see it, rough edges and all.", "zh-CN": "想认识一下，或者聊聊最近在琢磨的事，都欢迎。要是已经做出了第一版，再粗糙我也想看看。", "zh-TW": "想認識一下，或是聊聊最近在想的事，都歡迎。要是已經做出了第一版，再粗糙我也想看看。", "fr": "On peut simplement faire connaissance ou parler de ce qui vous trotte dans la tête. Et si vous avez une première version, même imparfaite, j’aimerais la voir."},
+  "invitation": {"en": "Tell me what you’ve been thinking about, or just say hello. If you have an early version, I’d love to try it.", "zh-CN": "想聊聊手头的事，或是认识一下，都欢迎。要是已经做出了第一版，我很想上手试试。", "zh-TW": "想聊聊手上的事，或是認識一下，都歡迎。要是已經做出了第一版，我很想上手試試。", "fr": "Une idée à partager, ou juste envie de faire connaissance ? Écrivez-moi. Si vous avez une première version, j’aimerais beaucoup l’essayer."},
   "top": {"en": "Back to top", "zh-CN": "回到顶部", "zh-TW": "回到頂部", "fr": "Haut de page"},
   "copy": {"en": "Copy", "zh-CN": "复制", "zh-TW": "複製", "fr": "Copier"},
   "copied": {"en": "Copied", "zh-CN": "已复制", "zh-TW": "已複製", "fr": "Copié"},
@@ -93,6 +95,31 @@ const T = {
   "menu": {"en": "Menu", "zh-CN": "菜单", "zh-TW": "選單", "fr": "Menu"},
   "language": {"en": "Language", "zh-CN": "语言", "zh-TW": "語言", "fr": "Langue"},
   "explore": {"en": "Explore", "zh-CN": "快速访问", "zh-TW": "快速瀏覽", "fr": "Découvrir"},
+};
+
+// Short glosses distinguish related products without adding rows to the grid.
+const productNotes = {
+  trooly: {"en": "AI interviews that adapt to each answer", "zh-CN": "根据受访者的回答接着追问", "zh-TW": "依照受訪者的回答接著追問", "fr": "Des entretiens adaptés aux réponses"},
+  shopify: {"en": "Ask shoppers why they hesitate to buy", "zh-CN": "问问顾客为什么没下单", "zh-TW": "問問顧客為什麼沒下單", "fr": "Comprendre les hésitations des clients"},
+  search: {"en": "Web search with sources for AI agents", "zh-CN": "为 AI 智能体搜索网页并标明出处", "zh-TW": "為 AI 代理搜尋網頁並標明出處", "fr": "Recherche web avec sources pour agents"},
+  jev: {"en": "Weigh options and estimate probabilities", "zh-CN": "比较选项，给出选择和概率", "zh-TW": "比較選項，給出選擇和機率", "fr": "Comparer les options et leurs probabilités"},
+  same: {"en": "Build a web app from a prompt", "zh-CN": "用自然语言搭建网页应用", "zh-TW": "用自然語言建立網頁應用", "fr": "Créer une appli web à partir d’une demande"},
+  ami: {"en": "Find and fix bugs on your computer", "zh-CN": "在本地检查代码、修复错误", "zh-TW": "在本機檢查程式碼、修正錯誤", "fr": "Trouver et corriger les bugs en local"},
+  expect: {"en": "Test AI-written code in a browser", "zh-CN": "在浏览器里测试 AI 写的代码", "zh-TW": "在瀏覽器裡測試 AI 寫的程式碼", "fr": "Tester le code de l’IA dans un navigateur"},
+  doctor: {"en": "Spot bugs and slowdowns in React code", "zh-CN": "找出 React 代码里的错误和性能问题", "zh-TW": "找出 React 程式碼的錯誤和效能問題", "fr": "Détecter les bugs et lenteurs de React"},
+  bench: {"en": "Compare coding agents on React tasks", "zh-CN": "用真实的 React 任务比较编程智能体", "zh-TW": "用實際 React 任務比較程式代理", "fr": "Comparer les agents sur des tâches React"},
+  nori: {"en": "Plan schedules and meals as a family", "zh-CN": "全家一起排行程、定菜单", "zh-TW": "全家一起排行程、訂菜單", "fr": "Planifier les activités et les repas en famille"},
+  hub: {"en": "See everyone’s plans on one screen", "zh-CN": "一块屏幕看全家人的日程", "zh-TW": "一個螢幕看全家人的行程", "fr": "L’agenda familial sur un seul écran"},
+  supernori: {"en": "An AI assistant for household errands", "zh-CN": "帮全家处理日常琐事的 AI 助手", "zh-TW": "幫全家處理日常瑣事的 AI 助理", "fr": "Un assistant IA pour le quotidien"},
+  bloome: {"en": "Bring AI agents into your team chat", "zh-CN": "把 AI 拉进群聊，和同事一起做事", "zh-TW": "把 AI 拉進群組，和同事一起做事", "fr": "Inviter des agents IA dans la discussion"},
+  renoise: {"en": "Generate images and edit video by asking", "zh-CN": "用文字生成图片，逐个镜头改视频", "zh-TW": "用文字生成圖片，逐個鏡頭改影片", "fr": "Créer des images et monter des vidéos par écrit"},
+  hi3d: {"en": "Create and edit 3D models with AI", "zh-CN": "用 AI 生成和编辑 3D 模型", "zh-TW": "用 AI 生成和編輯 3D 模型", "fr": "Créer et modifier des modèles 3D par IA"},
+  zaohaowu: {"en": "Share designs and order custom figures", "zh-CN": "分享设计，定制实体潮玩", "zh-TW": "分享設計，訂製實體潮玩", "fr": "Partager ses créations et commander des figurines"},
+  camera: {"en": "Turn a photo into a custom toy", "zh-CN": "拍下身边的小物件，做成专属手办", "zh-TW": "拍下身邊的小物件，做成專屬公仔", "fr": "Transformer une photo en figurine"},
+  lessie: {"en": "Describe who you want to find", "zh-CN": "用一句话描述你想找的人", "zh-TW": "用一句話描述你想找的人", "fr": "Décrire la personne recherchée"},
+  hicreator: {"en": "Find and work with creators worldwide", "zh-CN": "寻找海外创作者，洽谈合作", "zh-TW": "尋找海外創作者，洽談合作", "fr": "Trouver des créateurs et collaborer avec eux"},
+  aibrary: {"en": "Listen to a book and ask questions", "zh-CN": "边听书边提问", "zh-TW": "邊聽書邊提問", "fr": "Poser des questions en écoutant un livre"},
+  botlearn: {"en": "Courses that teach AI agents new skills", "zh-CN": "给 AI 智能体选课，学新技能", "zh-TW": "幫 AI 代理選課，學新技能", "fr": "Apprendre de nouvelles tâches aux agents IA"}
 };
 
 const LANG_KEY = "aldrich-lang";
@@ -125,6 +152,10 @@ function setLang(lang) {
     b.setAttribute("aria-pressed", String(active));
   });
 
+  document.querySelectorAll('a[data-product]').forEach(link => {
+    link.setAttribute('aria-description',productNotes[link.dataset.product][lang]);
+  });
+
   document.getElementById('langLabel').textContent = {en:'EN','zh-CN':'简','zh-TW':'繁',fr:'FR'}[lang];
   document.querySelector('.down').setAttribute('aria-label',T['read.on'][lang]);
   const labels = {
@@ -140,6 +171,7 @@ function setLang(lang) {
   });
   labelSky();
   updateLiveStrip();
+  document.dispatchEvent(new Event('edition:language'));
 }
 
 // ─── Live edition strip (auto-incrementing No. + Beijing date / time) ───
@@ -576,6 +608,190 @@ reducedMotion.addEventListener('change',() => {
 const portfolio = document.getElementById('portfolio');
 const viewButtons = [...portfolio.querySelectorAll('[data-view]')];
 const plates = [...portfolio.querySelectorAll('.plate')];
+
+// One miniature per firm. The real entries supply its drawing, order, name
+// and range. Only moving the slider or pressing the stamp navigates the page.
+const wideMargin = matchMedia('(min-width: 961px) and (min-height: 620px)');
+const twoDigits = n => String(n).padStart(2,'0');
+const registers = [...portfolio.querySelectorAll('.firm-block')].map(makeRegister);
+
+function makeRegister(firm) {
+  const entries = [...firm.querySelectorAll('.plate')];
+  firm.querySelectorAll('.pgrid').forEach(grid => {
+    grid.previousElementSibling.dataset.count = twoDigits(grid.children.length);
+  });
+  const control = document.getElementById('register-template').content.firstElementChild.cloneNode(true);
+  const button = control.querySelector('.locate');
+  const ruler = control.querySelector('input');
+  const stampFace = control.querySelector('.impression');
+  const symbol = control.querySelector('.press');
+  const ticks = control.querySelector('.ticks');
+  const caption = control.querySelector('.register-name');
+  const number = control.querySelector('.denomination');
+  const head = firm.querySelector('.firm-head');
+  head.append(control);
+  ruler.max = entries.length - 1;
+  control.style.setProperty('--length', Math.max(108,(entries.length - 1)*10 + 8) + 'px');
+  entries.forEach((entry,i) => {
+    ticks.append(document.createElement('i'));
+    entry.addEventListener('pointerenter',e => {
+      if(!wideMargin.matches || e.pointerType !== 'mouse' || e.buttons) return;
+      // Crossing a row on the way back to the stamp should not turn every page.
+      hover = setTimeout(()=>select(i),110);
+    });
+    entry.addEventListener('pointerleave',()=>clearTimeout(hover));
+    entry.addEventListener('focusin',() => select(i));
+  });
+  let index = -1, hover, clearMark, animation;
+  // Short notes roll into the company description. Longer ones use the
+  // index so the hovered link never moves under the pointer.
+  const note = control.querySelector('.product-note');
+  const productName = note.querySelector('strong');
+  const productCopy = note.querySelector('span');
+  let currentProduct;
+  const gloss = document.createElement('span');
+  gloss.className = 'local-gloss';
+  gloss.setAttribute('aria-hidden','true');
+  function clearGloss() {
+    firm.querySelector('.show-gloss')?.classList.remove('show-gloss');
+    gloss.remove();
+  }
+  function showProduct(link) {
+    if(currentProduct === link) return;
+    currentProduct = link;
+    clearGloss();
+    note.classList.remove('visible');
+    if(!link) return;
+    const summary = link.closest('.desc').querySelector('[data-i18n]');
+    if(summary){
+      gloss.textContent = link.getAttribute('aria-description');
+      summary.classList.add('show-gloss');
+      summary.append(gloss);
+      if(gloss.offsetHeight <= summary.offsetHeight+1 && gloss.scrollWidth <= summary.clientWidth+1) return;
+      clearGloss();
+    }
+    note.classList.add('visible');
+    productName.textContent = link.textContent.trim();
+    productCopy.textContent = link.getAttribute('aria-description');
+    if(!reducedMotion.matches) {
+      note.getAnimations?.().forEach(a=>a.cancel());
+      note.animate?.([{opacity:0,translate:'0 4px'},{opacity:1,translate:'0 0'}],
+        {duration:180,easing:'ease-out'});
+    }
+  }
+  function annotate(entry,i) {
+    for(const link of entry.querySelectorAll('[data-product]')) {
+      const reveal = () => {
+        if(!wideMargin.matches) return;
+        select(i);
+        showProduct(link);
+      };
+      link.addEventListener('pointerenter',event => {
+        if(event.pointerType === 'mouse' && !event.buttons && wideMargin.matches) {
+          clearTimeout(hover);
+          hover = setTimeout(reveal,95);
+        }
+      });
+      link.addEventListener('pointerleave',()=>{
+        clearTimeout(hover);
+        if(!link.matches(':focus-visible')) showProduct(null);
+      });
+      link.addEventListener('focus',reveal);
+      link.addEventListener('blur',()=>showProduct(null));
+    }
+  }
+  entries.forEach(annotate);
+  window.addEventListener('resize',()=>showProduct(null),{passive:true});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape') showProduct(null);});
+  document.addEventListener('cards:open',()=>{clearTimeout(hover); showProduct(null);});
+
+  function select(i) {
+    clearTimeout(hover);
+    if(index === i) return;
+    showProduct(null);
+    const was = index;
+    index = i;
+    ruler.value = i;
+    ticks.children[was]?.classList.remove('selected');
+    ticks.children[i].classList.add('selected');
+    number.textContent = twoDigits(plates.indexOf(entries[i])+1);
+    symbol.replaceChildren(...Array.from(entries[i].querySelector('.ico svg').children,el=>el.cloneNode(true)));
+    label();
+    animation?.cancel();
+    if(was < 0 || !wideMargin.matches || reducedMotion.matches) return;
+    const side = i > was ? 1 : -1;
+    animation = stampFace.animate?.([
+      {transform:'translateY(4px) rotate('+(-6 + side*7)+'deg) scale(.945)',opacity:.62},
+      {transform:'translateY(-2px) rotate('+(-6 - side*2)+'deg)',opacity:1},
+      {}
+    ],{duration:380,easing:'cubic-bezier(.22,.76,.25,1)'});
+  }
+  function label() {
+    showProduct(null);
+    const lang = document.documentElement.lang;
+    const name = entries[index].querySelector('.nm').cloneNode(true);
+    name.querySelector('.exit-note')?.remove();
+    caption.textContent = name.textContent.trim();
+    ruler.setAttribute('aria-label',T['portfolio.browse'][lang] + ' · ' + firm.querySelector('.firm-name').textContent);
+    ruler.title = T['portfolio.browse'][lang];
+    ruler.setAttribute('aria-valuetext',caption.textContent+' · '+(index+1)+' / '+entries.length);
+    button.title = T['portfolio.find'][lang] + ' ' + caption.textContent;
+    button.setAttribute('aria-label',button.title);
+  }
+  function locate() {
+    const entry = entries[index];
+    clearTimeout(clearMark);
+    firm.querySelector('.at-mark')?.classList.remove('at-mark');
+    entry.classList.add('at-mark');
+    const box = entry.getBoundingClientRect();
+    const top = bar.offsetHeight + 14;
+    const boundary = firm.getBoundingClientRect();
+    const pinned = parseFloat(getComputedStyle(head).top) || top;
+    if(box.top < top || box.bottom > innerHeight - 14 || head.getBoundingClientRect().top < top) {
+      // Leave room for the sticky byline even at the last row of a short firm.
+      const desired = box.top - top - Math.max(0,(innerHeight-top-box.height)*.37);
+      const last = boundary.bottom - head.offsetHeight - pinned;
+      const first = firm.querySelector('.firm-entries').getBoundingClientRect().top - pinned;
+      const distance = Math.max(first, Math.min(desired,last));
+      window.scrollBy({top:distance,behavior:reducedMotion.matches?'instant':'smooth'});
+    }
+    clearMark = setTimeout(()=>entry.classList.remove('at-mark'),1550);
+  }
+  button.addEventListener('click',() => {
+    locate();
+    const entry = entries[index];
+    const target = entry.querySelector('a') || entry.querySelector('.deck-open') || entry;
+    if(target === entry) target.tabIndex = -1;
+    target.focus({preventScroll:true});
+  });
+  ruler.addEventListener('input',()=>select(ruler.valueAsNumber));
+  ruler.addEventListener('change',locate);
+  // When reading with the wheel or keyboard, keep the index on a visible
+  // row. Leave the reader's current choice alone while the ruler is active.
+  if('IntersectionObserver' in window) {
+    const visible = new Set();
+    const observer = new IntersectionObserver(changes => {
+      for(const change of changes) {
+        if(change.isIntersecting) visible.add(change.target);
+        else visible.delete(change.target);
+      }
+      if(!wideMargin.matches || !visible.size || visible.has(entries[index]) ||
+         control.matches(':focus-within,:hover') || firm.querySelector('.at-mark')) return;
+      const linked = entries.findIndex(item=>visible.has(item) && item.matches(':target'));
+      select(linked === -1 ? entries.findIndex(item=>visible.has(item)) : linked);
+    },{rootMargin:'-90px 0px -36px'});
+    entries.forEach(entry=>observer.observe(entry));
+  }
+  function followLink() {
+    const target = entries.findIndex(entry=>entry.matches(':target'));
+    if(target !== -1) select(target);
+  }
+  window.addEventListener('hashchange',followLink);
+  select(0);
+  followLink();
+  return {label};
+}
+document.addEventListener('edition:language',()=>registers.forEach(register=>register.label()));
 
 // Touch screens have no hover. A tap plays the same gesture, while a
 // vertical swipe is cancelled by the browser and never reaches pointerup.

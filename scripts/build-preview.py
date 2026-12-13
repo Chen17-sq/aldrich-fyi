@@ -7,12 +7,12 @@ from zipfile import ZipFile, ZIP_DEFLATED
 root = Path(__file__).resolve().parents[1]
 assets = root / 'assets'
 html = (root / 'index.html').read_text()
-for script in ['origami.js', 'journey.js', 'workbench.js', 'edition.js', 'site.js', 'desk.js']:
+for script in ['origami.js', 'journey.js', 'workbench.js', 'edition.js', 'site.js', 'desk.js', 'prints.js', 'cards.js']:
     js = (assets / script).read_text()
     assert '</script' not in js.lower()
     html = html.replace(f'<script src="assets/{script}" defer></script>', f'<script>\n{js}\n</script>')
 
-for stylesheet in ['fonts.css', 'site.css', 'content.css', 'workbench.css', 'edition.css', 'desk.css']:
+for stylesheet in ['fonts.css', 'site.css', 'content.css', 'workbench.css', 'edition.css', 'desk.css', 'cards.css']:
     css = (assets / stylesheet).read_text()
     if stylesheet == 'fonts.css':
         for font in ['BodoniModa', 'BodoniModa-Italic', 'Inter']:
@@ -51,7 +51,7 @@ with ZipFile(archive, 'w', ZIP_DEFLATED) as package:
         '按住纸鹤拆开，移动手指或鼠标看不同角度。松手合拢，轻点切换昼夜。右上角可切换语言。\n'
         '点日晷切换城市时间。鼠标移到项目上，小图标会动。点页尾邮票可以盖上当天的邮戳。\n'
         '滚动页面或点作品名切换演示，点箭头打开项目。手机上点作品名即可切换。日报需要联网更新，离线时显示标有日期的摘录。\n'
-        '投资项目可按网格或列表浏览。点带 ↗ 的项目可在新标签页打开官网，访问官网需要联网。\n'
+        '投资项目可按网格或列表浏览。点项目图标打开明信片，左右滑动或按方向键翻页，也可以点「明信片」浏览整套图案。点带 ↗ 的项目可在新标签页打开官网，访问官网需要联网。\n'
         '如果系统开启了减少动态效果，动效会自动停用。\n')
 with ZipFile(archive) as package:
     assert package.testzip() is None
